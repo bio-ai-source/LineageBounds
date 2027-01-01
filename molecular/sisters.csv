@@ -1,0 +1,920 @@
+file,gene,R,branch,parent,founder_gain,annotation_gain,size_gain,positive_gain,positive_names_gain,cpm_gain,rate_gain,rna_gain,founder_other,annotation_other,size_other,cpm_other,rate_other,rna_other,same_size,literal,pair
+ALR-1_RW10757.csv,ALR-1,2,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,1,ABalpaappa,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+ALR-1_RW10757.csv,ALR-1,2,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,6,5,ABalpppaaa ABalpppaap ABalpppapad ABalpppapav ABalpppappp,328.51768129,0.4347826087,True,ABalpppp,ABalpppp/ABpraaap,7,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ALR-1_RW10757.csv,ALR-1,2,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,5,ABplaaaaaa ABplaaaaapa ABplaaaaapp ABplaaaapa ABplaaaapp,0,0,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+ALR-1_RW10757.csv,ALR-1,2,ABpl,ABplaap,ABplaapa,ABpxaapa,6,5,ABplaapaaa ABplaapaapa ABplaapaapp ABplaapapa ABplaapappp,270.39596786,0.49056603774,True,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+ALR-1_RW10757.csv,ALR-1,2,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,4,4,ABpraaaaaa ABpraaaaap ABpraaaapa ABpraaaapp,328.51768129,0.4347826087,True,ABpraaap,ABalpppp/ABpraaap,5,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ALR-1_RW10757.csv,ALR-1,2,ABpr,ABpraap,ABpraapa,ABpxaapa,5,4,ABpraapaaa ABpraapaap ABpraapapa ABpraapappp,270.39596786,0.49056603774,True,ABpraapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+ALR-1_RW10757.csv,ALR-1,2,C,Cap,Capp,Cxpp,4,3,Cappaa Cappap Capppa,29.475049371,0.063829787234,False,Capa,Cxpa,4,0,0,False,True,False,Cxpa | Cxpp
+ALR-1_RW10757.csv,ALR-1,2,MS,MSapp,MSappa,MSxppa,4,2,MSappaaa MSappapp,72.114851222,0.15873015873,True,MSappp,MSxppp,4,55.929037238,0.16666666667,True,True,False,MSxppa | MSxppp
+ALR-1_RW10757.csv,ALR-1,2,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaaaa MSppaaap,329.85221443,0.35087719298,True,MSppap,MSxpap,4,17.453529976,0.060606060606,False,True,False,MSxpaa | MSxpap
+ALR-1_SYS139.csv,ALR-1,2,ABal,ABalapa,ABalapap,ABalapxp,6,1,ABalapapaa,0,0,False,ABalapaa,ABalapaa,5,0,0,False,False,False,ABalapaa | ABalapxp
+ALR-1_SYS139.csv,ALR-1,2,ABal,ABalapp,ABalappp,ABalapxp,8,1,ABalapppppa,0,0,False,ABalappa,ABalappa,4,0,0,False,False,False,ABalappa | ABalapxp
+ALR-1_SYS139.csv,ALR-1,2,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapaap,8.0587969828,0.027777777778,False,ABalpapp,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+ALR-1_SYS139.csv,ALR-1,2,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,5,5,ABalpppaaa ABalpppaap ABalpppapa ABalpppappa ABalpppappp,328.51768129,0.4347826087,True,ABalpppp,ABalpppp/ABpraaap,8,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ALR-1_SYS139.csv,ALR-1,2,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,1,ABarpappap,0,0,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+ALR-1_SYS139.csv,ALR-1,2,ABpl,ABplaap,ABplaapa,ABpxaapa,6,6,ABplaapaaa ABplaapaapa ABplaapaapp ABplaapapa ABplaapappa ABplaapappp,270.39596786,0.49056603774,True,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+ALR-1_SYS139.csv,ALR-1,2,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,3,ABplpaapap ABplpaappaa ABplpaapppp,0,0,False,ABplpaaa,ABpxpaaa,6,7.7814956035,0.02380952381,False,True,False,ABpxpaaa | ABpxpaap
+ALR-1_SYS139.csv,ALR-1,2,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,5,ABpraaaaaa ABpraaaaap ABpraaaapa ABpraaaappa ABpraaaappp,328.51768129,0.4347826087,True,ABpraaap,ABalpppp/ABpraaap,5,16.061934821,0.038461538462,False,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ALR-1_SYS139.csv,ALR-1,2,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaaaa MSppaaap,329.85221443,0.35087719298,True,MSppap,MSxpap,4,17.453529976,0.060606060606,False,True,False,MSxpaa | MSxpap
+AST-1_SYS1190.csv,AST-1,0,ABal,ABalaaa,ABalaaap,ABalaaap,5,1,ABalaaapall,22.731922439,0.066666666667,False,ABalaaaa,ABalaaaa,4,120.72677519,0.026315789474,False,False,True,ABalaaaa | ABalaaap
+AST-1_SYS1190.csv,AST-1,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,7,ABalpaapaaa ABalpaapaap ABalpaapapa ABalpaapapp ABalpaappa ABalpaapppa ABalpaapppp,9480.4587999,0.96153846154,True,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+AST-1_SYS1190.csv,AST-1,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,7,1,ABalpapappp,64.470375862,0.055555555556,False,ABalpapp,ABalpapp/ABarapap,7,62.906269658,0.14285714286,True,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+AST-1_SYS1190.csv,AST-1,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,5,1,ABalppapppp,27.215327673,0.075757575758,False,ABalppaa,ABalppaa,4,43.747721473,0.074074074074,False,False,False,ABalppaa | ABalppap/ABarappp
+AST-1_SYS1190.csv,AST-1,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppapa,64.247739283,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,5,109.50589376,0.065217391304,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+AST-1_SYS1190.csv,AST-1,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,6,ABaraaapaaa ABaraaapaap ABaraaapapa ABaraaapapp ABaraaappa ABaraaappp,9480.4587999,0.96153846154,True,ABaraaaa,ABaraaaa,4,8.4999320005,0.024390243902,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+AST-1_SYS1190.csv,AST-1,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,1,ABplpaapppp,0,0,False,ABplpaaa,ABpxpaaa,6,7.7814956035,0.02380952381,False,True,False,ABpxpaaa | ABpxpaap
+ATF-7_SYS495.csv,ATF-7,0,ABal,ABalaap,ABalaapp,ABalaapp,5,3,ABalaappap ABalaappppa ABalaappppp,250.31637208,0.41666666667,True,ABalaapa,ABalaapa,3,290.22310902,0.42857142857,True,False,True,ABalaapa | ABalaapp
+ATF-7_SYS495.csv,ATF-7,0,ABal,ABalapp,ABalappp,ABalapxp,6,2,ABalapppapa ABalapppapp,260.21337497,0.59090909091,True,ABalappa,ABalappa,4,447.86814762,0.46153846154,True,False,False,ABalappa | ABalapxp
+ATF-7_SYS495.csv,ATF-7,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,1,ABalpaapppa,391.87906009,0.57692307692,True,ABalpaaa,ABalpaaa/ABarapaa,4,360.49026676,0.36363636364,True,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+ATF-7_SYS495.csv,ATF-7,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,4,ABalppapaa ABalppappaa ABalppappap ABalppapppa,435.44524276,0.66666666667,True,ABalppaa,ABalppaa,4,277.06890266,0.40740740741,True,False,False,ABalppaa | ABalppap/ABarappp
+ATF-7_SYS495.csv,ATF-7,0,ABar,ABarapa,ABarapaa,ABalpaaa/ABarapaa,5,1,ABarapaappa,360.49026676,0.36363636364,True,ABarapap,ABalpapp/ABarapap,7,209.68756553,0.45714285714,True,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+ATF-7_SYS495.csv,ATF-7,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,6,3,ABarapppaa ABarappppaa ABarappppap,435.44524276,0.66666666667,True,ABarappa,ABalpapa/ABarappa,4,282.0578944,0.55555555556,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+ATF-7_SYS495.csv,ATF-7,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapap,285.50795224,0.4,True,ABplaaaa,ABarpapa/ABplaaaa,5,104.97447808,0.33333333333,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+ATF-7_SYS495.csv,ATF-7,0,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapp,212.78733679,0.525,True,ABplappp,ABpxappp,4,297.85153506,0.51020408163,True,True,False,ABpxappa | ABpxappp
+ATF-7_SYS495.csv,ATF-7,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,1,ABplppppapa,173.59842117,0.3125,True,ABplpppa,ABpxpppa,5,254.71835428,0.44776119403,True,False,False,ABpxpppa | ABpxpppp
+ATF-7_SYS495.csv,ATF-7,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,2,ABprpappaaa ABprpappaap,170.41944486,0.46666666667,True,ABprpapa,ABpxpapa,6,216.33010092,0.48387096774,True,False,False,ABprpapp | ABpxpapa
+ATF-7_SYS495.csv,ATF-7,0,ABpr,ABprppp,ABprpppp,ABpxpppp,7,1,ABprppppapa,173.59842117,0.3125,True,ABprpppa,ABpxpppa,5,254.71835428,0.44776119403,True,False,False,ABpxpppa | ABpxpppp
+ATF-7_SYS495.csv,ATF-7,0,MS,MSaap,MSaapa,MSxapa,6,1,MSaapaaaa,210.65734667,0.48148148148,True,MSaapp,MSxapp,4,349.27126007,0.57142857143,True,False,False,MSxapa | MSxapp
+ATF-7_SYS495.csv,ATF-7,0,MS,MSpaa,MSpaaa,MSxaaa,6,2,MSpaaaapa MSpaaaapp,439.96758134,0.8275862069,True,MSpaap,MSxaap,3,285.61494139,0.59090909091,True,False,False,MSxaaa | MSxaap
+ATF-7_SYS495.csv,ATF-7,0,MS,MSpap,MSpapa,MSxapa,6,3,MSpapaaaa MSpapaaap MSpapaapp,210.65734667,0.48148148148,True,MSpapp,MSxapp,4,349.27126007,0.57142857143,True,False,False,MSxapa | MSxapp
+ATF-7_SYS495.csv,ATF-7,0,MS,MSppp,MSpppp,MSxppp,4,2,MSppppaa MSppppap,402.68906811,0.70833333333,True,MSpppa,MSxppa,4,543.63503229,0.65079365079,True,True,False,MSxppa | MSxppp
+BAZ-2_SYS677.csv,BAZ-2,0,ABal,ABalaaa,ABalaaap,ABalaaap,5,1,ABalaaappl,136.39153463,0.26666666667,True,ABalaaaa,ABalaaaa,4,80.484516791,0.21052631579,True,False,True,ABalaaaa | ABalaaap
+BAZ-2_SYS677.csv,BAZ-2,0,ABal,ABalapa,ABalapap,ABalapxp,7,1,ABalapapapa,154.88891367,0.45454545455,True,ABalapaa,ABalapaa,5,96.598135656,0.21739130435,True,False,False,ABalapaa | ABalapxp
+BAZ-2_SYS677.csv,BAZ-2,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppaav,128.49547857,0.26923076923,True,ABalpppa,ABalpppa/ABpraaaa,5,172.0806902,0.26086956522,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+BAZ-2_SYS677.csv,BAZ-2,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,3,ABarpappap ABarpapppa ABarpapppp,16.794585426,0.05,False,ABarpapa,ABarpapa/ABplaaaa,5,91.85266832,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+BAZ-2_SYS677.csv,BAZ-2,0,ABpl,ABplapa,ABplapap,ABpxapap,4,2,ABplapapap ABplapappa,233.4448681,0.58139534884,True,ABplapaa,ABpxapaa,4,158.06078386,0.32075471698,True,True,False,ABpxapaa | ABpxapap
+BAZ-2_SYS677.csv,BAZ-2,0,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapp,141.85822453,0.35,True,ABplappp,ABpxappp,4,129.25632654,0.36734693878,True,True,False,ABpxappa | ABpxappp
+BAZ-2_SYS677.csv,BAZ-2,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,1,ABplppppppp,228.41897522,0.53125,True,ABplpppa,ABpxpppa,5,206.20057251,0.40298507463,True,False,False,ABpxpppa | ABpxpppp
+BAZ-2_SYS677.csv,BAZ-2,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapappa,233.4448681,0.58139534884,True,ABprapaa,ABpxapaa,4,158.06078386,0.32075471698,True,True,False,ABpxapaa | ABpxapap
+BAZ-2_SYS677.csv,BAZ-2,0,ABpr,ABprapp,ABprappa,ABpxappa,4,3,ABprappaaa ABprappaap ABprappapa,141.85822453,0.35,True,ABprappp,ABpxappp,4,129.25632654,0.36734693878,True,True,False,ABpxappa | ABpxappp
+BED-3_SYS563.csv,BED-3,0,MS,MSapa,MSapaa,MSxpaa,4,1,MSapaapp,0,0,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+BED-3_SYS563.csv,BED-3,0,MS,MSapp,MSappa,MSxppa,4,1,MSappapp,0,0,False,MSappp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+BED-3_SYS563.csv,BED-3,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppapp,0,0,False,MSpppp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+BLMP-1_SYS458.csv,BLMP-1,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapaa ABarpaapap ABarpaappa,0,0,False,ABarpaaa,ABarpaaa,4,0,0,False,True,True,ABarpaaa | ABarpaap
+BLMP-1_SYS458.csv,BLMP-1,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,2,ABarpapapa ABarpapapp,0,0,False,ABarpapp,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+BLMP-1_SYS458.csv,BLMP-1,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,1,ABplaapppa,0,0,False,ABplaapa,ABpxaapa,5,0,0,False,False,False,ABpxaapa | ABpxaapp
+BLMP-1_SYS458.csv,BLMP-1,0,ABpl,ABplapa,ABplapap,ABpxapap,4,1,ABplapappa,0,0,False,ABplapaa,ABpxapaa,4,0,0,False,True,False,ABpxapaa | ABpxapap
+BLMP-1_SYS458.csv,BLMP-1,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,8,1,ABplpaapppa,0,0,False,ABplpaaa,ABpxpaaa,7,7.7814956035,0.02380952381,False,False,False,ABpxpaaa | ABpxpaap
+BLMP-1_SYS458.csv,BLMP-1,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,1,ABplppppppp,0,0,False,ABplpppa,ABpxpppa,6,0,0,False,False,False,ABpxpppa | ABpxpppp
+C16A3.4_SYS492.csv,C16A3.4,0,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaaaa,349.98177178,0.48148148148,True,ABalppap,ABalppap/ABarappp,5,276.68916467,0.51515151515,True,False,False,ABalppaa | ABalppap/ABarappp
+C16A3.4_SYS492.csv,C16A3.4,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapap,134.35668341,0.3,True,ABplaaaa,ABarpapa/ABplaaaa,4,131.2180976,0.19047619048,True,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+C16A3.4_SYS492.csv,C16A3.4,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,285.54229885,0.67857142857,True,ABplaapa,ABpxaapa,6,313.65932271,0.66037735849,True,False,False,ABpxaapa | ABpxaapp
+CEBP-1_SYS451.csv,CEBP-1,0,ABal,ABalaaa,ABalaaap,ABalaaap,4,4,ABalaaapal ABalaaapar ABalaaappl ABalaaappr,0,0,False,ABalaaaa,ABalaaaa,4,0,0,False,True,True,ABalaaaa | ABalaaap
+CEBP-1_SYS451.csv,CEBP-1,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,4,ABalpaapaaa ABalpaapaap ABalpaapapa ABalpaapapp,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+CEBP-1_SYS451.csv,CEBP-1,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,3,ABalpappaap ABalpappppa ABalpappppp,0,0,False,ABalpapa,ABalpapa/ABarappa,6,8.0587969828,0.027777777778,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+CEBP-1_SYS451.csv,CEBP-1,0,ABal,ABalppa,ABalppaa,ABalppaa,4,3,ABalppaaaa ABalppaaap ABalppaapp,0,0,False,ABalppap,ABalppap/ABarappp,6,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+CEBP-1_SYS451.csv,CEBP-1,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,2,ABarappppa ABarapppppa,0,0,False,ABarappa,ABalpapa/ABarappa,5,8.0587969828,0.027777777778,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEBP-1_SYS451.csv,CEBP-1,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,4,ABpraaaaaa ABpraaaaap ABpraaaapa ABpraaaappp,0,0,False,ABpraaap,ABalpppp/ABpraaap,5,0,0,False,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEBP-1_SYS451.csv,CEBP-1,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,6,4,ABprpaapap ABprpaappaa ABprpaappap ABprpaapppp,0,0,False,ABprpaaa,ABpxpaaa,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+CEBP-1_SYS451.csv,CEBP-1,0,ABpr,ABprppp,ABprpppa,ABpxpppa,4,1,ABprpppaaa,0,0,False,ABprpppp,ABpxpppp,6,0,0,False,False,False,ABpxpppa | ABpxpppp
+CEBP-1_SYS451.csv,CEBP-1,0,MS,MSapa,MSapaa,MSxpaa,4,3,MSapaaap MSapaapa MSapaapp,0,0,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+CEH-10_SYS427.csv,CEH-10,0,ABal,ABalapa,ABalapap,ABalapxp,5,2,ABalapapaa ABalapapap,105.3244613,0.18181818182,True,ABalapaa,ABalapaa,5,16.099689276,0.04347826087,False,True,False,ABalapaa | ABalapxp
+CEH-10_SYS427.csv,CEH-10,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,4,1,ABplaaaaaa,0,0,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-13_JIM356.csv,CEH-13,21,MS,MSaaa,MSaaaa,MSxaaa,6,5,MSaaaaapa MSaaaaapp MSaaaapaa MSaaaapap MSaaaapp,23.156188491,0.10344827586,True,MSaaap,MSxaap,5,49.672163719,0.11363636364,True,False,False,MSxaaa | MSxaap
+CEH-14_RW10726.csv,CEH-14,0,ABal,ABalaap,ABalaapa,ABalaapa,4,2,ABalaapaaa ABalaapaap,0,0,False,ABalaapp,ABalaapp,5,0,0,False,False,True,ABalaapa | ABalaapp
+CEH-16_SYS101.csv,CEH-16,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,2,ABalpaapaaa ABalpaapaap,30.144543084,0.038461538462,False,ABalpaaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+CEH-16_SYS101.csv,CEH-16,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalpppppaa,0,0,False,ABalpppa,ABalpppa/ABpraaaa,5,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-16_SYS101.csv,CEH-16,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,4,ABaraaapaaa ABaraaapaap ABaraaapapa ABaraaapapp,30.144543084,0.038461538462,False,ABaraaaa,ABaraaaa,4,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+CEH-16_SYS101.csv,CEH-16,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpapppa ABarpapppp,117.56209798,0.05,False,ABarpapa,ABarpapa/ABplaaaa,5,65.6090488,0.14285714286,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-16_SYS101.csv,CEH-16,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,2,ABplaaappa ABplaaappp,117.56209798,0.05,False,ABplaaaa,ABarpapa/ABplaaaa,4,65.6090488,0.14285714286,True,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-16_SYS101.csv,CEH-16,0,ABpl,ABplapa,ABplapap,ABpxapap,4,1,ABplapapaa,0,0,False,ABplapaa,ABpxapaa,4,0,0,False,True,False,ABpxapaa | ABpxapap
+CEH-17_SYS608.csv,CEH-17,0,ABpl,ABplpap,ABplpapa,ABpxpapa,6,1,ABplpapappa,0,0,False,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+CEH-17_SYS608.csv,CEH-17,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,1,ABprpapappa,0,0,False,ABprpapp,ABprpapp,6,0,0,False,True,False,ABprpapp | ABpxpapa
+CEH-2_SYS606.csv,CEH-2,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,1,ABalpaapaap,15.072271542,0.038461538462,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+CEH-2_SYS606.csv,CEH-2,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,1,ABalpappapa,0,0,False,ABalpapa,ABalpapa/ABarappa,6,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+CEH-2_SYS606.csv,CEH-2,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,1,ABaraaapaap,15.072271542,0.038461538462,False,ABaraaaa,ABaraaaa,4,8.4999320005,0.024390243902,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+CEH-20_SYS1010.csv,CEH-20,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapap ABarpaappa ABarpaappp,95.932463546,0.3,True,ABarpaaa,ABarpaaa,4,208.8386962,0.38095238095,True,True,True,ABarpaaa | ABarpaap
+CEH-20_SYS1010.csv,CEH-20,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,1,ABarpapppp,100.76751255,0.25,True,ABarpapa,ABarpapa/ABplaaaa,5,65.6090488,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-20_SYS1010.csv,CEH-20,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaappp,100.76751255,0.25,True,ABplaaaa,ABarpapa/ABplaaaa,5,65.6090488,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-20_SYS1010.csv,CEH-20,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,138.91246971,0.46428571429,True,ABplaapa,ABpxaapa,6,162.23758071,0.33962264151,True,False,False,ABpxaapa | ABpxaapp
+CEH-20_SYS1010.csv,CEH-20,0,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,227.00661904,0.51724137931,True,ABplppaa,ABpxppaa,4,171.12898458,0.36538461538,True,True,False,ABpxppaa | ABpxppap
+CEH-20_SYS1010.csv,CEH-20,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,2,ABplpppaaa ABplpppaap,175.87695891,0.35820895522,True,ABplpppp,ABpxpppp,7,109.64110811,0.375,True,False,False,ABpxpppa | ABpxpppp
+CEH-20_SYS1010.csv,CEH-20,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraapppa ABpraapppp,138.91246971,0.46428571429,True,ABpraapa,ABpxaapa,6,162.23758071,0.33962264151,True,False,False,ABpxaapa | ABpxaapp
+CEH-20_SYS1010.csv,CEH-20,0,ABpr,ABprppa,ABprppap,ABpxppap,5,5,ABprppapaaa ABprppapaap ABprppapap ABprppappa ABprppappp,227.00661904,0.51724137931,True,ABprppaa,ABpxppaa,5,171.12898458,0.36538461538,True,True,False,ABpxppaa | ABpxppap
+CEH-20_SYS1010.csv,CEH-20,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppaaa,175.87695891,0.35820895522,True,ABprpppp,ABpxpppp,5,109.64110811,0.375,True,True,False,ABpxpppa | ABpxpppp
+CEH-20_SYS1010.csv,CEH-20,0,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaapap,154.37458994,0.48275862069,True,MSaaap,MSxaap,5,173.85257302,0.40909090909,True,False,False,MSxaaa | MSxaap
+CEH-20_SYS1010.csv,CEH-20,0,MS,MSapp,MSappp,MSxppp,4,4,MSapppaa MSapppap MSappppa MSappppp,268.45937874,0.625,True,MSappa,MSxppa,4,205.24996117,0.46031746032,True,True,False,MSxppa | MSxppp
+CEH-20_SYS1010.csv,CEH-20,0,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,268.45937874,0.625,True,MSpppa,MSxppa,4,205.24996117,0.46031746032,True,True,False,MSxppa | MSxppp
+CEH-20_SYS432.csv,CEH-20,2,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapap ABarpaappa ABarpaappp,95.932463546,0.3,True,ABarpaaa,ABarpaaa,4,208.8386962,0.38095238095,True,True,True,ABarpaaa | ABarpaap
+CEH-20_SYS432.csv,CEH-20,2,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpapppa ABarpapppp,100.76751255,0.25,True,ABarpapa,ABarpapa/ABplaaaa,5,65.6090488,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-20_SYS432.csv,CEH-20,2,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaappp,100.76751255,0.25,True,ABplaaaa,ABarpapa/ABplaaaa,4,65.6090488,0.2380952381,True,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-20_SYS432.csv,CEH-20,2,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,138.91246971,0.46428571429,True,ABplaapa,ABpxaapa,6,162.23758071,0.33962264151,True,False,False,ABpxaapa | ABpxaapp
+CEH-20_SYS432.csv,CEH-20,2,ABpl,ABplpap,ABplpapa,ABpxpapa,6,1,ABplpapappa,159.89616155,0.38709677419,True,ABplpapp,ABplpapp,5,173.1276961,0.47058823529,True,False,False,ABplpapp | ABpxpapa
+CEH-20_SYS432.csv,CEH-20,2,ABpl,ABplppa,ABplppap,ABpxppap,5,5,ABplppapaaa ABplppapaap ABplppapap ABplppappa ABplppappp,227.00661904,0.51724137931,True,ABplppaa,ABpxppaa,4,171.12898458,0.36538461538,True,False,False,ABpxppaa | ABpxppap
+CEH-20_SYS432.csv,CEH-20,2,ABpl,ABplppp,ABplpppa,ABpxpppa,5,2,ABplpppaaa ABplpppaap,175.87695891,0.35820895522,True,ABplpppp,ABpxpppp,7,109.64110811,0.375,True,False,False,ABpxpppa | ABpxpppp
+CEH-20_SYS432.csv,CEH-20,2,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraapppa ABpraapppp,138.91246971,0.46428571429,True,ABpraapa,ABpxaapa,5,162.23758071,0.33962264151,True,False,False,ABpxaapa | ABpxaapp
+CEH-20_SYS432.csv,CEH-20,2,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,7,1,ABprpaaaapp,217.8818769,0.42857142857,True,ABprpaap,ABpxpaap,5,261.50101583,0.51351351351,True,False,False,ABpxpaaa | ABpxpaap
+CEH-20_SYS432.csv,CEH-20,2,ABpr,ABprpap,ABprpapp,ABprpapp,8,2,ABprpappapa ABprpappapp,63.907291822,0.2,True,ABprpapa,ABpxpapa,6,159.89616155,0.38709677419,True,False,False,ABprpapp | ABpxpapa
+CEH-20_SYS432.csv,CEH-20,2,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppaaa ABprpppaap,175.87695891,0.35820895522,True,ABprpppp,ABpxpppp,6,109.64110811,0.375,True,False,False,ABpxpppa | ABpxpppp
+CEH-20_SYS432.csv,CEH-20,2,MS,MSapp,MSappp,MSxppp,4,4,MSapppaa MSapppap MSappppa MSappppp,268.45937874,0.625,True,MSappa,MSxppa,4,205.24996117,0.46031746032,True,True,False,MSxppa | MSxppp
+CEH-20_SYS432.csv,CEH-20,2,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,268.45937874,0.625,True,MSpppa,MSxppa,4,205.24996117,0.46031746032,True,True,False,MSxppa | MSxppp
+CEH-22_SYS141.csv,CEH-22,0,MS,MSaap,MSaapa,MSxapa,6,3,MSaapaaaa MSaapaaap MSaapaapp,9.5753339398,0.037037037037,False,MSaapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+CEH-22_SYS141.csv,CEH-22,0,MS,MSpaa,MSpaaa,MSxaaa,6,1,MSpaaaapp,0,0,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+CEH-22_SYS141.csv,CEH-22,0,MS,MSpap,MSpapa,MSxapa,6,3,MSpapaaaa MSpapaaap MSpapaapp,9.5753339398,0.037037037037,False,MSpapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+CEH-27_SYS89.csv,CEH-27,8,ABal,ABalaaa,ABalaaaa,ABalaaaa,4,2,ABalaaaarl ABalaaaarr,140.84790438,0.23684210526,True,ABalaaap,ABalaaap,4,0,0,False,True,True,ABalaaaa | ABalaaap
+CEH-27_SYS89.csv,CEH-27,8,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,1,ABaraaapapp,60.289086168,0.11538461538,True,ABaraaaa,ABaraaaa,4,1232.4901401,0.51219512195,True,False,False,ABalpaap/ABaraaap | ABaraaaa
+CEH-27_SYS89.csv,CEH-27,8,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,5,ABarappaaa ABarappaap ABarappapaa ABarappapap ABarappapp,2675.5205983,0.97222222222,True,ABarappp,ABalppap/ABarappp,7,217.72262138,0.15151515152,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-27_SYS89.csv,CEH-27,8,ABpl,ABplppa,ABplppaa,ABpxppaa,4,4,ABplppaaaa ABplppaaap ABplppaapa ABplppaapp,3445.9154623,0.94230769231,True,ABplppap,ABpxppap,4,23.895433583,0.068965517241,False,True,False,ABpxppaa | ABpxppap
+CEH-27_SYS89.csv,CEH-27,8,ABpr,ABprppa,ABprppaa,ABpxppaa,4,4,ABprppaaaa ABprppaaap ABprppaapa ABprppaapp,3445.9154623,0.94230769231,True,ABprppap,ABpxppap,4,23.895433583,0.068965517241,False,True,False,ABpxppaa | ABpxppap
+CEH-27_SYS89.csv,CEH-27,8,MS,MSapp,MSappa,MSxppa,4,1,MSappapa,77.662147469,0.063492063492,False,MSappp,MSxppp,4,22.371614895,0.083333333333,False,True,False,MSxppa | MSxppp
+CEH-27_SYS89.csv,CEH-27,8,MS,MSpaa,MSpaaa,MSxaaa,6,6,MSpaaaaa MSpaaaapa MSpaaaapp MSpaaapa MSpaaappa MSpaaappp,1752.1515958,1,True,MSpaap,MSxaap,3,161.43453209,0.27272727273,True,False,False,MSxaaa | MSxaap
+CEH-30_SYS744.csv,CEH-30,0,ABal,ABalapp,ABalappa,ABalappa,4,2,ABalappapa ABalappapp,44.786814762,0.076923076923,False,ABalappp,ABalapxp,6,18.586669641,0.068181818182,False,False,False,ABalappa | ABalapxp
+CEH-30_SYS744.csv,CEH-30,0,ABal,ABalpaa,ABalpaaa,ABalpaaa/ABarapaa,4,2,ABalpaaapa ABalpaaapp,27.73002052,0.045454545455,False,ABalpaap,ABalpaap/ABaraaap,6,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+CEH-30_SYS744.csv,CEH-30,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,7,2,ABalppapapa ABalppapapp,9.0717758908,0.030303030303,False,ABalppaa,ABalppaa,4,14.582573824,0.037037037037,False,False,False,ABalppaa | ABalppap/ABarappp
+CEH-30_SYS744.csv,CEH-30,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppaad,64.247739283,0.15384615385,True,ABalpppa,ABalpppa/ABpraaaa,6,23.465548664,0.065217391304,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-30_SYS744.csv,CEH-30,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,3,ABarpapaaa ABarpapaapa ABarpapaapp,78.73085856,0.14285714286,True,ABarpapp,ABarpapp/ABplaaap,4,33.589170851,0.1,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-30_SYS744.csv,CEH-30,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,3,ABplaaaaaa ABplaaaaapa ABplaaaaapp,78.73085856,0.14285714286,True,ABplaaap,ABarpapp/ABplaaap,4,33.589170851,0.1,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-30_SYS744.csv,CEH-30,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapaapa,5.4079193571,0.018867924528,False,ABplaapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CEH-30_SYS744.csv,CEH-30,0,ABpl,ABplapa,ABplapaa,ABpxapaa,4,2,ABplapaaaa ABplapaaap,727.07960573,0.28301886792,True,ABplapap,ABpxapap,4,17.957297546,0.046511627907,False,True,False,ABpxapaa | ABpxapap
+CEH-30_SYS744.csv,CEH-30,0,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplapppaa ABplapppap,151.73568767,0.18367346939,True,ABplappa,ABpxappa,4,11.821518711,0.05,False,True,False,ABpxappa | ABpxappp
+CEH-30_SYS744.csv,CEH-30,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapaapa,5.4079193571,0.018867924528,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CEH-30_SYS744.csv,CEH-30,0,ABpr,ABprapa,ABprapaa,ABpxapaa,4,2,ABprapaaaa ABprapaaap,727.07960573,0.28301886792,True,ABprapap,ABpxapap,4,17.957297546,0.046511627907,False,True,False,ABpxapaa | ABpxapap
+CEH-30_SYS744.csv,CEH-30,0,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprapppaa ABprapppap,151.73568767,0.18367346939,True,ABprappa,ABpxappa,4,11.821518711,0.05,False,True,False,ABpxappa | ABpxappp
+CEH-30_SYS744.csv,CEH-30,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,2,ABprpapapaa ABprpapapap,131.67919187,0.29032258065,True,ABprpapp,ABprpapp,8,42.604861215,0.066666666667,False,False,False,ABprpapp | ABpxpapa
+CEH-31_SYS175.csv,CEH-31,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,3,ABarpaaaaa ABarpaaaap ABarpaaapa,120.48386319,0.071428571429,False,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+CEH-31_SYS175.csv,CEH-31,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,3,ABplaaaaaa ABplaaaaapa ABplaaaaapp,0,0,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-31_SYS175.csv,CEH-31,0,ABpl,ABplapa,ABplapaa,ABpxapaa,5,3,ABplapaaaa ABplapaaapa ABplapaaapp,297.15427365,0.24528301887,True,ABplapap,ABpxapap,4,11.971531698,0.046511627907,False,False,False,ABpxapaa | ABpxapap
+CEH-31_SYS175.csv,CEH-31,0,ABpr,ABprapa,ABprapaa,ABpxapaa,4,2,ABprapaaaa ABprapaaap,297.15427365,0.24528301887,True,ABprapap,ABpxapap,4,11.971531698,0.046511627907,False,True,False,ABpxapaa | ABpxapap
+CEH-31_SYS175.csv,CEH-31,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,4,1,ABprpaappp,10.057731378,0.027027027027,False,ABprpaaa,ABpxpaaa,5,7.7814956035,0.02380952381,False,False,False,ABpxpaaa | ABpxpaap
+CEH-31_SYS867.csv,CEH-31,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,2,ABarpaaaaa ABarpaaaap,120.48386319,0.071428571429,False,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+CEH-31_SYS867.csv,CEH-31,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,3,ABarpapaaa ABarpapaapa ABarpapaapp,0,0,False,ABarpapp,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-31_SYS867.csv,CEH-31,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapappa,11.971531698,0.046511627907,False,ABprapaa,ABpxapaa,4,297.15427365,0.24528301887,True,True,False,ABpxapaa | ABpxapap
+CEH-32_SYS85.csv,CEH-32,3,ABal,ABalpaa,ABalpaaa,ABalpaaa/ABarapaa,4,2,ABalpaaaaa ABalpaaaap,443.68032832,0.40909090909,True,ABalpaap,ABalpaap/ABaraaap,6,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+CEH-32_SYS85.csv,CEH-32,3,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaaap,2072.3224469,0.85714285714,True,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+CEH-32_SYS85.csv,CEH-32,3,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapaa,50.383756277,0.15,True,ABplaaaa,ABarpapa/ABplaaaa,4,26.24361952,0.095238095238,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-32_SYS85.csv,CEH-32,3,ABpl,ABplaap,ABplaapp,ABpxaapp,4,1,ABplaappaa,15.434718857,0.035714285714,False,ABplaapa,ABpxaapa,6,43.263354857,0.1320754717,True,False,False,ABpxaapa | ABpxaapp
+CEH-32_SYS85.csv,CEH-32,3,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraappaa,15.434718857,0.035714285714,False,ABpraapa,ABpxaapa,6,43.263354857,0.1320754717,True,False,False,ABpxaapa | ABpxaapp
+CEH-32_SYS85.csv,CEH-32,3,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,2,ABprpaaapa ABprpaaapp,54.470469224,0.14285714286,True,ABprpaap,ABpxpaap,4,30.173194134,0.081081081081,False,False,False,ABpxpaaa | ABpxpaap
+CEH-32_SYS85.csv,CEH-32,3,MS,MSaaa,MSaaaa,MSxaaa,5,3,MSaaaaaa MSaaaaapa MSaaaaapp,0,0,False,MSaaap,MSxaap,6,142.80747069,0.15909090909,True,False,False,MSxaaa | MSxaap
+CEH-32_SYS85.csv,CEH-32,3,MS,MSpaa,MSpaap,MSxaap,3,2,MSpaapaa MSpaapap,142.80747069,0.15909090909,True,MSpaaa,MSxaaa,6,0,0,False,False,False,MSxaaa | MSxaap
+CEH-34_SYS173.csv,CEH-34,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappaaa ABalpappaap,31.453134829,0.085714285714,False,ABalpapa,ABalpapa/ABarappa,6,16.117593966,0.055555555556,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+CEH-34_SYS173.csv,CEH-34,0,MS,MSaap,MSaapa,MSxapa,6,4,MSaapaaaa MSaapaaap MSaapaapa MSaapaapp,2135.2994686,0.85185185185,True,MSaapp,MSxapp,4,29.105938339,0.095238095238,False,False,False,MSxapa | MSxapp
+CEH-34_SYS173.csv,CEH-34,0,MS,MSapp,MSappa,MSxppa,4,2,MSappapa MSappapp,743.33769721,0.66666666667,True,MSappp,MSxppp,4,22.371614895,0.083333333333,False,True,False,MSxppa | MSxppp
+CEH-34_SYS173.csv,CEH-34,0,MS,MSpap,MSpapa,MSxapa,6,4,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp,2135.2994686,0.85185185185,True,MSpapp,MSxapp,4,29.105938339,0.095238095238,False,False,False,MSxapa | MSxapp
+CEH-34_SYS173.csv,CEH-34,0,MS,MSppp,MSpppa,MSxppa,4,2,MSpppapa MSpppapp,743.33769721,0.66666666667,True,MSpppp,MSxppp,4,22.371614895,0.083333333333,False,True,False,MSxppa | MSxppp
+CEH-36_SYS653.csv,CEH-36,29,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,4,ABaraaapaaa ABaraaapaap ABaraaapapa ABaraaapapp,241.15634467,0.26923076923,True,ABaraaaa,ABaraaaa,4,8.4999320005,0.024390243902,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+CEH-36_SYS653.csv,CEH-36,29,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,4,2,ABarappapa ABarappapp,40.293984914,0.083333333333,False,ABarappp,ABalppap/ABarappp,5,22.679439727,0.060606060606,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-36_SYS653.csv,CEH-36,29,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapp,0,0,False,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+CEH-36_SYS653.csv,CEH-36,29,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpappaa ABarpappap,0,0,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-36_SYS653.csv,CEH-36,29,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,2,ABplaaapaa ABplaaapap,0,0,False,ABplaaaa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-36_SYS653.csv,CEH-36,29,ABpl,ABplaap,ABplaapa,ABpxaapa,6,4,ABplaapaapp ABplaapapa ABplaapappa ABplaapappp,5.4079193571,0.018867924528,False,ABplaapp,ABpxaapp,4,77.173594283,0.21428571429,True,False,False,ABpxaapa | ABpxaapp
+CEH-36_SYS653.csv,CEH-36,29,ABpr,ABpraap,ABpraapa,ABpxaapa,5,3,ABpraapaapp ABpraapapa ABpraapapp,5.4079193571,0.018867924528,False,ABpraapp,ABpxaapp,4,77.173594283,0.21428571429,True,False,False,ABpxaapa | ABpxaapp
+CEH-40_SYS180.csv,CEH-40,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapap ABarpaappa ABarpaappp,0,0,False,ABarpaaa,ABarpaaa,4,48.193545278,0.11904761905,True,True,True,ABarpaaa | ABarpaap
+CEH-40_SYS180.csv,CEH-40,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,1,ABarpapppp,83.972927128,0.15,True,ABarpapa,ABarpapa/ABplaaaa,5,91.85266832,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-40_SYS180.csv,CEH-40,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaappp,83.972927128,0.15,True,ABplaaaa,ABarpapa/ABplaaaa,5,91.85266832,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-40_SYS180.csv,CEH-40,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,100.32567257,0.35714285714,True,ABplaapa,ABpxaapa,6,64.895032285,0.15094339623,True,False,False,ABpxaapa | ABpxaapp
+CEH-40_SYS180.csv,CEH-40,0,ABpl,ABplapa,ABplapaa,ABpxapaa,4,1,ABplapaapp,31.612156771,0.056603773585,False,ABplapap,ABpxapap,4,53.871892639,0.18604651163,True,True,False,ABpxapaa | ABpxapap
+CEH-40_SYS180.csv,CEH-40,0,ABpl,ABplapp,ABplappa,ABpxappa,4,4,ABplappaaa ABplappaap ABplappapa ABplappapp,100.48290904,0.275,True,ABplappp,ABpxappp,4,50.578562557,0.14285714286,True,True,False,ABpxappa | ABpxappp
+CEH-40_SYS180.csv,CEH-40,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraapppa ABpraapppp,100.32567257,0.35714285714,True,ABpraapa,ABpxaapa,7,64.895032285,0.15094339623,True,False,False,ABpxaapa | ABpxaapp
+CEH-40_SYS180.csv,CEH-40,0,ABpr,ABprapp,ABprappa,ABpxappa,4,4,ABprappaaa ABprappaap ABprappapa ABprappapp,100.48290904,0.275,True,ABprappp,ABpxappp,4,50.578562557,0.14285714286,True,True,False,ABpxappa | ABpxappp
+CEH-40_SYS180.csv,CEH-40,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,1,ABprpappaaa,127.81458364,0.26666666667,True,ABprpapa,ABpxpapa,6,103.46222218,0.1935483871,True,False,False,ABprpapp | ABpxpapa
+CEH-40_SYS180.csv,CEH-40,0,ABpr,ABprppa,ABprppap,ABpxppap,4,4,ABprppapaa ABprppapap ABprppappa ABprppappp,107.52945112,0.24137931034,True,ABprppaa,ABpxppaa,4,38.892951042,0.096153846154,False,True,False,ABpxppaa | ABpxppap
+CEH-40_SYS180.csv,CEH-40,0,C,Cpp,Cppp,Cxpp,4,2,Cppppa Cppppp,82.530138238,0.23404255319,True,Cppa,Cxpa,4,109.44370409,0.2972972973,True,True,False,Cxpa | Cxpp
+CEH-40_SYS180.csv,CEH-40,0,MS,MSapp,MSappp,MSxppp,4,1,MSapppap,134.22968937,0.25,True,MSappa,MSxppa,4,116.4932212,0.28571428571,True,True,False,MSxppa | MSxppp
+CEH-40_SYS180.csv,CEH-40,0,MS,MSppp,MSpppp,MSxppp,4,1,MSppppap,134.22968937,0.25,True,MSpppa,MSxppa,4,116.4932212,0.28571428571,True,True,False,MSxppa | MSxppp
+CEH-41_SYS425.csv,CEH-41,0,ABal,ABalapa,ABalapaa,ABalapaa,5,1,ABalapaappa,32.199378552,0.086956521739,False,ABalapap,ABalapxp,6,43.368895828,0.15909090909,True,False,False,ABalapaa | ABalapxp
+CEH-41_SYS425.csv,CEH-41,0,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappapp,44.786814762,0.076923076923,False,ABalappp,ABalapxp,7,43.368895828,0.15909090909,True,False,False,ABalappa | ABalapxp
+CEH-41_SYS425.csv,CEH-41,0,ABal,ABalppa,ABalppaa,ABalppaa,4,3,ABalppaaaa ABalppaaap ABalppaapa,0,0,False,ABalppap,ABalppap/ABarappp,6,22.679439727,0.075757575758,False,False,False,ABalppaa | ABalppap/ABarappp
+CEH-41_SYS425.csv,CEH-41,0,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,5,1,ABalpppaaa,31.287398218,0.086956521739,False,ABalpppp,ABalpppp/ABpraaap,7,64.247739283,0.11538461538,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-41_SYS425.csv,CEH-41,0,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,1,ABaraaaaaa,25.499796002,0.073170731707,False,ABaraaap,ABalpaap/ABaraaap,6,45.216814626,0.11538461538,True,False,False,ABalpaap/ABaraaap | ABaraaaa
+CEH-41_SYS425.csv,CEH-41,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapp,26.24361952,0.095238095238,False,ABarpapp,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-41_SYS425.csv,CEH-41,0,ABpl,ABplapp,ABplappa,ABpxappa,4,2,ABplappaaa ABplappapa,17.732278066,0.075,False,ABplappp,ABpxappp,3,28.099201421,0.10204081633,True,False,False,ABpxappa | ABpxappp
+CEH-41_SYS425.csv,CEH-41,0,ABpl,ABplppa,ABplppaa,ABpxppaa,5,1,ABplppaaap,31.114360833,0.076923076923,False,ABplppap,ABpxppap,5,23.895433583,0.068965517241,False,True,False,ABpxppaa | ABpxppap
+CEH-41_SYS425.csv,CEH-41,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapap,42.453059046,0.074626865672,False,ABplpppp,ABpxpppp,7,54.820554053,0.15625,True,False,False,ABpxpppa | ABpxpppp
+CEH-41_SYS425.csv,CEH-41,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,2,ABpraaaaap ABpraaaappp,31.287398218,0.086956521739,False,ABpraaap,ABalpppp/ABpraaap,5,64.247739283,0.11538461538,True,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-41_SYS425.csv,CEH-41,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraappaa,38.586797141,0.17857142857,True,ABpraapa,ABpxaapa,5,48.671274214,0.11320754717,True,False,False,ABpxaapa | ABpxaapp
+CEH-41_SYS425.csv,CEH-41,0,ABpr,ABprapp,ABprappa,ABpxappa,4,1,ABprappapa,17.732278066,0.075,False,ABprappp,ABpxappp,4,28.099201421,0.10204081633,True,True,False,ABpxappa | ABpxappp
+CEH-41_SYS425.csv,CEH-41,0,ABpr,ABprpap,ABprpapp,ABprpapp,6,1,ABprpappaaa,42.604861215,0.13333333333,False,ABprpapa,ABpxpapa,5,18.811313124,0.064516129032,False,False,False,ABprpapp | ABpxpapa
+CEH-43_SYS90.csv,CEH-43,46,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppapaa ABprpppapap,42.453059046,0.074626865672,False,ABprpppp,ABpxpppp,6,18.273518018,0.0625,False,False,False,ABpxpppa | ABpxpppp
+CEH-44_SYS672.csv,CEH-44,0,ABal,ABalapa,ABalapap,ABalapxp,6,1,ABalapapaa,86.737791656,0.25,True,ABalapaa,ABalapaa,4,128.79751421,0.26086956522,True,False,False,ABalapaa | ABalapxp
+CEH-44_SYS672.csv,CEH-44,0,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappaaa,44.786814762,0.076923076923,False,ABalappp,ABalapxp,6,86.737791656,0.25,True,False,False,ABalappa | ABalapxp
+CEH-44_SYS672.csv,CEH-44,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapp,40.161287732,0.095238095238,False,ABarpaap,ABarpaap,4,95.932463546,0.3,True,True,True,ABarpaaa | ABarpaap
+CEH-44_SYS672.csv,CEH-44,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,233.35770625,0.38461538462,True,ABplppap,ABpxppap,4,262.84976941,0.55172413793,True,True,False,ABpxppaa | ABpxppap
+CEH-45_SYS634.csv,CEH-45,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppppp,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,6,46.931097327,0.04347826087,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-45_SYS634.csv,CEH-45,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,4,2,ABarappaaa ABarappaap,338.46947328,0.19444444444,True,ABarappp,ABalppap/ABarappp,5,9.0717758908,0.030303030303,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-45_SYS634.csv,CEH-45,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,1,ABplaappap,7.7173594283,0.035714285714,False,ABplaapa,ABpxaapa,5,0,0,False,False,False,ABpxaapa | ABpxaapp
+CEH-45_SYS634.csv,CEH-45,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,2,ABplpaapppa ABplpaapppp,261.50101583,0.21621621622,True,ABplpaaa,ABpxpaaa,7,31.125982414,0.071428571429,False,False,False,ABpxpaaa | ABpxpaap
+CEH-45_SYS634.csv,CEH-45,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,1,ABpraaapppp,16.061934821,0.038461538462,False,ABpraaaa,ABalpppa/ABpraaaa,4,46.931097327,0.04347826087,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-45_SYS634.csv,CEH-45,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraappap,7.7173594283,0.035714285714,False,ABpraapa,ABpxaapa,4,0,0,False,True,False,ABpxaapa | ABpxaapp
+CEH-48_SYS402.csv,CEH-48,0,ABal,ABalapp,ABalappp,ABalapxp,8,1,ABalapppaap,12.391113094,0.045454545455,False,ABalappa,ABalappa,4,0,0,False,False,False,ABalappa | ABalapxp
+CEH-48_SYS402.csv,CEH-48,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,2,ABalpapapaa ABalpapapap,8.0587969828,0.027777777778,False,ABalpapp,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+CEH-48_SYS402.csv,CEH-48,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,2,ABalpppppaa ABalpppppap,0,0,False,ABalpppa,ABalpppa/ABpraaaa,5,7.8218495545,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-48_SYS402.csv,CEH-48,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,6,4,ABarappppaa ABarappppap ABarapppppa ABarapppppp,18.143551782,0.045454545455,False,ABarappa,ABalpapa/ABarappa,4,8.0587969828,0.027777777778,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-48_SYS402.csv,CEH-48,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,1,ABplaaaaapa,13.12180976,0.047619047619,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CEH-48_SYS402.csv,CEH-48,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapappa,5.4079193571,0.018867924528,False,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+CEH-48_SYS402.csv,CEH-48,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,2,ABplpaappaa ABplpaappap,0,0,False,ABplpaaa,ABpxpaaa,5,15.562991207,0.047619047619,False,False,False,ABpxpaaa | ABpxpaap
+CEH-48_SYS402.csv,CEH-48,0,ABpl,ABplppp,ABplpppp,ABpxpppp,6,2,ABplppppaaa ABplppppaap,0,0,False,ABplpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+CEH-48_SYS402.csv,CEH-48,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapappa,5.4079193571,0.018867924528,False,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+CEH-48_SYS402.csv,CEH-48,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,6,2,ABprpaappaa ABprpaappap,0,0,False,ABprpaaa,ABpxpaaa,6,15.562991207,0.047619047619,False,True,False,ABpxpaaa | ABpxpaap
+CEH-48_SYS402.csv,CEH-48,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,3,ABprpappaap ABprpappapa ABprpappapp,0,0,False,ABprpapa,ABpxpapa,5,9.4056565619,0.032258064516,False,False,False,ABprpapp | ABpxpapa
+CEH-48_SYS402.csv,CEH-48,0,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppaaa,0,0,False,ABprpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+CEH-5_SYS424.csv,CEH-5,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,4,2,ABarappaap ABarappapa,4698.278641,1,True,ABarappp,ABalppap/ABarappp,5,426.37346687,0.36363636364,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-6_RW10871.csv,CEH-6,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,7,2,ABplpaaaapa ABplpaaaapp,15.562991207,0.047619047619,False,ABplpaap,ABpxpaap,6,0,0,False,False,False,ABpxpaaa | ABpxpaap
+CEH-6_RW10871.csv,CEH-6,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,2,ABplppppapa ABplppppapp,9.1367590088,0.03125,False,ABplpppa,ABpxpppa,5,36.388336325,0.044776119403,False,False,False,ABpxpppa | ABpxpppp
+CEH-6_RW10871.csv,CEH-6,0,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,6,2,ABprpaaaapa ABprpaaaapp,15.562991207,0.047619047619,False,ABprpaap,ABpxpaap,5,0,0,False,False,False,ABpxpaaa | ABpxpaap
+CEH-6_RW10871.csv,CEH-6,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,2,ABprpappapa ABprpappapp,0,0,False,ABprpapa,ABpxpapa,4,0,0,False,False,False,ABprpapp | ABpxpapa
+CEH-6_RW10871.csv,CEH-6,0,ABpr,ABprppp,ABprpppp,ABpxpppp,5,2,ABprppppapa ABprppppapp,9.1367590088,0.03125,False,ABprpppa,ABpxpppa,5,36.388336325,0.044776119403,False,True,False,ABpxpppa | ABpxpppp
+CEH-6_RW10871.csv,CEH-6,0,MS,MSaap,MSaapa,MSxapa,6,1,MSaapapa,0,0,False,MSaapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+CEH-6_RW10871.csv,CEH-6,0,MS,MSpap,MSpapa,MSxapa,6,1,MSpapapa,0,0,False,MSpapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+CEH-60_SYS675.csv,CEH-60,0,MS,MSpaa,MSpaaa,MSxaaa,6,2,MSpaaappa MSpaaappp,0,0,False,MSpaap,MSxaap,3,43.463143255,0.11363636364,True,False,False,MSxaaa | MSxaap
+CEH-74_SYS136.csv,CEH-74,55,ABal,ABalapp,ABalappa,ABalappa,5,1,ABalappaaa,0,0,False,ABalappp,ABalapxp,7,12.391113094,0.045454545455,False,False,False,ABalappa | ABalapxp
+CEH-74_SYS136.csv,CEH-74,55,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,2,ABalppppapa ABalppppapp,48.185804462,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,6,15.643699109,0.04347826087,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-74_SYS136.csv,CEH-74,55,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,2,ABarapapapa ABarapapapp,62.906269658,0.14285714286,True,ABarapaa,ABalpaaa/ABarapaa,5,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+CEH-74_SYS136.csv,CEH-74,55,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,1,ABarapppaa,31.751215618,0.090909090909,False,ABarappa,ABalpapa/ABarappa,5,24.176390948,0.083333333333,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-74_SYS136.csv,CEH-74,55,ABpr,ABprpaa,ABprpaap,ABpxpaap,7,1,ABprpaapap,30.173194134,0.054054054054,False,ABprpaaa,ABpxpaaa,7,38.907478017,0.11904761905,True,True,False,ABpxpaaa | ABpxpaap
+CEH-74_SYS136.csv,CEH-74,55,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppapp,9.1367590088,0.03125,False,ABprpppa,ABpxpppa,5,24.258890884,0.029850746269,False,False,False,ABpxpppa | ABpxpppp
+CEH-74_SYS136.csv,CEH-74,55,MS,MSapp,MSappp,MSxppp,4,1,MSapppaa,11.185807448,0.041666666667,False,MSappa,MSxppa,4,44.378369982,0.12698412698,True,True,False,MSxppa | MSxppp
+CEH-74_SYS136.csv,CEH-74,55,MS,MSpaa,MSpaap,MSxaap,4,1,MSpaapp,37.25412279,0.11363636364,True,MSpaaa,MSxaaa,6,54.03110648,0.24137931034,True,False,False,MSxaaa | MSxaap
+CEH-74_SYS136.csv,CEH-74,55,MS,MSppa,MSppap,MSxpap,4,4,MSppapaa MSppapap MSppappa MSppappp,34.907059953,0.12121212121,True,MSppaa,MSxpaa,4,47.121744918,0.12280701754,True,True,False,MSxpaa | MSxpap
+CEH-74_SYS136.csv,CEH-74,55,MS,MSppp,MSpppp,MSxppp,4,1,MSppppap,11.185807448,0.041666666667,False,MSpppa,MSxppa,4,44.378369982,0.12698412698,True,True,False,MSxppa | MSxppp
+CEH-8_SYS1048.csv,CEH-8,0,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,6,2,ABalpppaaa ABalpppaap,31.287398218,0.065217391304,False,ABalpppp,ABalpppp/ABpraaap,8,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-8_SYS1048.csv,CEH-8,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,2,ABpraaaaaa ABpraaaaap,31.287398218,0.065217391304,False,ABpraaap,ABalpppp/ABpraaap,6,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CEH-83_SYS396.csv,CEH-83,72,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,1,ABarappapaa,88.646766811,0.25,True,ABarappp,ABalppap/ABarappp,6,58.966543291,0.13636363636,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CEH-83_SYS396.csv,CEH-83,72,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaaaa,88.353271722,0.24561403509,True,MSppap,MSxpap,4,95.99441487,0.24242424242,True,True,False,MSxpaa | MSxpap
+CEH-83_SYS396.csv,CEH-83,72,MS,MSppp,MSpppa,MSxppa,2,1,MSpppapa,72.114851222,0.19047619048,True,MSpppp,MSxppp,4,123.04388192,0.20833333333,True,False,False,MSxppa | MSxppp
+CES-2_SYS443.csv,CES-2,0,ABal,ABalaaa,ABalaaap,ABalaaap,5,2,ABalaaapprl ABalaaapprr,11.365961219,0.033333333333,False,ABalaaaa,ABalaaaa,4,30.181693797,0.078947368421,False,False,True,ABalaaaa | ABalaaap
+CES-2_SYS443.csv,CES-2,0,ABal,ABalaap,ABalaapp,ABalaapp,4,2,ABalaappppa ABalaappppp,41.719395347,0.125,True,ABalaapa,ABalaapa,3,18.138944313,0.035714285714,False,False,True,ABalaapa | ABalaapp
+CES-2_SYS443.csv,CES-2,0,ABal,ABalapa,ABalapap,ABalapxp,5,2,ABalapappaa ABalapappap,6.1955565468,0.022727272727,False,ABalapaa,ABalapaa,4,32.199378552,0.086956521739,False,False,False,ABalapaa | ABalapxp
+CES-2_SYS443.csv,CES-2,0,ABal,ABalapp,ABalappp,ABalapxp,6,4,ABalapppapa ABalapppapp ABalappppaa ABalappppap,6.1955565468,0.022727272727,False,ABalappa,ABalappa,4,44.786814762,0.076923076923,False,False,False,ABalappa | ABalapxp
+CES-2_SYS443.csv,CES-2,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,3,ABalppapapa ABalppapppa ABalppapppp,27.215327673,0.075757575758,False,ABalppaa,ABalppaa,4,116.66059059,0.25925925926,True,False,False,ABalppaa | ABalppap/ABarappp
+CES-2_SYS443.csv,CES-2,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,4,ABaraaapaaa ABaraaapaap ABaraaapapa ABaraaapapp,15.072271542,0.038461538462,False,ABaraaaa,ABaraaaa,4,76.499388005,0.14634146341,True,False,False,ABalpaap/ABaraaap | ABaraaaa
+CES-2_SYS443.csv,CES-2,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapp,48.193545278,0.14285714286,True,ABarpaap,ABarpaap,4,19.186492709,0.1,False,True,True,ABarpaaa | ABarpaap
+CES-2_SYS443.csv,CES-2,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,2,ABarpapaapa ABarpapaapp,91.85266832,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CES-2_SYS443.csv,CES-2,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,2,ABplaaaaapa ABplaaaaapp,91.85266832,0.047619047619,False,ABplaaap,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CES-2_SYS443.csv,CES-2,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,4,ABplaapaapa ABplaapaapp ABplaapappa ABplaapappp,10.815838714,0.037735849057,False,ABplaapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CES-2_SYS443.csv,CES-2,0,ABpl,ABplapa,ABplapaa,ABpxapaa,5,2,ABplapaaapa ABplapaaapp,94.836470313,0.20754716981,True,ABplapap,ABpxapap,4,41.900360942,0.16279069767,True,False,False,ABpxapaa | ABpxapap
+CES-2_SYS443.csv,CES-2,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,6,2,ABpraaapppa ABpraaapppp,96.371608924,0.15384615385,True,ABpraaaa,ABalpppa/ABpraaaa,4,31.287398218,0.086956521739,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CES-2_SYS443.csv,CES-2,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,4,ABpraapaapa ABpraapaapp ABpraapappa ABpraapappp,10.815838714,0.037735849057,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CES-2_SYS443.csv,CES-2,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapappa,41.900360942,0.16279069767,True,ABprapaa,ABpxapaa,4,94.836470313,0.20754716981,True,True,False,ABpxapaa | ABpxapap
+CES-2_SYS443.csv,CES-2,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppaaaa ABprpppaaap,12.129445442,0.029850746269,False,ABprpppp,ABpxpppp,4,45.683795044,0.15625,True,False,False,ABpxpppa | ABpxpppp
+CES-2_SYS443.csv,CES-2,0,MS,MSpaa,MSpaaa,MSxaaa,6,4,MSpaaaapa MSpaaaapp MSpaaappa MSpaaappp,23.156188491,0.10344827586,True,MSpaap,MSxaap,3,12.41804093,0.022727272727,False,False,False,MSxaaa | MSxaap
+CFI-1_SYS611.csv,CFI-1,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,2,ABalppapppa ABalppapppp,0,0,False,ABalppaa,ABalppaa,4,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+CFI-1_SYS611.csv,CFI-1,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,1,ABarapppppp,0,0,False,ABarappa,ABalpapa/ABarappa,4,0,0,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CND-1_RW10434.csv,CND-1,5,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,3,ABalpapapaa ABalpapapap ABalpapapp,668.88014957,0.38888888889,True,ABalpapp,ABalpapp/ABarapap,6,73.390647935,0.17142857143,True,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+CND-1_RW10434.csv,CND-1,5,ABal,ABalppa,ABalppap,ABalppap/ABarappp,7,1,ABalppappap,2703.3892155,0.80303030303,True,ABalppaa,ABalppaa,4,14.582573824,0.037037037037,False,False,False,ABalppaa | ABalppap/ABarappp
+CND-1_RW10434.csv,CND-1,5,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppppp,32.123869641,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,5,148.61514154,0.10869565217,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CND-1_RW10434.csv,CND-1,5,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,1,ABarapapapp,73.390647935,0.17142857143,True,ABarapaa,ABalpaaa/ABarapaa,5,55.46004104,0.090909090909,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+CND-1_RW10434.csv,CND-1,5,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapapa,1562.8886942,0.64150943396,True,ABplaapp,ABpxaapp,4,270.10757999,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CND-1_RW10434.csv,CND-1,5,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,4086.1191426,0.89655172414,True,ABplppaa,ABpxppaa,4,15.557180417,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+CND-1_RW10434.csv,CND-1,5,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,1,ABpraaapppp,32.123869641,0.076923076923,False,ABpraaaa,ABalpppa/ABpraaaa,5,148.61514154,0.10869565217,True,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CND-1_RW10434.csv,CND-1,5,ABpr,ABpraap,ABpraapa,ABpxaapa,4,1,ABpraapapa,1562.8886942,0.64150943396,True,ABpraapp,ABpxaapp,4,270.10757999,0.071428571429,False,True,False,ABpxaapa | ABpxaapp
+CND-1_RW10434.csv,CND-1,5,ABpr,ABprppa,ABprppap,ABpxppap,4,4,ABprppapaa ABprppapap ABprppappa ABprppappp,4086.1191426,0.89655172414,True,ABprppaa,ABpxppaa,4,15.557180417,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+CND-1_RW10434.csv,CND-1,5,ABpr,ABprppp,ABprpppp,ABpxpppp,5,1,ABprppppapp,0,0,False,ABprpppa,ABpxpppa,5,54.582504488,0.089552238806,False,True,False,ABpxpppa | ABpxpppp
+CND-1_RW10434.csv,CND-1,5,MS,MSaap,MSaapa,MSxapa,6,2,MSaapapa MSaapapp,478.76669699,0.25925925926,True,MSaapp,MSxapp,4,80.041330432,0.21428571429,True,False,False,MSxapa | MSxapp
+CND-1_RW10434.csv,CND-1,5,MS,MSpap,MSpapa,MSxapa,6,1,MSpapapa,478.76669699,0.25925925926,True,MSpapp,MSxapp,4,80.041330432,0.21428571429,True,False,False,MSxapa | MSxapp
+CND-1_SYS393.csv,CND-1,6,ABal,ABalaaa,ABalaaaa,ABalaaaa,4,1,ABalaaaarr,100.60564599,0.13157894737,True,ABalaaap,ABalaaap,4,22.731922439,0.066666666667,False,True,True,ABalaaaa | ABalaaap
+CND-1_SYS393.csv,CND-1,6,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappaap,0,0,False,ABalappp,ABalapxp,8,30.977782734,0.11363636364,True,False,False,ABalappa | ABalapxp
+CND-1_SYS393.csv,CND-1,6,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,4,ABalppapaa ABalppappa ABalppapppa ABalppapppp,2703.3892155,0.80303030303,True,ABalppaa,ABalppaa,4,14.582573824,0.037037037037,False,False,False,ABalppaa | ABalppap/ABarappp
+CND-1_SYS393.csv,CND-1,6,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,1,ABalppppppp,32.123869641,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,5,148.61514154,0.10869565217,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CND-1_SYS393.csv,CND-1,6,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,7,1,ABarapapapp,73.390647935,0.17142857143,True,ABarapaa,ABalpaaa/ABarapaa,5,55.46004104,0.090909090909,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+CND-1_SYS393.csv,CND-1,6,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapp,301.80162448,0.2380952381,True,ABarpapp,ABarpapp/ABplaaap,4,33.589170851,0.1,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CND-1_SYS393.csv,CND-1,6,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,1,ABplaaaaapp,301.80162448,0.2380952381,True,ABplaaap,ABarpapp/ABplaaap,4,33.589170851,0.1,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+CND-1_SYS393.csv,CND-1,6,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapapa,1562.8886942,0.64150943396,True,ABplaapp,ABpxaapp,4,270.10757999,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+CND-1_SYS393.csv,CND-1,6,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,4086.1191426,0.89655172414,True,ABplppaa,ABpxppaa,4,15.557180417,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+CND-1_SYS393.csv,CND-1,6,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,1,ABpraaapppp,32.123869641,0.076923076923,False,ABpraaaa,ABalpppa/ABpraaaa,4,148.61514154,0.10869565217,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+CND-1_SYS393.csv,CND-1,6,ABpr,ABpraap,ABpraapa,ABpxaapa,4,2,ABpraapapa ABpraapapp,1562.8886942,0.64150943396,True,ABpraapp,ABpxaapp,4,270.10757999,0.071428571429,False,True,False,ABpxaapa | ABpxaapp
+CND-1_SYS393.csv,CND-1,6,ABpr,ABprppa,ABprppap,ABpxppap,4,4,ABprppapaa ABprppapap ABprppappa ABprppappp,4086.1191426,0.89655172414,True,ABprppaa,ABpxppaa,4,15.557180417,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+CND-1_SYS393.csv,CND-1,6,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppapp,0,0,False,ABprpppa,ABpxpppa,5,54.582504488,0.089552238806,False,False,False,ABpxpppa | ABpxpppp
+CND-1_SYS393.csv,CND-1,6,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaapaa,146.65586045,0.24137931034,True,MSaaap,MSxaap,6,186.27061395,0.090909090909,False,True,False,MSxaaa | MSxaap
+CND-1_SYS393.csv,CND-1,6,MS,MSaap,MSaapa,MSxapa,6,2,MSaapapa MSaapapp,478.76669699,0.25925925926,True,MSaapp,MSxapp,4,80.041330432,0.21428571429,True,False,False,MSxapa | MSxapp
+COG-1_SYS144.csv,COG-1,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,2,ABalpppppap ABalppppppa,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,6,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+COG-1_SYS144.csv,COG-1,0,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplappppa ABplappppp,5.6198402841,0.020408163265,False,ABplappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+COG-1_SYS144.csv,COG-1,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,2,ABplpaappaa ABplpaappap,0,0,False,ABplpaaa,ABpxpaaa,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+COG-1_SYS144.csv,COG-1,0,ABpl,ABplpap,ABplpapa,ABpxpapa,6,2,ABplpapappa ABplpapappp,0,0,False,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+COG-1_SYS144.csv,COG-1,0,ABpl,ABplppa,ABplppap,ABpxppap,5,2,ABplppapaaa ABplppapaap,11.947716791,0.034482758621,False,ABplppaa,ABpxppaa,5,0,0,False,True,False,ABpxppaa | ABpxppap
+COG-1_SYS144.csv,COG-1,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,6,ABplppppaaa ABplppppaap ABplppppapa ABplppppapp ABplpppppa ABplppppppa,146.18814414,0.40625,True,ABplpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+COG-1_SYS144.csv,COG-1,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,6,1,ABpraaapppa,16.061934821,0.038461538462,False,ABpraaaa,ABalpppa/ABpraaaa,5,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+COG-1_SYS144.csv,COG-1,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapappp,5.9857658488,0.023255813953,False,ABprapaa,ABpxapaa,4,0,0,False,True,False,ABpxapaa | ABpxapap
+COG-1_SYS144.csv,COG-1,0,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprappppa ABprappppp,5.6198402841,0.020408163265,False,ABprappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+COG-1_SYS144.csv,COG-1,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,5,1,ABprpaappa,0,0,False,ABprpaaa,ABpxpaaa,6,0,0,False,False,False,ABpxpaaa | ABpxpaap
+COG-1_SYS144.csv,COG-1,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,2,ABprpappppa ABprpappppp,0,0,False,ABprpapa,ABpxpapa,5,0,0,False,False,False,ABprpapp | ABpxpapa
+COG-1_SYS144.csv,COG-1,0,ABpr,ABprppp,ABprpppp,ABpxpppp,7,7,ABprppppaaa ABprppppaap ABprppppapa ABprppppapp ABprpppppa ABprppppppa ABprppppppp,146.18814414,0.40625,True,ABprpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+COG-1_SYS144.csv,COG-1,0,MS,MSaap,MSaapp,MSxapp,3,1,MSaapppp,0,0,False,MSaapa,MSxapa,7,0,0,False,False,False,MSxapa | MSxapp
+COG-1_SYS144.csv,COG-1,0,MS,MSppp,MSpppp,MSxppp,4,1,MSppppaa,33.557422343,0.083333333333,False,MSpppa,MSxppa,4,0,0,False,True,False,MSxppa | MSxppp
+CRH-2_SYS274.csv,CRH-2,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,2,ABarapppppa ABarapppppp,58.966543291,0.18181818182,True,ABarappa,ABalpapa/ABarappa,4,24.176390948,0.055555555556,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+CRH-2_SYS274.csv,CRH-2,0,MS,MSpap,MSpapa,MSxapa,6,5,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp MSpapapa,95.753339398,0.22222222222,True,MSpapp,MSxapp,4,94.594299602,0.2380952381,True,False,False,MSxapa | MSxapp
+DAF-19_SYS541.csv,DAF-19,0,MS,MSapp,MSappp,MSxppp,4,2,MSapppap MSappppp,11.185807448,0.041666666667,False,MSappa,MSxppa,4,11.094592496,0.031746031746,False,True,False,MSxppa | MSxppp
+DAF-8_SYS605.csv,DAF-8,0,ABal,ABalapp,ABalappa,ABalappa,5,1,ABalappaaa,0,0,False,ABalappp,ABalapxp,6,0,0,False,False,False,ABalappa | ABalapxp
+DAF-8_SYS605.csv,DAF-8,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,1,ABplaaaaapa,0,0,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+DMD-4_SYS137.csv,DMD-4,0,MS,MSaap,MSaapa,MSxapa,6,6,MSaapaaaa MSaapaaap MSaapaapa MSaapaapp MSaapapa MSaapapp,4299.324939,1,True,MSaapp,MSxapp,4,21.829453754,0.02380952381,False,False,False,MSxapa | MSxapp
+DMD-4_SYS137.csv,DMD-4,0,MS,MSpap,MSpapa,MSxapa,6,6,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp MSpapapa MSpapapp,4299.324939,1,True,MSpapp,MSxapp,4,21.829453754,0.02380952381,False,False,False,MSxapa | MSxapp
+DMD-5_SYS429.csv,DMD-5,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,6,3,ABalpappaaa ABalpappaap ABalpappapa,20.968756553,0.057142857143,False,ABalpapa,ABalpapa/ABarappa,7,56.41157888,0.11111111111,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+DMD-5_SYS429.csv,DMD-5,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,2,ABalppppaad ABalppppaav,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,6,7.8218495545,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+DMD-5_SYS429.csv,DMD-5,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,1,ABarappapaa,56.41157888,0.11111111111,True,ABarappp,ABalppap/ABarappp,6,31.751215618,0.10606060606,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+DMD-5_SYS429.csv,DMD-5,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaapa,62.228721666,0.13461538462,True,ABplppap,ABpxppap,4,71.686300748,0.1724137931,True,True,False,ABpxppaa | ABpxppap
+DMD-5_SYS429.csv,DMD-5,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,1,ABpraaapaa,16.061934821,0.038461538462,False,ABpraaaa,ABalpppa/ABpraaaa,4,7.8218495545,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+DMD-5_SYS429.csv,DMD-5,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,7,1,ABprpaappaa,10.057731378,0.027027027027,False,ABprpaaa,ABpxpaaa,6,15.562991207,0.047619047619,False,False,False,ABpxpaaa | ABpxpaap
+DMD-5_SYS429.csv,DMD-5,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppapap,60.647227209,0.074626865672,False,ABprpppp,ABpxpppp,5,0,0,False,True,False,ABpxpppa | ABpxpppp
+DMD-5_SYS429.csv,DMD-5,0,MS,MSaap,MSaapa,MSxapa,5,1,MSaapaaaa,9.5753339398,0.037037037037,False,MSaapp,MSxapp,4,21.829453754,0.047619047619,False,False,False,MSxapa | MSxapp
+DMD-5_SYS429.csv,DMD-5,0,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaaaa,9.5753339398,0.037037037037,False,MSpapp,MSxapp,4,21.829453754,0.047619047619,False,False,False,MSxapa | MSxapp
+DMD-5_SYS429.csv,DMD-5,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaapa,5.8902181148,0.017543859649,False,MSppap,MSxpap,4,17.453529976,0.060606060606,False,True,False,MSxpaa | MSxpap
+DPFF-1_SYS113.csv,DPFF-1,4,ABal,ABalapa,ABalapap,ABalapxp,7,2,ABalapapaa ABalapapapa,123.91113094,0.36363636364,True,ABalapaa,ABalapaa,5,128.79751421,0.26086956522,True,False,False,ABalapaa | ABalapxp
+DPFF-1_SYS113.csv,DPFF-1,4,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,1,ABalpaapapa,135.65044388,0.30769230769,True,ABalpaaa,ABalpaaa/ABarapaa,4,110.92008208,0.13636363636,True,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+DPFF-1_SYS113.csv,DPFF-1,4,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaaap,102.07801677,0.22222222222,True,ABalppap,ABalppap/ABarappp,6,122.46897453,0.31818181818,True,False,False,ABalppaa | ABalppap/ABarappp
+DPFF-1_SYS113.csv,DPFF-1,4,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraapppa ABpraapppp,131.19511028,0.39285714286,True,ABpraapa,ABpxaapa,6,81.118790357,0.22641509434,True,False,False,ABpxaapa | ABpxaapp
+DSC-1_SYS172.csv,DSC-1,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaapp,0,0,False,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+DVE-1_SYS165.csv,DVE-1,8,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,2,ABalpaapaap ABalpaapapp,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+DVE-1_SYS165.csv,DVE-1,8,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappapa ABalpappapp,20.968756553,0.057142857143,False,ABalpapa,ABalpapa/ABarappa,6,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+DVE-1_SYS165.csv,DVE-1,8,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,3,ABaraaapaap ABaraaapapa ABaraaapapp,0,0,False,ABaraaaa,ABaraaaa,4,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+DVE-1_SYS165.csv,DVE-1,8,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,7,1,ABarapapppa,20.968756553,0.057142857143,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+DVE-1_SYS165.csv,DVE-1,8,ABar,ABarpaa,ABarpaap,ABarpaap,4,2,ABarpaapap ABarpaappp,0,0,False,ABarpaaa,ABarpaaa,4,8.0322575463,0.02380952381,False,True,True,ABarpaaa | ABarpaap
+DVE-1_SYS165.csv,DVE-1,8,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,2,ABarpapaapa ABarpapapp,13.12180976,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+DVE-1_SYS165.csv,DVE-1,8,ABpl,ABplpap,ABplpapp,ABplpapp,5,2,ABplpappaaa ABplpappaap,0,0,False,ABplpapa,ABpxpapa,5,0,0,False,True,False,ABplpapp | ABpxpapa
+DVE-1_SYS165.csv,DVE-1,8,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppaap,0,0,False,ABprpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+DVE-1_SYS165.csv,DVE-1,8,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaappp,12.41804093,0.045454545455,False,MSaaaa,MSxaaa,5,0,0,False,False,False,MSxaaa | MSxaap
+DVE-1_SYS165.csv,DVE-1,8,MS,MSapp,MSappp,MSxppp,4,1,MSappppp,0,0,False,MSappa,MSxppa,4,5.5472962478,0.015873015873,False,True,False,MSxppa | MSxppp
+DVE-1_SYS165.csv,DVE-1,8,MS,MSpaa,MSpaap,MSxaap,3,1,MSpaapp,12.41804093,0.045454545455,False,MSpaaa,MSxaaa,6,0,0,False,False,False,MSxaaa | MSxaap
+DVE-1_SYS165.csv,DVE-1,8,MS,MSppa,MSppap,MSxpap,4,1,MSppapaa,8.7267649882,0.030303030303,False,MSppaa,MSxpaa,4,5.8902181148,0.017543859649,False,True,False,MSxpaa | MSxpap
+EFL-3_SYS449.csv,EFL-3,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapa,152.61289338,0.33333333333,True,ABarpaap,ABarpaap,4,191.86492709,0.5,True,True,True,ABarpaaa | ABarpaap
+EFL-3_SYS449.csv,EFL-3,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,2,ABarpapaaa ABarpapaapp,196.8271464,0.47619047619,True,ABarpapp,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+EFL-3_SYS449.csv,EFL-3,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,4,1,ABplaaaaaa,196.8271464,0.47619047619,True,ABplaaap,ABarpapp/ABplaaap,4,16.794585426,0.05,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+EFL-3_SYS449.csv,EFL-3,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,4,ABplaapaaa ABplaapaapa ABplaapapa ABplaapappp,140.60590328,0.2641509434,True,ABplaapp,ABpxaapp,4,138.91246971,0.39285714286,True,False,False,ABpxaapa | ABpxaapp
+EFL-3_SYS449.csv,EFL-3,0,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplapppaa ABplapppap,264.13249335,0.40816326531,True,ABplappa,ABpxappa,4,88.661390329,0.25,True,True,False,ABpxappa | ABpxappp
+EFL-3_SYS449.csv,EFL-3,0,ABpr,ABpraap,ABpraapa,ABpxaapa,5,4,ABpraapaaa ABpraapaap ABpraapapa ABpraapappp,140.60590328,0.2641509434,True,ABpraapp,ABpxaapp,4,138.91246971,0.39285714286,True,False,False,ABpxaapa | ABpxaapp
+EFL-3_SYS449.csv,EFL-3,0,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprapppaa ABprapppap,264.13249335,0.40816326531,True,ABprappa,ABpxappa,4,88.661390329,0.25,True,True,False,ABpxappa | ABpxappp
+EFL-3_SYS449.csv,EFL-3,0,MS,MSapa,MSapap,MSxpap,4,1,MSapapaa,139.62823981,0.36363636364,True,MSapaa,MSxpaa,4,164.92610721,0.42105263158,True,True,False,MSxpaa | MSxpap
+EGL-13_SYS642.csv,EGL-13,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,1,ABalppappap,18.143551782,0.060606060606,False,ABalppaa,ABalppaa,4,14.582573824,0.037037037037,False,False,False,ABalppaa | ABalppap/ABarappp
+EGL-13_SYS642.csv,EGL-13,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,2,ABarapapppa ABarapapppp,41.937513105,0.085714285714,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+EGL-13_SYS642.csv,EGL-13,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,8,2,ABplpaapaap ABplpaappap,10.057731378,0.027027027027,False,ABplpaaa,ABpxpaaa,6,0,0,False,False,False,ABpxpaaa | ABpxpaap
+EGL-38_SYS447.csv,EGL-38,0,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppaaa,0,0,False,ABprpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+EGL-44_SYS603.csv,EGL-44,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,2,ABalpaapapp ABalpaapppa,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+EGL-44_SYS603.csv,EGL-44,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,3,ABalppappaa ABalppapppa ABalppapppp,81.645983018,0.21212121212,True,ABalppaa,ABalppaa,4,58.330295297,0.14814814815,True,False,False,ABalppaa | ABalppap/ABarappp
+EGL-44_SYS603.csv,EGL-44,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,1,ABaraaapaap,0,0,False,ABaraaaa,ABaraaaa,4,16.999864001,0.048780487805,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+EGL-44_SYS603.csv,EGL-44,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,4,ABarpaapaa ABarpaapap ABarpaappa ABarpaappp,19.186492709,0.1,False,ABarpaaa,ABarpaaa,4,16.064515093,0.047619047619,False,True,True,ABarpaaa | ABarpaap
+EGL-44_SYS603.csv,EGL-44,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapaa,72.776672651,0.16417910448,True,ABplpppp,ABpxpppp,5,36.547036035,0.09375,False,True,False,ABpxpppa | ABpxpppp
+EGL-44_SYS603.csv,EGL-44,0,ABpr,ABpraap,ABpraapa,ABpxaapa,5,2,ABpraapappa ABpraapappp,27.039596786,0.075471698113,False,ABpraapp,ABpxaapp,4,38.586797141,0.10714285714,True,False,False,ABpxaapa | ABpxaapp
+EGL-44_SYS603.csv,EGL-44,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppapaa,72.776672651,0.16417910448,True,ABprpppp,ABpxpppp,5,36.547036035,0.09375,False,True,False,ABpxpppa | ABpxpppp
+EGL-44_SYS603.csv,EGL-44,0,MS,MSaaa,MSaaaa,MSxaaa,6,2,MSaaaaapa MSaaaapaa,30.874917988,0.10344827586,True,MSaaap,MSxaap,6,105.5533479,0.25,True,True,False,MSxaaa | MSxaap
+EGL-44_SYS603.csv,EGL-44,0,MS,MSapp,MSappa,MSxppa,4,2,MSappaap MSappapa,11.094592496,0.031746031746,False,MSappp,MSxppp,4,11.185807448,0.041666666667,False,True,False,MSxppa | MSxppp
+EGL-44_SYS603.csv,EGL-44,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppaap,11.094592496,0.031746031746,False,MSpppp,MSxppp,4,11.185807448,0.041666666667,False,True,False,MSxppa | MSxppp
+EGL-46_SYS637.csv,EGL-46,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapp,13.12180976,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,33.589170851,0.1,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+EGL-46_SYS637.csv,EGL-46,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapappp,27.039596786,0.094339622642,False,ABplaapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+EGL-46_SYS637.csv,EGL-46,0,ABpr,ABpraap,ABpraapa,ABpxaapa,5,1,ABpraapappp,27.039596786,0.094339622642,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+EGL-5_RW10867.csv,EGL-5,0,C,Cpp,Cppa,Cxpa,4,1,Cppapp,0,0,False,Cppp,Cxpp,4,17.685029622,0.063829787234,False,True,False,Cxpa | Cxpp
+ELT-1_SYS680.csv,ELT-1,31,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,4,ABalppppaa ABalpppppaa ABalpppppap ABalppppppp,0,0,False,ABalpppa,ABalpppa/ABpraaaa,5,31.287398218,0.086956521739,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ELT-1_SYS680.csv,ELT-1,31,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,1,ABplpaapppa,0,0,False,ABplpaaa,ABpxpaaa,7,0,0,False,False,False,ABpxpaaa | ABpxpaap
+ELT-1_SYS680.csv,ELT-1,31,ABpl,ABplppa,ABplppaa,ABpxppaa,5,1,ABplppaaap,7.7785902083,0.019230769231,False,ABplppap,ABpxppap,4,11.947716791,0.034482758621,False,False,False,ABpxppaa | ABpxppap
+ELT-1_SYS680.csv,ELT-1,31,ABpr,ABprppa,ABprppaa,ABpxppaa,4,1,ABprppaaap,7.7785902083,0.019230769231,False,ABprppap,ABpxppap,4,11.947716791,0.034482758621,False,True,False,ABpxppaa | ABpxppap
+ELT-1_SYS680.csv,ELT-1,31,MS,MSaaa,MSaaaa,MSxaaa,5,1,MSaaaaapp,0,0,False,MSaaap,MSxaap,5,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+ELT-2_RW10714.csv,ELT-2,8,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapap,30.323613604,0.044776119403,False,ABplpppp,ABpxpppp,7,0,0,False,False,False,ABpxpppa | ABpxpppp
+ELT-2_SYS412.csv,ELT-2,2,MS,MSpaa,MSpaap,MSxaap,4,1,MSpaapp,0,0,False,MSpaaa,MSxaaa,6,0,0,False,False,False,MSxaaa | MSxaap
+ELT-3_SYS111.csv,ELT-3,0,ABpr,ABprapp,ABprappa,ABpxappa,4,1,ABprappapp,17.732278066,0.05,False,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+ELT-4_SYS171.csv,ELT-4,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapp,0,0,False,ABplpppp,ABpxpppp,6,0,0,False,False,False,ABpxpppa | ABpxpppp
+ELT-6_SYS631.csv,ELT-6,20,ABpl,ABplaap,ABplaapa,ABpxaapa,6,6,ABplaapaaa ABplaapaapa ABplaapaapp ABplaapapa ABplaapappa ABplaapappp,27.039596786,0.075471698113,False,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+EOR-1_RW10868.csv,EOR-1,11,MS,MSaap,MSaapa,MSxapa,6,5,MSaapaaaa MSaapaaap MSaapaapa MSaapaapp MSaapapa,354.28735577,0.66666666667,True,MSaapp,MSxapp,4,283.78289881,0.5,True,False,False,MSxapa | MSxapp
+ETS-7_SYS497.csv,ETS-7,40,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,5,1,ABplpaaaap,0,0,False,ABplpaap,ABpxpaap,7,10.057731378,0.027027027027,False,False,False,ABpxpaaa | ABpxpaap
+EYG-1_SYS275.csv,EYG-1,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,2,ABalpapaaaa ABalpapapp,8.0587969828,0.027777777778,False,ABalpapp,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+EYG-1_SYS275.csv,EYG-1,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,7,3,ABaraaapaap ABaraaapapa ABaraaapapp,0,0,False,ABaraaaa,ABaraaaa,4,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+EYG-1_SYS275.csv,EYG-1,0,ABar,ABarapa,ABarapaa,ABalpaaa/ABarapaa,5,1,ABarapaaap,0,0,False,ABarapap,ABalpapp/ABarapap,6,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+EYG-1_SYS275.csv,EYG-1,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,4,1,ABarappapp,8.0587969828,0.027777777778,False,ABarappp,ABalppap/ABarappp,6,0,0,False,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+EYG-1_SYS275.csv,EYG-1,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapp,0,0,False,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+EYG-1_SYS275.csv,EYG-1,0,ABpl,ABplpap,ABplpapa,ABpxpapa,5,2,ABplpapapap ABplpapapp,0,0,False,ABplpapp,ABplpapp,5,288.54616017,0.058823529412,False,True,False,ABplpapp | ABpxpapa
+EYG-1_SYS275.csv,EYG-1,0,MS,MSaaa,MSaaap,MSxaap,6,2,MSaaapaaa MSaaapaap,6.2090204649,0.022727272727,False,MSaaaa,MSxaaa,6,0,0,False,True,False,MSxaaa | MSxaap
+EYG-1_SYS275.csv,EYG-1,0,MS,MSpaa,MSpaaa,MSxaaa,6,2,MSpaaaapa MSpaaaapp,0,0,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+F23B12.7_SYS96.csv,F23B12.7,4,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaappppp,83.438790694,0.25,True,ABalaapa,ABalaapa,4,108.83366588,0.17857142857,True,False,True,ABalaapa | ABalaapp
+F23B12.7_SYS96.csv,F23B12.7,4,ABal,ABalapp,ABalappa,ABalappa,5,4,ABalappaaa ABalappaap ABalappapa ABalappappa,134.36044429,0.15384615385,False,ABalappp,ABalapxp,8,130.10668748,0.34090909091,True,False,False,ABalappa | ABalapxp
+F23B12.7_SYS96.csv,F23B12.7,4,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,6,ABalpaapaaa ABalpaapaap ABalpaapapa ABalpaapapp ABalpaappa ABalpaapppa,135.65044388,0.23076923077,True,ABalpaaa,ABalpaaa/ABarapaa,4,110.92008208,0.13636363636,True,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+F23B12.7_SYS96.csv,F23B12.7,4,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappppa ABalpappppp,146.78129587,0.28571428571,True,ABalpapa,ABalpapa/ABarappa,6,241.76390948,0.47222222222,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+F23B12.7_SYS96.csv,F23B12.7,4,ABal,ABalppa,ABalppaa,ABalppaa,3,2,ABalppaaap ABalppaapp,174.99088589,0.37037037037,True,ABalppap,ABalppap/ABarappp,7,131.54075042,0.31818181818,True,False,False,ABalppaa | ABalppap/ABarappp
+F23B12.7_SYS96.csv,F23B12.7,4,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,4,ABplaaapaa ABplaaapap ABplaaappa ABplaaappp,100.76751255,0.15,True,ABplaaaa,ABarpapa/ABplaaaa,5,183.70533664,0.42857142857,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+F23B12.7_SYS96.csv,F23B12.7,4,ABpl,ABplpap,ABplpapp,ABplpapp,5,4,ABplpappaaa ABplpappaap ABplpapppa ABplpapppp,187.55500411,0.47058823529,True,ABplpapa,ABpxpapa,5,263.35838373,0.58064516129,True,True,False,ABplpapp | ABpxpapa
+F23B12.7_SYS96.csv,F23B12.7,4,ABpr,ABprpaa,ABprpaap,ABpxpaap,5,1,ABprpaappp,90.519582403,0.18918918919,True,ABprpaaa,ABpxpaaa,6,210.10038129,0.35714285714,True,False,False,ABpxpaaa | ABpxpaap
+F23B12.7_SYS96.csv,F23B12.7,4,ABpr,ABprppp,ABprpppp,ABpxpppp,5,1,ABprpppppa,164.46166216,0.4375,True,ABprpppa,ABpxpppa,5,169.81223618,0.32835820896,True,True,False,ABpxpppa | ABpxpppp
+FKH-10_SYS564.csv,FKH-10,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,1,ABalppappaa,0,0,False,ABalppaa,ABalppaa,4,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+FKH-2_SYS224.csv,FKH-2,22,ABal,ABalaap,ABalaapp,ABalaapp,5,3,ABalaapppa ABalaappppa ABalaappppp,431.10041858,0.33333333333,True,ABalaapa,ABalaapa,4,0,0,False,False,True,ABalaapa | ABalaapp
+FKH-2_SYS224.csv,FKH-2,22,ABal,ABalapa,ABalapaa,ABalapaa,4,2,ABalapaapa ABalapaapp,177.09658204,0.21739130435,True,ABalapap,ABalapxp,5,6.1955565468,0.022727272727,False,False,False,ABalapaa | ABalapxp
+FKH-2_SYS224.csv,FKH-2,22,ABpl,ABplpap,ABplpapa,ABpxpapa,6,6,ABplpapaaa ABplpapaap ABplpapapaa ABplpapapap ABplpapappa ABplpapappp,2078.6501002,0.70967741935,True,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+FKH-2_SYS224.csv,FKH-2,22,ABpr,ABpraap,ABpraapa,ABpxaapa,5,1,ABpraapappa,10.815838714,0.037735849057,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+FKH-2_SYS224.csv,FKH-2,22,ABpr,ABprpap,ABprpapa,ABpxpapa,6,6,ABprpapaaa ABprpapaap ABprpapapaa ABprpapapap ABprpapappa ABprpapappp,2078.6501002,0.70967741935,True,ABprpapp,ABprpapp,7,149.11701425,0.13333333333,False,False,False,ABprpapp | ABpxpapa
+FKH-2_SYS224.csv,FKH-2,22,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaaaa,181.93134486,0.037037037037,False,MSpapp,MSxapp,4,65.488361263,0.02380952381,False,False,False,MSxapa | MSxapp
+FKH-8_SYS496.csv,FKH-8,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapp,12.129445442,0.029850746269,False,ABplpppp,ABpxpppp,5,27.410277027,0.09375,False,True,False,ABpxpppa | ABpxpppp
+FKH-8_SYS496.csv,FKH-8,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,1,ABprpappppa,0,0,False,ABprpapa,ABpxpapa,5,9.4056565619,0.032258064516,False,False,False,ABprpapp | ABpxpapa
+FKH-8_SYS496.csv,FKH-8,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppaaa,12.129445442,0.029850746269,False,ABprpppp,ABpxpppp,6,27.410277027,0.09375,False,False,False,ABpxpppa | ABpxpppp
+FOS-1_SYS448.csv,FOS-1,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,2,ABprpappppa ABprpappppp,0,0,False,ABprpapa,ABpxpapa,6,0,0,False,False,False,ABprpapp | ABpxpapa
+FOS-1_SYS448.csv,FOS-1,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppapaa,0,0,False,ABprpppp,ABpxpppp,6,0,0,False,False,False,ABpxpppa | ABpxpppp
+FOS-1_SYS448.csv,FOS-1,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaappp,0,0,False,MSaaaa,MSxaaa,5,7.7187294971,0.034482758621,False,False,False,MSxaaa | MSxaap
+GMEB-1_SYS575.csv,GMEB-1,0,ABal,ABalaaa,ABalaaaa,ABalaaaa,4,1,ABalaaaarl,30.181693797,0.078947368421,False,ABalaaap,ABalaaap,4,0,0,False,True,True,ABalaaaa | ABalaaap
+GMEB-1_SYS575.csv,GMEB-1,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaaaa,24.096772639,0.071428571429,False,ABarpaap,ABarpaap,4,38.372985418,0.2,False,True,True,ABarpaaa | ABarpaap
+GMEB-1_SYS575.csv,GMEB-1,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,4,ABarpappaa ABarpappap ABarpapppa ABarpapppp,16.794585426,0.05,False,ABarpapa,ABarpapa/ABplaaaa,5,39.36542928,0.047619047619,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+GMEB-1_SYS575.csv,GMEB-1,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,3,ABplaaapap ABplaaappa ABplaaappp,16.794585426,0.05,False,ABplaaaa,ABarpapa/ABplaaaa,5,39.36542928,0.047619047619,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+GMEB-1_SYS575.csv,GMEB-1,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,4,ABplaappaa ABplaappap ABplaapppa ABplaapppp,46.30415657,0.17857142857,True,ABplaapa,ABpxaapa,5,54.079193571,0.15094339623,True,False,False,ABpxaapa | ABpxaapp
+GMEB-1_SYS575.csv,GMEB-1,0,ABpl,ABplapa,ABplapap,ABpxapap,4,3,ABplapapaa ABplapapap ABplapappa,53.871892639,0.16279069767,True,ABplapaa,ABpxapaa,4,18.967294063,0.056603773585,False,True,False,ABpxapaa | ABpxapap
+GMEB-1_SYS575.csv,GMEB-1,0,ABpl,ABplapp,ABplappa,ABpxappa,4,4,ABplappaaa ABplappaap ABplappapa ABplappapp,29.553796776,0.1,True,ABplappp,ABpxappp,4,22.479361137,0.081632653061,False,True,False,ABpxappa | ABpxappp
+GMEB-1_SYS575.csv,GMEB-1,0,ABpr,ABprapp,ABprappa,ABpxappa,4,2,ABprappapa ABprappapp,29.553796776,0.1,True,ABprappp,ABpxappp,4,22.479361137,0.081632653061,False,True,False,ABpxappa | ABpxappp
+HAM-2_SYS553.csv,HAM-2,0,ABal,ABalapa,ABalapap,ABalapxp,5,2,ABalapappap ABalapappp,6.1955565468,0.022727272727,False,ABalapaa,ABalapaa,4,16.099689276,0.04347826087,False,False,False,ABalapaa | ABalapxp
+HAM-2_SYS553.csv,HAM-2,0,ABal,ABalapp,ABalappp,ABalapxp,7,1,ABalappppp,6.1955565468,0.022727272727,False,ABalappa,ABalappa,4,0,0,False,False,False,ABalappa | ABalapxp
+HAM-2_SYS553.csv,HAM-2,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,3,ABalpaapaaa ABalpaappa ABalpaappp,15.072271542,0.038461538462,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+HAM-2_SYS553.csv,HAM-2,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,4,ABaraaapaaa ABaraaapaap ABaraaappa ABaraaappp,15.072271542,0.038461538462,False,ABaraaaa,ABaraaaa,4,16.999864001,0.048780487805,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+HAM-2_SYS553.csv,HAM-2,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,1,ABarapapapa,0,0,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+HAM-2_SYS553.csv,HAM-2,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaaapa,0,0,False,ABplpaap,ABpxpaap,6,10.057731378,0.027027027027,False,True,False,ABpxpaaa | ABpxpaap
+HAM-2_SYS553.csv,HAM-2,0,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,1,ABprpaaaapa,0,0,False,ABprpaap,ABpxpaap,5,10.057731378,0.027027027027,False,True,False,ABpxpaaa | ABpxpaap
+HBL-1_SYS641.csv,HBL-1,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,2,ABalpaapaaa ABalpaapapp,120.57817234,0.23076923077,True,ABalpaaa,ABalpaaa/ABarapaa,4,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+HBL-1_SYS641.csv,HBL-1,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappapa ABalpappppa,31.453134829,0.085714285714,False,ABalpapa,ABalpapa/ABarappa,6,64.470375862,0.19444444444,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+HBL-1_SYS641.csv,HBL-1,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,1,ABalppappap,45.358879454,0.10606060606,True,ABalppaa,ABalppaa,4,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+HBL-1_SYS641.csv,HBL-1,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,1,ABaraaapapa,120.57817234,0.23076923077,True,ABaraaaa,ABaraaaa,4,16.999864001,0.048780487805,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+HBL-1_SYS641.csv,HBL-1,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapaa ABarpaappa ABarpaappp,0,0,False,ABarpaaa,ABarpaaa,4,24.096772639,0.071428571429,False,True,True,ABarpaaa | ABarpaap
+HBL-1_SYS641.csv,HBL-1,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaappap ABplaapppp,0,0,False,ABplaapa,ABpxaapa,5,27.039596786,0.075471698113,False,False,False,ABpxaapa | ABpxaapp
+HBL-1_SYS641.csv,HBL-1,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,2,ABplpaappaa ABplpaappap,50.288656891,0.13513513514,True,ABplpaaa,ABpxpaaa,6,15.562991207,0.047619047619,False,True,False,ABpxpaaa | ABpxpaap
+HBL-1_SYS641.csv,HBL-1,0,ABpl,ABplpap,ABplpapp,ABplpapp,6,2,ABplpapppaa ABplpapppap,14.427308009,0.058823529412,False,ABplpapa,ABpxpapa,6,9.4056565619,0.032258064516,False,True,False,ABplpapp | ABpxpapa
+HBL-1_SYS641.csv,HBL-1,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,6,2,ABprpaappap ABprpaapppp,50.288656891,0.13513513514,True,ABprpaaa,ABpxpaaa,6,15.562991207,0.047619047619,False,True,False,ABpxpaaa | ABpxpaap
+HBL-1_SYS641.csv,HBL-1,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaapaap,24.83608186,0.090909090909,False,MSaaaa,MSxaaa,5,7.7187294971,0.034482758621,False,False,False,MSxaaa | MSxaap
+HBL-1_SYS641.csv,HBL-1,0,MS,MSaap,MSaapa,MSxapa,6,2,MSaapaaap MSaapaapp,9.5753339398,0.037037037037,False,MSaapp,MSxapp,4,21.829453754,0.071428571429,False,False,False,MSxapa | MSxapp
+HBL-1_SYS641.csv,HBL-1,0,MS,MSapa,MSapaa,MSxpaa,4,1,MSapaapp,17.670654344,0.052631578947,False,MSapap,MSxpap,4,26.180294965,0.090909090909,False,True,False,MSxpaa | MSxpap
+HBL-1_SYS641.csv,HBL-1,0,MS,MSpaa,MSpaaa,MSxaaa,6,1,MSpaaappa,7.7187294971,0.034482758621,False,MSpaap,MSxaap,3,24.83608186,0.090909090909,False,False,False,MSxaaa | MSxaap
+HBL-1_SYS641.csv,HBL-1,0,MS,MSpap,MSpapa,MSxapa,6,2,MSpapaaaa MSpapaapp,9.5753339398,0.037037037037,False,MSpapp,MSxapp,4,21.829453754,0.071428571429,False,False,False,MSxapa | MSxapp
+HBL-1_SYS641.csv,HBL-1,0,MS,MSppa,MSppap,MSxpap,4,2,MSppappa MSppappp,26.180294965,0.090909090909,False,MSppaa,MSxpaa,4,17.670654344,0.052631578947,False,True,False,MSxpaa | MSxpap
+HLH-1_RW10481.csv,HLH-1,0,MS,MSaap,MSaapp,MSxapp,4,2,MSaapppa MSaapppp,21.829453754,0.02380952381,False,MSaapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+HLH-1_RW10481.csv,HLH-1,0,MS,MSpap,MSpapp,MSxapp,4,3,MSpappaa MSpapppa MSpapppp,21.829453754,0.02380952381,False,MSpapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+HLH-14_SYS461.csv,HLH-14,2,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaapppa,3115.0481859,0.79166666667,True,ABalaapa,ABalaapa,4,0,0,False,False,True,ABalaapa | ABalaapp
+HLH-14_SYS461.csv,HLH-14,2,ABal,ABalapa,ABalapaa,ABalapaa,4,2,ABalapaapa ABalapaapp,676.18694959,0.34782608696,True,ABalapap,ABalapxp,4,1586.062476,0.79545454545,True,True,False,ABalapaa | ABalapxp
+HLH-14_SYS461.csv,HLH-14,2,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappaaa ABalpapppa,597.60956175,0.28571428571,True,ABalpapa,ABalpapa/ABarappa,6,64.470375862,0.055555555556,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+HLH-14_SYS461.csv,HLH-14,2,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,1,ABalpppppap,3067.8295507,0.80769230769,True,ABalpppa,ABalpppa/ABpraaaa,5,2197.9397248,0.69565217391,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+HLH-14_SYS461.csv,HLH-14,2,ABpl,ABplaap,ABplaapa,ABpxaapa,5,1,ABplaapapa,524.56817764,0.2641509434,True,ABplaapp,ABpxaapp,4,370.43325256,0.17857142857,True,False,False,ABpxaapa | ABpxaapp
+HLH-14_SYS461.csv,HLH-14,2,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplapppaa ABplapppap,4720.6658387,0.95918367347,True,ABplappa,ABpxappa,4,23.643037421,0.1,True,True,False,ABpxappa | ABpxappp
+HLH-14_SYS461.csv,HLH-14,2,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,7,1,ABplpaaaapp,62.251964828,0.14285714286,True,ABplpaap,ABpxpaap,8,1277.331885,0.35135135135,True,False,False,ABpxpaaa | ABpxpaap
+HLH-14_SYS461.csv,HLH-14,2,ABpl,ABplppp,ABplpppp,ABpxpppp,7,2,ABplppppaaa ABplppppppp,310.6498063,0.3125,True,ABplpppa,ABpxpppa,6,42.453059046,0.10447761194,True,False,False,ABpxpppa | ABpxpppp
+HLH-14_SYS461.csv,HLH-14,2,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,1,ABpraaappa,3067.8295507,0.80769230769,True,ABpraaaa,ABalpppa/ABpraaaa,4,2197.9397248,0.69565217391,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+HLH-14_SYS461.csv,HLH-14,2,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapapa,524.56817764,0.2641509434,True,ABpraapp,ABpxaapp,4,370.43325256,0.17857142857,True,False,False,ABpxaapa | ABpxaapp
+HLH-2_SYS1049.csv,HLH-2,40,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,6,3,ABplaaaaaaa ABplaaaaapa ABplaaaaapp,839.79582464,0.7619047619,True,ABplaaap,ABarpapp/ABplaaap,4,403.07005022,0.3,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+HLH-2_SYS1049.csv,HLH-2,40,ABpl,ABplaap,ABplaapa,ABpxaapa,6,4,ABplaapaapa ABplaapapa ABplaapappa ABplaapappp,297.43556464,0.52830188679,True,ABplaapp,ABpxaapp,4,146.62982914,0.53571428571,True,False,False,ABpxaapa | ABpxaapp
+HLH-2_SYS1049.csv,HLH-2,40,ABpl,ABplapp,ABplappp,ABpxappp,4,3,ABplapppaa ABplapppap ABplappppp,511.40546586,0.71428571429,True,ABplappa,ABpxappa,4,360.55632067,0.8,True,True,False,ABpxappa | ABpxappp
+HLH-2_SYS1049.csv,HLH-2,40,MS,MSaap,MSaapa,MSxapa,4,2,MSaapaapa MSaapapa,172.35601092,0.40740740741,True,MSaapp,MSxapp,4,538.45985927,0.7380952381,True,True,False,MSxapa | MSxapp
+HLH-2_SYS1049.csv,HLH-2,40,MS,MSapp,MSappa,MSxppa,4,3,MSappaaa MSappaap MSappapp,166.41888743,0.38095238095,True,MSappp,MSxppp,4,268.45937874,0.54166666667,True,True,False,MSxppa | MSxppp
+HLH-2_SYS1049.csv,HLH-2,40,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaaaa MSppaapp,212.04785213,0.43859649123,True,MSppap,MSxpap,4,270.52971463,0.51515151515,True,True,False,MSxpaa | MSxpap
+HLH-2_SYS1049.csv,HLH-2,40,MS,MSppp,MSpppa,MSxppa,4,2,MSpppaaa MSpppaap,166.41888743,0.38095238095,True,MSpppp,MSxppp,4,268.45937874,0.54166666667,True,True,False,MSxppa | MSxppp
+HLH-3_SYS222.csv,HLH-3,38,ABal,ABalaaa,ABalaaaa,ABalaaaa,4,1,ABalaaaala,30.181693797,0.078947368421,False,ABalaaap,ABalaaap,4,22.731922439,0.066666666667,False,True,True,ABalaaaa | ABalaaap
+HLH-3_SYS222.csv,HLH-3,38,ABal,ABalapp,ABalappp,ABalapxp,7,3,ABalapppapa ABalappppaa ABalappppap,18.586669641,0.068181818182,False,ABalappa,ABalappa,5,0,0,False,False,False,ABalappa | ABalapxp
+HLH-3_SYS222.csv,HLH-3,38,ABpl,ABplaap,ABplaapa,ABpxaapa,6,2,ABplaapappa ABplaapappp,27.039596786,0.075471698113,False,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+HLH-3_SYS222.csv,HLH-3,38,MS,MSaaa,MSaaaa,MSxaaa,5,1,MSaaaaapa,7.7187294971,0.034482758621,False,MSaaap,MSxaap,5,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+HLH-3_SYS222.csv,HLH-3,38,MS,MSaap,MSaapa,MSxapa,6,1,MSaapaapa,0,0,False,MSaapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+HLH-3_SYS222.csv,HLH-3,38,MS,MSpaa,MSpaaa,MSxaaa,6,1,MSpaaaaa,7.7187294971,0.034482758621,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+HLH-3_SYS222.csv,HLH-3,38,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaapa,0,0,False,MSpapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+HLH-30_SYS82.csv,HLH-30,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapapp,32.235187931,0.11111111111,True,ABalpapp,ABalpapp/ABarapap,7,62.906269658,0.17142857143,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+HLH-30_SYS82.csv,HLH-30,0,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,3,ABaraaaaaa ABaraaaaap ABaraaaapp,67.999456004,0.17073170732,True,ABaraaap,ABalpaap/ABaraaap,6,45.216814626,0.11538461538,True,False,False,ABalpaap/ABaraaap | ABaraaaa
+HLH-30_SYS82.csv,HLH-30,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,4,ABarpaaaaa ABarpaaaap ABarpaaapa ABarpaaapp,96.387090556,0.2619047619,True,ABarpaap,ABarpaap,4,76.745970837,0.2,False,True,True,ABarpaaa | ABarpaap
+HLH-30_SYS82.csv,HLH-30,0,ABpl,ABplapa,ABplapaa,ABpxapaa,4,2,ABplapaaap ABplapaapp,56.901882188,0.15094339623,True,ABplapap,ABpxapap,4,89.786487732,0.25581395349,True,True,False,ABpxapaa | ABpxapap
+HLH-30_SYS82.csv,HLH-30,0,ABpl,ABplapp,ABplappp,ABpxappp,4,4,ABplapppaa ABplapppap ABplappppa ABplappppp,39.338881989,0.12244897959,True,ABplappa,ABpxappa,4,59.107593553,0.225,True,True,False,ABpxappa | ABpxappp
+HLH-30_SYS82.csv,HLH-30,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,2,ABpraapaaa ABpraapaapa,27.039596786,0.094339622642,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+HLH-30_SYS82.csv,HLH-30,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaappp,37.25412279,0.13636363636,True,MSaaaa,MSxaaa,6,46.312376983,0.1724137931,True,True,False,MSxaaa | MSxaap
+HLH-30_SYS82.csv,HLH-30,0,MS,MSpaa,MSpaaa,MSxaaa,6,1,MSpaaapa,46.312376983,0.1724137931,True,MSpaap,MSxaap,3,37.25412279,0.13636363636,True,False,False,MSxaaa | MSxaap
+HLH-30_SYS82.csv,HLH-30,0,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaaaa MSppaapp,47.121744918,0.14035087719,True,MSppap,MSxpap,4,95.99441487,0.33333333333,True,True,False,MSxpaa | MSxpap
+HLH-8_SYS160.csv,HLH-8,0,MS,MSapp,MSappa,MSxppa,4,1,MSappaaa,0,0,False,MSappp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+HLH-8_SYS160.csv,HLH-8,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaapp,0,0,False,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+HLH-8_SYS160.csv,HLH-8,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppaaa,0,0,False,MSpppp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+HMBX-1_SYS178.csv,HMBX-1,53,ABal,ABalapp,ABalappa,ABalappa,5,1,ABalappaaa,0,0,False,ABalappp,ABalapxp,7,0,0,False,False,False,ABalappa | ABalapxp
+HMBX-1_SYS178.csv,HMBX-1,53,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapp,0,0,False,ABplpppp,ABpxpppp,7,0,0,False,False,False,ABpxpppa | ABpxpppp
+HND-1_SYS676.csv,HND-1,4,ABpl,ABplppp,ABplpppp,ABpxpppp,7,1,ABplpppppa,54.820554053,0.15625,True,ABplpppa,ABpxpppa,6,24.258890884,0.044776119403,False,False,False,ABpxpppa | ABpxpppp
+HND-1_SYS676.csv,HND-1,4,MS,MSaaa,MSaaaa,MSxaaa,5,1,MSaaaaaa,7.7187294971,0.034482758621,False,MSaaap,MSxaap,6,37.25412279,0.090909090909,False,False,False,MSxaaa | MSxaap
+HND-1_SYS676.csv,HND-1,4,MS,MSapa,MSapaa,MSxpaa,4,1,MSapaaaa,276.84025139,0.38596491228,True,MSapap,MSxpap,4,2783.8380312,0.81818181818,True,True,False,MSxpaa | MSxpap
+HND-1_SYS676.csv,HND-1,4,MS,MSpap,MSpapp,MSxapp,3,3,MSpappa MSpapppa MSpapppp,2248.4337367,0.5,True,MSpapa,MSxapa,6,28.726001819,0.074074074074,False,False,False,MSxapa | MSxapp
+HND-1_SYS676.csv,HND-1,4,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaaaa,276.84025139,0.38596491228,True,MSppap,MSxpap,4,2783.8380312,0.81818181818,True,True,False,MSxpaa | MSxpap
+IRX-1_SYS84.csv,IRX-1,7,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,2,ABalppppppa ABalppppppp,48.185804462,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,6,7.8218495545,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+IRX-1_SYS84.csv,IRX-1,7,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,1,ABarappapaa,16.117593966,0.055555555556,False,ABarappp,ABalppap/ABarappp,5,4.5358879454,0.015151515152,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+IRX-1_SYS84.csv,IRX-1,7,ABar,ABarpaa,ABarpaap,ABarpaap,4,4,ABarpaapaa ABarpaapap ABarpaappa ABarpaappp,268.61089793,0.5,True,ABarpaaa,ABarpaaa,4,0,0,False,True,True,ABarpaaa | ABarpaap
+IRX-1_SYS84.csv,IRX-1,7,ABpl,ABplapp,ABplappa,ABpxappa,4,4,ABplappaaa ABplappaap ABplappapa ABplappapp,390.11011745,0.7,True,ABplappp,ABpxappp,4,174.21504881,0.42857142857,True,True,False,ABpxappa | ABpxappp
+IRX-1_SYS84.csv,IRX-1,7,ABpl,ABplpap,ABplpapp,ABplpapp,6,3,ABplpappaaa ABplpapppaa ABplpapppap,43.281924026,0.17647058824,True,ABplpapa,ABpxpapa,4,28.216969686,0.064516129032,False,False,False,ABplpapp | ABpxpapa
+IRX-1_SYS84.csv,IRX-1,7,ABpl,ABplppp,ABplpppa,ABpxpppa,5,4,ABplpppaaa ABplpppaap ABplpppapaa ABplpppapap,576.14865848,0.62686567164,True,ABplpppp,ABpxpppp,6,18.273518018,0.0625,False,False,False,ABpxpppa | ABpxpppp
+IRX-1_SYS84.csv,IRX-1,7,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,7,2,ABpraaapppa ABpraaapppp,48.185804462,0.076923076923,False,ABpraaaa,ABalpppa/ABpraaaa,4,7.8218495545,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+IRX-1_SYS84.csv,IRX-1,7,ABpr,ABprapp,ABprappa,ABpxappa,4,4,ABprappaaa ABprappaap ABprappapa ABprappapp,390.11011745,0.7,True,ABprappp,ABpxappp,4,174.21504881,0.42857142857,True,True,False,ABpxappa | ABpxappp
+IRX-1_SYS84.csv,IRX-1,7,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,2,ABprpaaaapa ABprpaaaapp,7.7814956035,0.02380952381,False,ABprpaap,ABpxpaap,6,181.03916481,0.24324324324,True,False,False,ABpxpaaa | ABpxpaap
+IRX-1_SYS84.csv,IRX-1,7,ABpr,ABprppp,ABprpppa,ABpxpppa,5,4,ABprpppaaa ABprpppaap ABprpppapaa ABprpppapap,576.14865848,0.62686567164,True,ABprpppp,ABpxpppp,5,18.273518018,0.0625,False,True,False,ABpxpppa | ABpxpppp
+IRX-1_SYS84.csv,IRX-1,7,MS,MSaap,MSaapa,MSxapa,6,5,MSaapaaap MSaapaapa MSaapaapp MSaapapa MSaapapp,928.80739216,0.77777777778,True,MSaapp,MSxapp,3,94.594299602,0.14285714286,True,False,False,MSxapa | MSxapp
+IRX-1_SYS84.csv,IRX-1,7,MS,MSpap,MSpapa,MSxapa,6,6,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp MSpapapa MSpapapp,928.80739216,0.77777777778,True,MSpapp,MSxapp,4,94.594299602,0.14285714286,True,False,False,MSxapa | MSxapp
+LAG-1_SYS671.csv,LAG-1,33,ABal,ABalaap,ABalaapp,ABalaapp,5,3,ABalaappaa ABalaappap ABalaappppp,69.532325578,0.16666666667,True,ABalaapa,ABalaapa,4,36.277888627,0.071428571429,False,False,True,ABalaapa | ABalaapp
+LAG-1_SYS671.csv,LAG-1,33,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,119.47716791,0.20689655172,True,ABplppaa,ABpxppaa,4,31.114360833,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+LAG-1_SYS671.csv,LAG-1,33,C,Cpp,Cppp,Cxpp,4,4,Cpppaa Cpppap Cppppa Cppppp,153.27025673,0.3829787234,True,Cppa,Cxpa,4,64.378649465,0.21621621622,True,True,False,Cxpa | Cxpp
+LAG-1_SYS671.csv,LAG-1,33,MS,MSapp,MSappa,MSxppa,4,1,MSappapp,66.567554974,0.19047619048,True,MSappp,MSxppp,4,89.48645958,0.29166666667,True,True,False,MSxppa | MSxppp
+LET-381_SYS668.csv,LET-381,0,MS,MSaaa,MSaaaa,MSxaaa,7,2,MSaaaaaa MSaaaaapa,38.593647486,0.13793103448,True,MSaaap,MSxaap,5,136.59845023,0.15909090909,True,False,False,MSxaaa | MSxaap
+LET-381_SYS668.csv,LET-381,0,MS,MSapp,MSappa,MSxppa,4,2,MSappaaa MSappaap,5.5472962478,0.015873015873,False,MSappp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+LET-381_SYS668.csv,LET-381,0,MS,MSppp,MSpppa,MSxppa,4,2,MSpppaaa MSpppaap,5.5472962478,0.015873015873,False,MSpppp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+LIM-4_SYS225.csv,LIM-4,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,2,ABalpppppaa ABalpppppap,0,0,False,ABalpppa,ABalpppa/ABpraaaa,5,39.109247773,0.021739130435,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+LIM-6_SYS1052.csv,LIM-6,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,2,ABprpapapaa ABprpapapap,0,0,False,ABprpapp,ABprpapp,7,0,0,False,False,False,ABprpapp | ABpxpapa
+LIM-6_SYS95.csv,LIM-6,0,ABpl,ABplpap,ABplpapa,ABpxpapa,6,2,ABplpapapaa ABplpapapap,0,0,False,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+LIM-6_SYS95.csv,LIM-6,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,2,ABprpapapaa ABprpapapap,0,0,False,ABprpapp,ABprpapp,8,0,0,False,False,False,ABprpapp | ABpxpapa
+LIM-7_SYS473.csv,LIM-7,5,ABal,ABalapp,ABalappa,ABalappa,4,3,ABalappaaa ABalappaap ABalappapp,0,0,False,ABalappp,ABalapxp,6,18.586669641,0.068181818182,False,False,False,ABalappa | ABalapxp
+LIM-7_SYS473.csv,LIM-7,5,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,6,2,ABalpppapad ABalpppapav,0,0,False,ABalpppp,ABalpppp/ABpraaap,7,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+LIM-7_SYS473.csv,LIM-7,5,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,2,ABarapapapa ABarapapapp,220.1719438,0.34285714286,True,ABarapaa,ABalpaaa/ABarapaa,5,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+LIM-7_SYS473.csv,LIM-7,5,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapaa,83.972927128,0.1,False,ABplaaaa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+LIM-7_SYS473.csv,LIM-7,5,ABpl,ABplaap,ABplaapp,ABpxaapp,4,1,ABplaappaa,0,0,False,ABplaapa,ABpxaapa,6,10.815838714,0.037735849057,False,False,False,ABpxaapa | ABpxaapp
+LIM-7_SYS473.csv,LIM-7,5,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraappaa,0,0,False,ABpraapa,ABpxaapa,6,10.815838714,0.037735849057,False,False,False,ABpxaapa | ABpxaapp
+LIN-1_SYS645.csv,LIN-1,0,ABal,ABalaaa,ABalaaap,ABalaaap,6,5,ABalaaapall ABalaaapalr ABalaaapar ABalaaappl ABalaaapprl,397.80864268,0.43333333333,True,ABalaaaa,ABalaaaa,4,10.060564599,0.026315789474,False,False,True,ABalaaaa | ABalaaap
+LIN-1_SYS645.csv,LIN-1,0,ABal,ABalaap,ABalaapp,ABalaapp,5,3,ABalaappaa ABalaappap ABalaapppa,152.97111627,0.25,True,ABalaapa,ABalaapa,4,0,0,False,False,True,ABalaapa | ABalaapp
+LIN-1_SYS645.csv,LIN-1,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,4,ABarapapaa ABarapappa ABarapapppa ABarapapppp,62.906269658,0.14285714286,True,ABarapaa,ABalpaaa/ABarapaa,5,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+LIN-1_SYS645.csv,LIN-1,0,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,3,ABarapppaa ABarapppap ABarappppa,140.61252631,0.27272727273,True,ABarappa,ABalpapa/ABarappa,5,8.0587969828,0.027777777778,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+LIN-1_SYS645.csv,LIN-1,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapaa,33.589170851,0.05,False,ABplaaaa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+LIN-1_SYS645.csv,LIN-1,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,2,ABplpaaaapa ABplpaaaapp,0,0,False,ABplpaap,ABpxpaap,5,10.057731378,0.027027027027,False,False,False,ABpxpaaa | ABpxpaap
+LIN-1_SYS645.csv,LIN-1,0,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,11.947716791,0.034482758621,False,ABplppaa,ABpxppaa,4,7.7785902083,0.019230769231,False,True,False,ABpxppaa | ABpxppap
+LIN-1_SYS645.csv,LIN-1,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,1,ABprpapappp,0,0,False,ABprpapp,ABprpapp,8,0,0,False,False,False,ABprpapp | ABpxpapa
+LIN-1_SYS645.csv,LIN-1,0,ABpr,ABprppa,ABprppap,ABpxppap,4,2,ABprppappa ABprppappp,11.947716791,0.034482758621,False,ABprppaa,ABpxppaa,4,7.7785902083,0.019230769231,False,True,False,ABpxppaa | ABpxppap
+LIN-1_SYS645.csv,LIN-1,0,MS,MSaap,MSaapp,MSxapp,4,1,MSaapppp,0,0,False,MSaapa,MSxapa,7,0,0,False,False,False,MSxapa | MSxapp
+LIN-1_SYS645.csv,LIN-1,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,0,0,False,MSpapa,MSxapa,7,0,0,False,False,False,MSxapa | MSxapp
+LIN-11_RW10493.csv,LIN-11,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,7,1,ABplpaaaaaa,7.7814956035,0.02380952381,False,ABplpaap,ABpxpaap,5,20.115462756,0.027027027027,False,False,False,ABpxpaaa | ABpxpaap
+LIN-22_SYS1050.csv,LIN-22,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,1,ABarpapppa,0,0,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+LIN-22_SYS1050.csv,LIN-22,0,ABpl,ABplapp,ABplappa,ABpxappa,4,1,ABplappapa,0,0,False,ABplappp,ABpxappp,4,0,0,False,True,False,ABpxappa | ABpxappp
+LIN-22_SYS1050.csv,LIN-22,0,ABpr,ABprapp,ABprappa,ABpxappa,4,1,ABprappapa,0,0,False,ABprappp,ABpxappp,4,0,0,False,True,False,ABpxappa | ABpxappp
+LIN-26_SYS513.csv,LIN-26,0,ABpl,ABplppa,ABplppaa,ABpxppaa,5,1,ABplppaaap,93.3430825,0.19230769231,True,ABplppap,ABpxppap,4,11.947716791,0.034482758621,False,False,False,ABpxppaa | ABpxppap
+LIN-26_SYS513.csv,LIN-26,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,6,1,ABprpaapppa,50.288656891,0.10810810811,True,ABprpaaa,ABpxpaaa,5,70.033460431,0.16666666667,True,False,False,ABpxpaaa | ABpxpaap
+LIN-26_SYS513.csv,LIN-26,0,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaappa,23.156188491,0.068965517241,False,MSaaap,MSxaap,6,37.25412279,0.13636363636,True,True,False,MSxaaa | MSxaap
+LIN-32_SYS398.csv,LIN-32,2,ABal,ABalaaa,ABalaaap,ABalaaap,6,2,ABalaaapalr ABalaaapprr,0,0,False,ABalaaaa,ABalaaaa,4,40.242258396,0.10526315789,True,False,True,ABalaaaa | ABalaaap
+LIN-32_SYS398.csv,LIN-32,2,ABal,ABalaap,ABalaapp,ABalaapp,5,2,ABalaappppa ABalaappppp,27.812930231,0.083333333333,False,ABalaapa,ABalaapa,4,18.138944313,0.035714285714,False,False,True,ABalaapa | ABalaapp
+LIN-32_SYS398.csv,LIN-32,2,ABal,ABalapp,ABalappp,ABalapxp,8,4,ABalapppapa ABalapppapp ABalappppaa ABalappppap,365.53783626,0.25,True,ABalappa,ABalappa,5,2149.7671086,0.46153846154,True,False,False,ABalappa | ABalapxp
+LIN-32_SYS398.csv,LIN-32,2,ABal,ABalppa,ABalppap,ABalppap/ABarappp,7,3,ABalppapapp ABalppapppa ABalppapppp,81.645983018,0.045454545455,False,ABalppaa,ABalppaa,4,43.747721473,0.11111111111,True,False,False,ABalppaa | ABalppap/ABarappp
+LIN-32_SYS398.csv,LIN-32,2,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,3,ABarpapaaa ABarpapaapa ABarpapaapp,5432.4292406,1,True,ABarpapp,ABarpapp/ABplaaap,4,470.24839192,0.35,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+LIN-32_SYS398.csv,LIN-32,2,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,4,2,ABplaaaaaa ABplaaaaap,5432.4292406,1,True,ABplaaap,ABarpapp/ABplaaap,4,470.24839192,0.35,True,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+LIN-32_SYS398.csv,LIN-32,2,ABpl,ABplaap,ABplaapa,ABpxaapa,6,2,ABplaapappa ABplaapappp,21.631677428,0.075471698113,False,ABplaapp,ABpxaapp,4,23.152078285,0.10714285714,True,False,False,ABpxaapa | ABpxaapp
+LIN-32_SYS398.csv,LIN-32,2,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplapppap ABplappppp,5.6198402841,0.020408163265,False,ABplappa,ABpxappa,4,11.821518711,0.05,False,True,False,ABpxappa | ABpxappp
+LIN-32_SYS398.csv,LIN-32,2,ABpr,ABpraap,ABpraapa,ABpxaapa,6,2,ABpraapappa ABpraapappp,21.631677428,0.075471698113,False,ABpraapp,ABpxaapp,4,23.152078285,0.10714285714,True,False,False,ABpxaapa | ABpxaapp
+LIN-32_SYS398.csv,LIN-32,2,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprapppap ABprappppp,5.6198402841,0.020408163265,False,ABprappa,ABpxappa,4,11.821518711,0.05,False,True,False,ABpxappa | ABpxappp
+LIN-32_SYS398.csv,LIN-32,2,ABpr,ABprpap,ABprpapa,ABpxpapa,6,1,ABprpapappa,178.70747468,0.16129032258,True,ABprpapp,ABprpapp,7,0,0,False,False,False,ABprpapp | ABpxpapa
+LIN-32_SYS398.csv,LIN-32,2,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaaap,5.8902181148,0.017543859649,False,MSppap,MSxpap,4,17.453529976,0.060606060606,False,True,False,MSxpaa | MSxpap
+LIN-39_RW10349.csv,LIN-39,0,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapa,336.91328325,0.5,True,ABplappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+LIN-39_RW10349.csv,LIN-39,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapapaa,5.9857658488,0.023255813953,False,ABprapaa,ABpxapaa,4,6.3224313542,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+LIN-39_RW10349.csv,LIN-39,0,ABpr,ABprapp,ABprappa,ABpxappa,4,2,ABprappaaa ABprappaap,336.91328325,0.5,True,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+LIN-39_RW10349.csv,LIN-39,0,C,Cap,Capa,Cxpa,4,2,Capaaa Capaap,90.130109251,0.27027027027,True,Capp,Cxpp,4,0,0,False,True,False,Cxpa | Cxpp
+LIN-39_RW10349.csv,LIN-39,0,MS,MSaap,MSaapp,MSxapp,4,1,MSaapppp,0,0,False,MSaapa,MSxapa,6,28.726001819,0.074074074074,False,False,False,MSxapa | MSxapp
+LIN-39_RW10350.csv,LIN-39,0,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapa,336.91328325,0.5,True,ABplappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+LIN-39_RW10350.csv,LIN-39,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapapaa,5.9857658488,0.023255813953,False,ABprapaa,ABpxapaa,4,6.3224313542,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+LIN-39_RW10350.csv,LIN-39,0,ABpr,ABprapp,ABprappa,ABpxappa,4,4,ABprappaaa ABprappaap ABprappapa ABprappapp,336.91328325,0.5,True,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+LIN-39_RW10350.csv,LIN-39,0,C,Cpp,Cppa,Cxpa,4,2,Cppaaa Cppaap,90.130109251,0.27027027027,True,Cppp,Cxpp,4,0,0,False,True,False,Cxpa | Cxpp
+LIN-39_RW10350.csv,LIN-39,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappap MSpapppp,0,0,False,MSpapa,MSxapa,6,28.726001819,0.074074074074,False,False,False,MSxapa | MSxapp
+M03D4.4_SYS453.csv,M03D4.4,0,ABal,ABalapa,ABalapap,ABalapxp,5,1,ABalapapaa,0,0,False,ABalapaa,ABalapaa,4,16.099689276,0.04347826087,False,False,False,ABalapaa | ABalapxp
+M03D4.4_SYS453.csv,M03D4.4,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,3,ABalpaapaap ABalpaapapa ABalpaapapp,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+M03D4.4_SYS453.csv,M03D4.4,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,4,ABalpappapa ABalpappapp ABalpappppa ABalpappppp,0,0,False,ABalpapa,ABalpapa/ABarappa,6,8.0587969828,0.027777777778,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+M03D4.4_SYS453.csv,M03D4.4,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,2,ABplaaaaapa ABplaaaaapp,26.24361952,0.095238095238,False,ABplaaap,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+M03D4.4_SYS453.csv,M03D4.4,0,MS,MSpaa,MSpaaa,MSxaaa,6,4,MSpaaaapa MSpaaaapp MSpaaappa MSpaaappp,15.437458994,0.068965517241,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+MAB-9_SYS610.csv,MAB-9,0,ABpr,ABprppp,ABprpppp,ABpxpppp,5,2,ABprppppapa ABprppppapp,0,0,False,ABprpppa,ABpxpppa,5,0,0,False,True,False,ABpxpppa | ABpxpppp
+MBF-1_SYS546.csv,MBF-1,0,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaappaa,55.625860463,0.125,True,ABalaapa,ABalaapa,4,18.138944313,0.035714285714,False,False,True,ABalaapa | ABalaapp
+MBF-1_SYS546.csv,MBF-1,0,ABal,ABalapa,ABalapaa,ABalapaa,5,1,ABalapaapap,48.299067828,0.086956521739,False,ABalapap,ABalapxp,6,24.782226187,0.068181818182,False,False,False,ABalapaa | ABalapxp
+MBF-1_SYS546.csv,MBF-1,0,ABal,ABalapp,ABalappp,ABalapxp,8,1,ABalapppaaa,24.782226187,0.068181818182,False,ABalappa,ABalappa,4,0,0,False,False,False,ABalappa | ABalapxp
+MBF-1_SYS546.csv,MBF-1,0,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaaaa,58.330295297,0.11111111111,True,ABalppap,ABalppap/ABarappp,5,13.607663836,0.045454545455,False,False,False,ABalppaa | ABalppap/ABarappp
+MBF-1_SYS546.csv,MBF-1,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,7,1,ABplpaaaapa,23.34448681,0.071428571429,False,ABplpaap,ABpxpaap,6,10.057731378,0.027027027027,False,False,False,ABpxpaaa | ABpxpaap
+MBF-1_SYS546.csv,MBF-1,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,2,ABpraaaaaa ABpraaaappp,23.465548664,0.065217391304,False,ABpraaap,ABalpppp/ABpraaap,6,16.061934821,0.038461538462,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+MBF-1_SYS546.csv,MBF-1,0,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppapp,36.547036035,0.09375,False,ABprpppa,ABpxpppa,4,36.388336325,0.089552238806,False,False,False,ABpxpppa | ABpxpppp
+MBF-1_SYS562.csv,MBF-1,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,1,ABprpappppp,42.604861215,0.13333333333,False,ABprpapa,ABpxpapa,6,28.216969686,0.064516129032,False,False,False,ABprpapp | ABpxpapa
+MBF-1_SYS562.csv,MBF-1,0,C,Cap,Capp,Cxpp,4,2,Cappaa Cappap,35.370059245,0.12765957447,True,Capa,Cxpa,4,57.940784518,0.21621621622,True,True,False,Cxpa | Cxpp
+MBF-1_SYS562.csv,MBF-1,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,21.829453754,0.071428571429,False,MSpapa,MSxapa,6,47.876669699,0.14814814815,True,False,False,MSxapa | MSxapp
+MLS-2_SYS221.csv,MLS-2,2,ABal,ABalapa,ABalapap,ABalapxp,6,6,ABalapapapa ABalapapapp ABalapappaa ABalapappap ABalapapppa ABalapapppp,2248.9870265,0.88636363636,True,ABalapaa,ABalapaa,5,0,0,False,False,False,ABalapaa | ABalapxp
+MLS-2_SYS221.csv,MLS-2,2,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,1,ABalpaapaaa,331.58997392,0.38461538462,True,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+MLS-2_SYS221.csv,MLS-2,2,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,2,ABarpaaaap ABarpaaapa,96.387090556,0.11904761905,True,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+MLS-2_SYS221.csv,MLS-2,2,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapaaa,5.4079193571,0.018867924528,False,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+MLS-2_SYS221.csv,MLS-2,2,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,7,7,ABplpaaaaaa ABplpaaaaap ABplpaaaapa ABplpaaaapp ABplpaaapa ABplpaaappa ABplpaaappp,1361.7617306,0.66666666667,True,ABplpaap,ABpxpaap,6,30.173194134,0.081081081081,False,False,False,ABpxpaaa | ABpxpaap
+MLS-2_SYS221.csv,MLS-2,2,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,5,ABprpaaaaa ABprpaaaap ABprpaaapa ABprpaaappa ABprpaaappp,1361.7617306,0.66666666667,True,ABprpaap,ABpxpaap,5,30.173194134,0.081081081081,False,True,False,ABpxpaaa | ABpxpaap
+NFI-1_SYS526.csv,NFI-1,30,C,Cap,Capa,Cxpa,4,2,Capaap Capapp,19.313594839,0.081081081081,False,Capp,Cxpp,4,70.74011849,0.1914893617,True,True,False,Cxpa | Cxpp
+NFI-1_SYS526.csv,NFI-1,30,MS,MSaap,MSaapa,MSxapa,7,2,MSaapaaaa MSaapaapa,47.876669699,0.11111111111,True,MSaapp,MSxapp,4,94.594299602,0.28571428571,True,False,False,MSxapa | MSxapp
+NFI-1_SYS526.csv,NFI-1,30,MS,MSapa,MSapaa,MSxpaa,4,2,MSapaaaa MSapaaap,88.353271722,0.19298245614,True,MSapap,MSxpap,4,113.44794485,0.33333333333,True,True,False,MSxpaa | MSxpap
+NFI-1_SYS526.csv,NFI-1,30,MS,MSapp,MSappp,MSxppp,4,1,MSappppa,33.557422343,0.125,True,MSappa,MSxppa,4,61.020258726,0.15873015873,True,True,False,MSxppa | MSxppp
+NGN-1_SYS498.csv,NGN-1,7,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,6,1,ABalpppppaa,32.123869641,0.076923076923,False,ABalpppa,ABalpppa/ABpraaaa,5,132.97144243,0.086956521739,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NGN-1_SYS498.csv,NGN-1,7,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapa,13.12180976,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,2351.2419596,0.25,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+NGN-1_SYS498.csv,NGN-1,7,ABpl,ABplpap,ABplpapa,ABpxpapa,4,2,ABplpapaaa ABplpapaap,37.622626247,0.096774193548,False,ABplpapp,ABplpapp,5,158.70038809,0.11764705882,False,False,False,ABplpapp | ABpxpapa
+NGN-1_SYS498.csv,NGN-1,7,ABpl,ABplppp,ABplpppa,ABpxpppa,5,2,ABplpppaaa ABplpppaap,1358.4978895,0.58208955224,True,ABplpppp,ABpxpppp,4,109.64110811,0.125,True,False,False,ABpxpppa | ABpxpppp
+NGN-1_SYS498.csv,NGN-1,7,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,6,2,ABpraaappaa ABpraaappap,32.123869641,0.076923076923,False,ABpraaaa,ABalpppa/ABpraaaa,5,132.97144243,0.086956521739,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NGN-1_SYS498.csv,NGN-1,7,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppaaa ABprpppaap,1358.4978895,0.58208955224,True,ABprpppp,ABpxpppp,6,109.64110811,0.125,True,False,False,ABpxpppa | ABpxpppp
+NGN-1_SYS498.csv,NGN-1,7,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaaaa,19.15066788,0.074074074074,False,MSpapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+NHR-102_SYS276.csv,NHR-102,4,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,15.434718857,0.071428571429,False,ABplaapa,ABpxaapa,6,0,0,False,False,False,ABpxaapa | ABpxaapp
+NHR-102_SYS276.csv,NHR-102,4,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraapppp,15.434718857,0.071428571429,False,ABpraapa,ABpxaapa,6,0,0,False,False,False,ABpxaapa | ABpxaapp
+NHR-102_SYS276.csv,NHR-102,4,ABpr,ABprpap,ABprpapp,ABprpapp,8,1,ABprpappppp,0,0,False,ABprpapa,ABpxpapa,5,9.4056565619,0.032258064516,False,False,False,ABprpapp | ABpxpapa
+NHR-102_SYS276.csv,NHR-102,4,MS,MSaaa,MSaaaa,MSxaaa,6,3,MSaaaaaa MSaaaaapa MSaaaaapp,7.7187294971,0.034482758621,False,MSaaap,MSxaap,6,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+NHR-12_SYS93.csv,NHR-12,5,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,2,ABaraaapaap ABaraaapapa,15.072271542,0.038461538462,False,ABaraaaa,ABaraaaa,4,16.999864001,0.048780487805,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+NHR-12_SYS93.csv,NHR-12,5,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,1,ABarpappap,0,0,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+NHR-12_SYS93.csv,NHR-12,5,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,2,ABplaaapap ABplaaappp,0,0,False,ABplaaaa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+NHR-12_SYS93.csv,NHR-12,5,ABpl,ABplaap,ABplaapp,ABpxaapp,4,4,ABplaappaa ABplaappap ABplaapppa ABplaapppp,7.7173594283,0.035714285714,False,ABplaapa,ABpxaapa,6,16.223758071,0.037735849057,False,False,False,ABpxaapa | ABpxaapp
+NHR-12_SYS93.csv,NHR-12,5,ABpr,ABprapp,ABprappa,ABpxappa,4,2,ABprappaaa ABprappaap,11.821518711,0.05,False,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+NHR-23_SYS87.csv,NHR-23,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,4,ABarpaapaa ABarpaapap ABarpaappa ABarpaappp,0,0,False,ABarpaaa,ABarpaaa,4,32.129030185,0.071428571429,False,True,True,ABarpaaa | ABarpaap
+NHR-23_SYS87.csv,NHR-23,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,3,ABplaappap ABplaapppa ABplaapppp,38.586797141,0.17857142857,True,ABplaapa,ABpxaapa,6,21.631677428,0.056603773585,False,False,False,ABpxaapa | ABpxaapp
+NHR-23_SYS87.csv,NHR-23,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaaapa,7.7814956035,0.02380952381,False,ABplpaap,ABpxpaap,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+NHR-23_SYS87.csv,NHR-23,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapaa,6.0647227209,0.014925373134,False,ABplpppp,ABpxpppp,7,0,0,False,False,False,ABpxpppa | ABpxpppp
+NHR-23_SYS87.csv,NHR-23,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,1,ABpraaaappa,15.643699109,0.04347826087,False,ABpraaap,ABalpppp/ABpraaap,5,0,0,False,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NHR-23_SYS87.csv,NHR-23,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,3,ABpraappap ABpraapppa ABpraapppp,38.586797141,0.17857142857,True,ABpraapa,ABpxaapa,5,21.631677428,0.056603773585,False,False,False,ABpxaapa | ABpxaapp
+NHR-23_SYS87.csv,NHR-23,0,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,1,ABprpaaaapa,7.7814956035,0.02380952381,False,ABprpaap,ABpxpaap,5,0,0,False,True,False,ABpxpaaa | ABpxpaap
+NHR-23_SYS87.csv,NHR-23,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppapaa ABprpppapap,6.0647227209,0.014925373134,False,ABprpppp,ABpxpppp,5,0,0,False,True,False,ABpxpppa | ABpxpppp
+NHR-25_RW10348.csv,NHR-25,0,ABal,ABalaap,ABalaapa,ABalaapa,4,1,ABalaapaap,0,0,False,ABalaapp,ABalaapp,5,0,0,False,False,True,ABalaapa | ABalaapp
+NHR-25_RW10348.csv,NHR-25,0,ABal,ABalapa,ABalapap,ABalapxp,5,1,ABalapappap,0,0,False,ABalapaa,ABalapaa,4,16.099689276,0.04347826087,False,False,False,ABalapaa | ABalapxp
+NHR-25_RW10348.csv,NHR-25,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,2,ABalpaapppa ABalpaapppp,30.144543084,0.076923076923,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+NHR-25_RW10348.csv,NHR-25,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,7,1,ABalpapaaap,0,0,False,ABalpapp,ABalpapp/ABarapap,7,10.484378276,0.028571428571,False,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+NHR-25_RW10348.csv,NHR-25,0,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,5,1,ABalpppaap,7.8218495545,0.021739130435,False,ABalpppp,ABalpppp/ABpraaap,7,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NHR-25_RW10348.csv,NHR-25,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,5,2,ABplpaaaapa ABplpaaaapp,23.34448681,0.047619047619,False,ABplpaap,ABpxpaap,5,0,0,False,True,False,ABpxpaaa | ABpxpaap
+NHR-25_RW10348.csv,NHR-25,0,ABpl,ABplpap,ABplpapp,ABplpapp,5,1,ABplpapppa,28.854616017,0.058823529412,False,ABplpapa,ABpxpapa,5,0,0,False,True,False,ABplpapp | ABpxpapa
+NHR-25_RW10348.csv,NHR-25,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,7.7785902083,0.019230769231,False,ABplppap,ABpxppap,4,11.947716791,0.034482758621,False,True,False,ABpxppaa | ABpxppap
+NHR-35_SYS528.csv,NHR-35,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaapppa ABplaapppp,38.586797141,0.14285714286,True,ABplaapa,ABpxaapa,6,32.447516143,0.094339622642,False,False,False,ABpxaapa | ABpxaapp
+NHR-35_SYS528.csv,NHR-35,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraapppp,38.586797141,0.14285714286,True,ABpraapa,ABpxaapa,5,32.447516143,0.094339622642,False,False,False,ABpxaapa | ABpxaapp
+NHR-67_SYS94.csv,NHR-67,0,ABal,ABalaaa,ABalaaaa,ABalaaaa,4,4,ABalaaaala ABalaaaalp ABalaaaarl ABalaaaarr,2203.2636472,0.84210526316,True,ABalaaap,ABalaaap,4,181.85537951,0.16666666667,True,True,True,ABalaaaa | ABalaaap
+NHR-67_SYS94.csv,NHR-67,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,2,ABalppppppa ABalppppppp,64.247739283,0.11538461538,True,ABalpppa,ABalpppa/ABpraaaa,6,15.643699109,0.04347826087,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NHR-67_SYS94.csv,NHR-67,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,23.335770625,0.038461538462,False,ABplppap,ABpxppap,4,11.947716791,0.034482758621,False,True,False,ABpxppaa | ABpxppap
+NHR-67_SYS94.csv,NHR-67,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,4,ABplppppapp ABplpppppa ABplppppppa ABplppppppp,2905.4893648,0.96875,True,ABplpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+NHR-67_SYS94.csv,NHR-67,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,5,2,ABpraaapppa ABpraaapppp,64.247739283,0.11538461538,True,ABpraaaa,ABalpppa/ABpraaaa,5,15.643699109,0.04347826087,False,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+NHR-67_SYS94.csv,NHR-67,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapaapp,10.815838714,0.037735849057,False,ABpraapp,ABpxaapp,4,15.434718857,0.071428571429,False,False,False,ABpxaapa | ABpxaapp
+NHR-67_SYS94.csv,NHR-67,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,7,ABprpappaaa ABprpappapa ABprpappapp ABprpapppaa ABprpapppap ABprpappppa ABprpappppp,2705.4086871,0.93333333333,True,ABprpapa,ABpxpapa,6,18.811313124,0.032258064516,False,False,False,ABprpapp | ABpxpapa
+NHR-67_SYS94.csv,NHR-67,0,ABpr,ABprppp,ABprpppp,ABpxpppp,7,5,ABprppppaap ABprppppapp ABprpppppa ABprppppppa ABprppppppp,2905.4893648,0.96875,True,ABprpppa,ABpxpppa,6,0,0,False,False,False,ABpxpppa | ABpxpppp
+NHR-67_SYS94.csv,NHR-67,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppapa,0,0,False,MSpppp,MSxppp,4,156.60130427,0.083333333333,False,True,False,MSxppa | MSxppp
+NOB-1_SYS724.csv,NOB-1,0,ABpl,ABplapa,ABplapap,ABpxapap,4,1,ABplapappa,604.56235073,0.83720930233,True,ABplapaa,ABpxapaa,4,18.967294063,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+NOB-1_SYS724.csv,NOB-1,0,ABpl,ABplapp,ABplappp,ABpxappp,4,3,ABplapppaa ABplappppa ABplappppp,899.17444546,0.87755102041,True,ABplappa,ABpxappa,4,59.107593553,0.175,True,True,False,ABpxappa | ABpxappp
+NOB-1_SYS724.csv,NOB-1,0,ABpr,ABprapa,ABprapap,ABpxapap,4,2,ABprapappa ABprapappp,604.56235073,0.83720930233,True,ABprapaa,ABpxapaa,4,18.967294063,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+NOB-1_SYS724.csv,NOB-1,0,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprappppa ABprappppp,899.17444546,0.87755102041,True,ABprappa,ABpxappa,4,59.107593553,0.175,True,True,False,ABpxappa | ABpxappp
+ODD-2_SYS420.csv,ODD-2,0,MS,MSaap,MSaapp,MSxapp,4,2,MSaappaa MSaappap,29.105938339,0.095238095238,False,MSaapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+ODD-2_SYS420.csv,ODD-2,0,MS,MSapa,MSapaa,MSxpaa,4,2,MSapaapa MSapaapp,0,0,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+PAG-3_SYS446.csv,PAG-3,0,ABal,ABalaaa,ABalaaap,ABalaaap,4,1,ABalaaappr,0,0,False,ABalaaaa,ABalaaaa,4,0,0,False,True,True,ABalaaaa | ABalaaap
+PAG-3_SYS446.csv,PAG-3,0,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaappaa,13.906465116,0.041666666667,False,ABalaapa,ABalaapa,4,0,0,False,False,True,ABalaapa | ABalaapp
+PAG-3_SYS446.csv,PAG-3,0,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappaap,0,0,False,ABalappp,ABalapxp,6,0,0,False,False,False,ABalappa | ABalapxp
+PAG-3_SYS446.csv,PAG-3,0,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaaap,0,0,False,ABalppap,ABalppap/ABarappp,6,4.5358879454,0.015151515152,False,False,False,ABalppaa | ABalppap/ABarappp
+PAL-1_RW10993.csv,PAL-1,10,ABpl,ABplapp,ABplappa,ABpxappa,4,1,ABplappapp,5.9107593553,0.025,False,ABplappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+PAL-1_RW10993.csv,PAL-1,10,ABpl,ABplpap,ABplpapp,ABplpapp,4,1,ABplpapppa,28.854616017,0.058823529412,False,ABplpapa,ABpxpapa,6,9.4056565619,0.032258064516,False,False,False,ABplpapp | ABpxpapa
+PAL-1_RW10993.csv,PAL-1,10,ABpr,ABprapp,ABprappa,ABpxappa,4,2,ABprappapa ABprappapp,5.9107593553,0.025,False,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+PAL-1_RW10993.csv,PAL-1,10,MS,MSapa,MSapaa,MSxpaa,4,2,MSapaapa MSapaapp,17.670654344,0.052631578947,False,MSapap,MSxpap,4,52.360589929,0.12121212121,True,True,False,MSxpaa | MSxpap
+PAL-1_RW10993.csv,PAL-1,10,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaapa MSppaapp,17.670654344,0.052631578947,False,MSppap,MSxpap,4,52.360589929,0.12121212121,True,True,False,MSxpaa | MSxpap
+PAX-1_SYS104.csv,PAX-1,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,3,ABalpaapaaa ABalpaapaap ABalpaapapa,30.144543084,0.076923076923,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+PAX-1_SYS104.csv,PAX-1,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,1,ABarapapapa,10.484378276,0.028571428571,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+PAX-1_SYS104.csv,PAX-1,0,MS,MSaaa,MSaaap,MSxaap,6,2,MSaaapapa MSaaapapp,0,0,False,MSaaaa,MSxaaa,6,0,0,False,True,False,MSxaaa | MSxaap
+PHA-2_SYS531.csv,PHA-2,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaapaap,0,0,False,MSaaaa,MSxaaa,5,0,0,False,False,False,MSxaaa | MSxaap
+PHA-2_SYS531.csv,PHA-2,0,MS,MSaap,MSaapa,MSxapa,6,2,MSaapaaaa MSaapaaap,9.5753339398,0.037037037037,False,MSaapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+PHA-2_SYS531.csv,PHA-2,0,MS,MSpap,MSpapa,MSxapa,6,2,MSpapaaaa MSpapaaap,9.5753339398,0.037037037037,False,MSpapp,MSxapp,4,0,0,False,False,False,MSxapa | MSxapp
+PHA-4_RW10425.csv,PHA-4,24,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaaap,32.129030185,0.071428571429,False,ABarpaap,ABarpaap,4,38.372985418,0.2,False,True,True,ABarpaaa | ABarpaap
+PHA-4_RW10425.csv,PHA-4,24,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapp,52.48723904,0.14285714286,True,ABarpapp,ABarpapp/ABplaaap,4,16.794585426,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+PHA-4_RW10425.csv,PHA-4,24,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,4,2,ABplaaaapa ABplaaaapp,52.48723904,0.14285714286,True,ABplaaap,ABarpapp/ABplaaap,4,16.794585426,0.05,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+PHA-4_RW10425.csv,PHA-4,24,ABpl,ABplpap,ABplpapp,ABplpapp,5,2,ABplpapppa ABplpapppp,14.427308009,0.058823529412,False,ABplpapa,ABpxpapa,4,28.216969686,0.064516129032,False,False,False,ABplpapp | ABpxpapa
+PHA-4_RW10425.csv,PHA-4,24,ABpr,ABprpap,ABprpapp,ABprpapp,8,5,ABprpappaaa ABprpapppaa ABprpapppap ABprpappppa ABprpappppp,42.604861215,0.13333333333,False,ABprpapa,ABpxpapa,6,28.216969686,0.064516129032,False,False,False,ABprpapp | ABpxpapa
+PHA-4_RW10425.csv,PHA-4,24,MS,MSppp,MSpppp,MSxppp,4,2,MSppppaa MSppppap,0,0,False,MSpppa,MSxppa,4,16.641888743,0.031746031746,False,True,False,MSxppa | MSxppp
+PHP-3_SYS1013.csv,PHP-3,0,ABpl,ABplapa,ABplapap,ABpxapap,4,4,ABplapapaa ABplapapap ABplapappa ABplapappp,167.60144377,0.41860465116,True,ABplapaa,ABpxapaa,4,0,0,False,True,False,ABpxapaa | ABpxapap
+PHP-3_SYS1013.csv,PHP-3,0,ABpl,ABplapp,ABplappp,ABpxappp,4,4,ABplapppaa ABplapppap ABplappppa ABplappppp,264.13249335,0.5306122449,True,ABplappa,ABpxappa,4,5.9107593553,0.025,False,True,False,ABpxappa | ABpxappp
+PHP-3_SYS1013.csv,PHP-3,0,ABpr,ABprapa,ABprapap,ABpxapap,4,4,ABprapapaa ABprapapap ABprapappa ABprapappp,167.60144377,0.41860465116,True,ABprapaa,ABpxapaa,4,0,0,False,True,False,ABpxapaa | ABpxapap
+PHP-3_SYS1013.csv,PHP-3,0,ABpr,ABprapp,ABprappp,ABpxappp,4,4,ABprapppaa ABprapppap ABprappppa ABprappppp,264.13249335,0.5306122449,True,ABprappa,ABpxappa,4,5.9107593553,0.025,False,True,False,ABpxappa | ABpxappp
+PHP-3_SYS1013.csv,PHP-3,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,2,ABprpappppa ABprpappppp,0,0,False,ABprpapa,ABpxpapa,6,18.811313124,0.064516129032,False,False,False,ABprpapp | ABpxpapa
+PHP-3_SYS1013.csv,PHP-3,0,C,Cap,Capp,Cxpp,4,2,Capppa Capppp,147.37524685,0.42553191489,True,Capa,Cxpa,4,6.4378649465,0.027027027027,False,True,False,Cxpa | Cxpp
+PHP-3_SYS1013.csv,PHP-3,0,C,Cpp,Cppp,Cxpp,4,4,Cpppaa Cpppap Cppppa Cppppp,147.37524685,0.42553191489,True,Cppa,Cxpa,4,6.4378649465,0.027027027027,False,True,False,Cxpa | Cxpp
+PROS-1_SYS176.csv,PROS-1,0,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,1,ABalppapppp,0,0,False,ABalppaa,ABalppaa,4,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+PROS-1_SYS176.csv,PROS-1,0,ABpl,ABplpap,ABplpapp,ABplpapp,5,3,ABplpappaaa ABplpappaap ABplpappap,0,0,False,ABplpapa,ABpxpapa,6,9.4056565619,0.032258064516,False,False,False,ABplpapp | ABpxpapa
+PROS-1_SYS176.csv,PROS-1,0,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,5,1,ABprpaaappp,0,0,False,ABprpaap,ABpxpaap,6,0,0,False,False,False,ABpxpaaa | ABpxpaap
+PROS-1_SYS176.csv,PROS-1,0,MS,MSapa,MSapap,MSxpap,4,1,MSapapaa,0,0,False,MSapaa,MSxpaa,4,5.8902181148,0.017543859649,False,True,False,MSxpaa | MSxpap
+PROS-1_SYS176.csv,PROS-1,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,7.2764845848,0.02380952381,False,MSpapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+PROS-1_SYS176.csv,PROS-1,0,MS,MSppa,MSppap,MSxpap,4,1,MSppapaa,0,0,False,MSppaa,MSxpaa,4,5.8902181148,0.017543859649,False,True,False,MSxpaa | MSxpap
+REF-1_SYS499.csv,REF-1,8,ABal,ABalapa,ABalapap,ABalapxp,6,1,ABalapapppp,6.1955565468,0.022727272727,False,ABalapaa,ABalapaa,5,0,0,False,False,False,ABalapaa | ABalapxp
+REF-1_SYS499.csv,REF-1,8,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapaapp,0,0,False,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+REF-1_SYS499.csv,REF-1,8,ABpl,ABplapp,ABplappp,ABpxappp,4,2,ABplappppa ABplappppp,0,0,False,ABplappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+REF-1_SYS499.csv,REF-1,8,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprappppa ABprappppp,0,0,False,ABprappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+REF-2_SYS109.csv,REF-2,16,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,7,1,ABalpapappp,40.293984914,0.055555555556,False,ABalpapp,ABalpapp/ABarapap,7,10.484378276,0.028571428571,False,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+REF-2_SYS109.csv,REF-2,16,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,6,2,ABalpppaaa ABalpppaap,7.8218495545,0.021739130435,False,ABalpppp,ABalpppp/ABpraaap,8,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+REF-2_SYS109.csv,REF-2,16,ABar,ABarapp,ABarappp,ABalppap/ABarappp,5,2,ABarapppaa ABarapppap,27.215327673,0.060606060606,False,ABarappa,ABalpapa/ABarappa,5,40.293984914,0.055555555556,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+REF-2_SYS109.csv,REF-2,16,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,4,ABarpaaaaa ABarpaaaap ABarpaaapa ABarpaaapp,449.80642259,0.61904761905,True,ABarpaap,ABarpaap,4,115.11895625,0.1,False,True,True,ABarpaaa | ABarpaap
+REF-2_SYS109.csv,REF-2,16,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapaaa,16.223758071,0.056603773585,False,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+REF-2_SYS109.csv,REF-2,16,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapp,0,0,False,ABplappp,ABpxappp,4,0,0,False,True,False,ABpxappa | ABpxappp
+REF-2_SYS109.csv,REF-2,16,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaapa,15.562991207,0.047619047619,False,ABplpaap,ABpxpaap,7,40.230925512,0.10810810811,True,False,False,ABpxpaaa | ABpxpaap
+REF-2_SYS109.csv,REF-2,16,ABpl,ABplpap,ABplpapa,ABpxpapa,6,4,ABplpapaaa ABplpapaap ABplpapapaa ABplpapapap,0,0,False,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+REF-2_SYS109.csv,REF-2,16,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppaaa,0,0,False,ABplpppp,ABpxpppp,5,0,0,False,True,False,ABpxpppa | ABpxpppp
+REF-2_SYS109.csv,REF-2,16,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,4,2,ABpraaaaaa ABpraaaaap,7.8218495545,0.021739130435,False,ABpraaap,ABalpppp/ABpraaap,5,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+REF-2_SYS109.csv,REF-2,16,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapaaa,16.223758071,0.056603773585,False,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+REF-2_SYS109.csv,REF-2,16,ABpr,ABprapp,ABprappa,ABpxappa,4,2,ABprappaaa ABprappaap,0,0,False,ABprappp,ABpxappp,4,0,0,False,True,False,ABpxappa | ABpxappp
+REF-2_SYS109.csv,REF-2,16,ABpr,ABprpaa,ABprpaap,ABpxpaap,6,2,ABprpaapaa ABprpaapap,40.230925512,0.10810810811,True,ABprpaaa,ABpxpaaa,6,15.562991207,0.047619047619,False,True,False,ABpxpaaa | ABpxpaap
+REF-2_SYS109.csv,REF-2,16,ABpr,ABprpap,ABprpapa,ABpxpapa,6,4,ABprpapaaa ABprpapaap ABprpapapaa ABprpapapap,0,0,False,ABprpapp,ABprpapp,7,21.302430607,0.066666666667,False,False,False,ABprpapp | ABpxpapa
+REF-2_SYS109.csv,REF-2,16,ABpr,ABprppp,ABprpppp,ABpxpppp,7,1,ABprppppapa,0,0,False,ABprpppa,ABpxpppa,5,0,0,False,False,False,ABpxpppa | ABpxpppp
+REF-2_SYS109.csv,REF-2,16,MS,MSapa,MSapaa,MSxpaa,4,1,MSapaapa,583.13159336,0.68421052632,True,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+RNT-1_SYS140.csv,RNT-1,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpapppa ABarpapppp,0,0,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+RNT-1_SYS140.csv,RNT-1,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,2,ABplaaappa ABplaaappp,0,0,False,ABplaaaa,ABarpapa/ABplaaaa,4,0,0,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+RNT-1_SYS140.csv,RNT-1,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapapaa,0,0,False,ABprapaa,ABpxapaa,4,6.3224313542,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalaap,ABalaapa,ABalaapa,4,2,ABalaapaaa ABalaapaap,0,0,False,ABalaapp,ABalaapp,4,13.906465116,0.041666666667,False,True,True,ABalaapa | ABalaapp
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalapa,ABalapaa,ABalapaa,5,2,ABalapaaaa ABalapaaap,0,0,False,ABalapap,ABalapxp,6,371.73339281,0.54545454545,True,False,False,ABalapaa | ABalapxp
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalapp,ABalappp,ABalapxp,6,2,ABalapppaa ABalappppp,371.73339281,0.54545454545,True,ABalappa,ABalappa,4,44.786814762,0.076923076923,False,False,False,ABalappa | ABalapxp
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapaap,40.293984914,0.11111111111,True,ABalpapp,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalppa,ABalppap,ABalppap/ABarappp,6,2,ABalppapaa ABalppapap,45.358879454,0.10606060606,True,ABalppaa,ABalppaa,3,160.40831207,0.2962962963,True,False,False,ABalppaa | ABalppap/ABarappp
+SEM-2_SYS115.csv,SEM-2,11,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,1,ABalppppapp,0,0,False,ABalpppa,ABalpppa/ABpraaaa,6,23.465548664,0.04347826087,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+SEM-2_SYS115.csv,SEM-2,11,ABar,ABaraaa,ABaraaaa,ABaraaaa,3,3,ABaraaaaaa ABaraaaaap ABaraaaapa,1393.9888481,0.90243902439,True,ABaraaap,ABalpaap/ABaraaap,6,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+SEM-2_SYS115.csv,SEM-2,11,ABar,ABarapa,ABarapaa,ABalpaaa/ABarapaa,5,2,ABarapaaap ABarapaapa,166.38012312,0.18181818182,True,ABarapap,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+SEM-2_SYS115.csv,SEM-2,11,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,6,1,ABarappaap,40.293984914,0.11111111111,True,ABarappp,ABalppap/ABarappp,7,45.358879454,0.10606060606,True,False,False,ABalpapa/ABarappa | ABalppap/ABarappp
+SEM-2_SYS115.csv,SEM-2,11,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,4,ABarpaaaaa ABarpaaaap ABarpaaapa ABarpaaapp,843.38704236,0.7619047619,True,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+SEM-2_SYS115.csv,SEM-2,11,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapaaa,48.671274214,0.094339622642,False,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+SEM-2_SYS115.csv,SEM-2,11,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaapa,15.562991207,0.02380952381,False,ABplpaap,ABpxpaap,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+SEM-2_SYS115.csv,SEM-2,11,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,4,2,ABpraaaaaa ABpraaaaap,23.465548664,0.04347826087,False,ABpraaap,ABalpppp/ABpraaap,6,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+SEM-2_SYS115.csv,SEM-2,11,ABpr,ABpraap,ABpraapa,ABpxaapa,6,2,ABpraapaaa ABpraapaapa,48.671274214,0.094339622642,False,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+SEM-2_SYS227.csv,SEM-2,0,ABal,ABalapa,ABalapaa,ABalapaa,5,1,ABalapaaap,0,0,False,ABalapap,ABalapxp,6,371.73339281,0.54545454545,True,False,False,ABalapaa | ABalapxp
+SEM-2_SYS227.csv,SEM-2,0,ABal,ABalpaa,ABalpaaa,ABalpaaa/ABarapaa,4,4,ABalpaaaaa ABalpaaaap ABalpaaapa ABalpaaapp,166.38012312,0.18181818182,True,ABalpaap,ABalpaap/ABaraaap,6,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+SEM-2_SYS227.csv,SEM-2,0,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,4,ABaraaaaaa ABaraaaaap ABaraaaapa ABaraaaapp,1393.9888481,0.90243902439,True,ABaraaap,ABalpaap/ABaraaap,6,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+SEM-2_SYS227.csv,SEM-2,0,ABar,ABarapa,ABarapaa,ABalpaaa/ABarapaa,6,3,ABarapaaaap ABarapaaap ABarapaapa,166.38012312,0.18181818182,True,ABarapap,ABalpapp/ABarapap,6,0,0,False,True,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+SEM-2_SYS227.csv,SEM-2,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,4,ABarpaaaaa ABarpaaaap ABarpaaapa ABarpaaapp,843.38704236,0.7619047619,True,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+SEM-2_SYS227.csv,SEM-2,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaapaa,218.32961053,0.15,True,ABplaaaa,ABarpapa/ABplaaaa,5,13.12180976,0.047619047619,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+SEM-2_SYS227.csv,SEM-2,0,ABpl,ABplapa,ABplapaa,ABpxapaa,4,1,ABplapaaaa,44.257019479,0.1320754717,True,ABplapap,ABpxapap,4,5.9857658488,0.023255813953,False,True,False,ABpxapaa | ABpxapap
+SEM-2_SYS227.csv,SEM-2,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,5,1,ABplpaaapa,15.562991207,0.02380952381,False,ABplpaap,ABpxpaap,5,0,0,False,True,False,ABpxpaaa | ABpxpaap
+SEM-2_SYS227.csv,SEM-2,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapaaa,48.671274214,0.094339622642,False,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+SEM-2_SYS227.csv,SEM-2,0,ABpr,ABprapa,ABprapaa,ABpxapaa,4,2,ABprapaaaa ABprapaaap,44.257019479,0.1320754717,True,ABprapap,ABpxapap,4,5.9857658488,0.023255813953,False,True,False,ABpxapaa | ABpxapap
+SEM-2_SYS227.csv,SEM-2,0,ABpr,ABprpaa,ABprpaaa,ABpxpaaa,6,1,ABprpaaapa,15.562991207,0.02380952381,False,ABprpaap,ABpxpaap,5,0,0,False,False,False,ABpxpaaa | ABpxpaap
+SEM-4_SYS617.csv,SEM-4,0,ABal,ABalapa,ABalapap,ABalapxp,5,1,ABalapapaa,6.1955565468,0.022727272727,False,ABalapaa,ABalapaa,4,0,0,False,False,False,ABalapaa | ABalapxp
+SKN-1_SYS81.csv,SKN-1,0,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappaaa,0,0,False,ABalappp,ABalapxp,7,49.564452375,0.15909090909,True,False,False,ABalappa | ABalapxp
+SKN-1_SYS81.csv,SKN-1,0,ABal,ABalppa,ABalppaa,ABalppaa,4,2,ABalppaaaa ABalppaapa,43.747721473,0.11111111111,True,ABalppap,ABalppap/ABarappp,5,54.430655345,0.15151515152,True,False,False,ABalppaa | ABalppap/ABarappp
+SKN-1_SYS81.csv,SKN-1,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,7,1,ABalppppapp,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,5,39.109247773,0.10869565217,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+SKN-1_SYS81.csv,SKN-1,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,1,ABarpaaapp,96.387090556,0.2380952381,True,ABarpaap,ABarpaap,4,95.932463546,0.4,True,True,True,ABarpaaa | ABarpaap
+SKN-1_SYS81.csv,SKN-1,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,2,ABarpapaapa ABarpapaapp,26.24361952,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,67.178341703,0.15,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+SKN-1_SYS81.csv,SKN-1,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,1,ABplaaaaapp,26.24361952,0.047619047619,False,ABplaaap,ABarpapp/ABplaaap,4,67.178341703,0.15,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+SKN-1_SYS81.csv,SKN-1,0,MS,MSpaa,MSpaap,MSxaap,3,1,MSpaapp,31.045102325,0.090909090909,False,MSpaaa,MSxaaa,6,38.593647486,0.1724137931,True,False,False,MSxaaa | MSxaap
+SKN-1_SYS81.csv,SKN-1,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppapa,38.831073735,0.095238095238,False,MSpppp,MSxppp,4,78.300652133,0.25,True,True,False,MSxppa | MSxppp
+SOX-2_SYS516.csv,SOX-2,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,2,ABalpaappa ABalpaappp,271.30088776,0.34615384615,True,ABalpaaa,ABalpaaa/ABarapaa,4,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+SOX-2_SYS516.csv,SOX-2,0,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,3,ABarpaaaaa ABarpaaaap ABarpaaapa,120.48386319,0.19047619048,True,ABarpaap,ABarpaap,4,0,0,False,True,True,ABarpaaa | ABarpaap
+SOX-2_SYS516.csv,SOX-2,0,ABpl,ABplaap,ABplaapa,ABpxaapa,5,2,ABplaapaaa ABplaapaap,43.263354857,0.11320754717,True,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+SOX-2_SYS516.csv,SOX-2,0,ABpl,ABplpap,ABplpapp,ABplpapp,4,2,ABplpappaaa ABplpappaap,14.427308009,0.058823529412,False,ABplpapa,ABpxpapa,5,47.028282809,0.096774193548,False,False,False,ABplpapp | ABpxpapa
+SOX-2_SYS516.csv,SOX-2,0,ABpl,ABplppa,ABplppap,ABpxppap,5,3,ABplppapaaa ABplppapaap ABplppapap,454.01323807,0.44827586207,True,ABplppaa,ABpxppaa,5,15.557180417,0.019230769231,False,True,False,ABpxppaa | ABpxppap
+SOX-2_SYS516.csv,SOX-2,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,4,2,ABpraaaaaa ABpraaaaap,39.109247773,0.086956521739,False,ABpraaap,ABalpppp/ABpraaap,5,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+SOX-2_SYS516.csv,SOX-2,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,3,ABpraapaaa ABpraapaapa ABpraapaapp,43.263354857,0.11320754717,True,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+SOX-2_SYS516.csv,SOX-2,0,ABpr,ABprppa,ABprppap,ABpxppap,4,4,ABprppapaa ABprppapap ABprppappa ABprppappp,454.01323807,0.44827586207,True,ABprppaa,ABpxppaa,4,15.557180417,0.019230769231,False,True,False,ABpxppaa | ABpxppap
+SOX-2_SYS516.csv,SOX-2,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,0,0,False,MSpapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+SOX-2_SYS516.csv,SOX-2,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaaap,11.78043623,0.035087719298,False,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+SPTF-1_SYS112.csv,SPTF-1,9,ABal,ABalapa,ABalapaa,ABalapaa,5,3,ABalapaapa ABalapaappa ABalapaappp,144.89720348,0.17391304348,True,ABalapap,ABalapxp,5,61.955565468,0.13636363636,True,True,False,ABalapaa | ABalapxp
+SPTF-1_SYS112.csv,SPTF-1,9,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,1,ABalpaappa,45.216814626,0.11538461538,True,ABalpaaa,ABalpaaa/ABarapaa,4,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+SPTF-1_SYS112.csv,SPTF-1,9,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapaaaa,2377.3451099,0.66666666667,True,ABalpapp,ABalpapp/ABarapap,6,62.906269658,0.11428571429,True,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+SPTF-1_SYS112.csv,SPTF-1,9,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,1,ABaraaaapp,67.999456004,0.12195121951,True,ABaraaap,ABalpaap/ABaraaap,6,45.216814626,0.11538461538,True,False,False,ABalpaap/ABaraaap | ABaraaaa
+SPTF-1_SYS112.csv,SPTF-1,9,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,4,ABarpappaa ABarpappap ABarpapppa ABarpapppp,285.50795224,0.25,True,ABarpapa,ABarpapa/ABplaaaa,5,78.73085856,0.14285714286,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+SPTF-1_SYS112.csv,SPTF-1,9,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,4,ABplaaapaa ABplaaapap ABplaaappa ABplaaappp,285.50795224,0.25,True,ABplaaaa,ABarpapa/ABplaaaa,5,78.73085856,0.14285714286,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+SPTF-1_SYS112.csv,SPTF-1,9,ABpl,ABplpap,ABplpapp,ABplpapp,5,1,ABplpappaaa,331.8280842,0.47058823529,True,ABplpapa,ABpxpapa,6,235.14141405,0.32258064516,True,False,False,ABplpapp | ABpxpapa
+SPTF-1_SYS112.csv,SPTF-1,9,ABpr,ABpraap,ABpraapp,ABpxaapp,4,4,ABpraappaa ABpraappap ABpraapppa ABpraapppp,1890.7530599,0.92857142857,True,ABpraapa,ABpxaapa,5,10.815838714,0.018867924528,False,False,False,ABpxaapa | ABpxaapp
+SPTF-1_SYS112.csv,SPTF-1,9,ABpr,ABprppp,ABprpppa,ABpxpppa,6,3,ABprpppapaa ABprpppapap ABprpppapp,42.453059046,0.074626865672,False,ABprpppp,ABpxpppp,6,36.547036035,0.125,True,True,False,ABpxpppa | ABpxpppp
+SPTF-1_SYS112.csv,SPTF-1,9,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,21.829453754,0.071428571429,False,MSpapa,MSxapa,6,19.15066788,0.074074074074,False,False,False,MSxapa | MSxapp
+T07F8.4_SYS98.csv,T07F8.4,33,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,6,2,ABalpppaaa ABalpppapad,46.931097327,0.13043478261,True,ABalpppp,ABalpppp/ABpraaap,8,64.247739283,0.11538461538,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+TAB-1_SYS674.csv,TAB-1,0,ABal,ABalapa,ABalapaa,ABalapaa,5,1,ABalapaaaa,209.29596059,0.04347826087,False,ABalapap,ABalapxp,5,24.782226187,0.090909090909,False,True,False,ABalapaa | ABalapxp
+TAB-1_SYS674.csv,TAB-1,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,6,1,ABalpappapp,10.484378276,0.028571428571,False,ABalpapa,ABalpapa/ABarappa,6,16.117593966,0.055555555556,False,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+TAB-1_SYS674.csv,TAB-1,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,6,2,ABarapapapa ABarapapapp,10.484378276,0.028571428571,False,ABarapaa,ABalpaaa/ABarapaa,5,27.73002052,0.045454545455,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+TAB-1_SYS674.csv,TAB-1,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,2,ABprpappapa ABprpappapp,63.907291822,0.13333333333,False,ABprpapa,ABpxpapa,7,37.622626247,0.096774193548,False,False,False,ABprpapp | ABpxpapa
+TAB-1_SYS674.csv,TAB-1,0,MS,MSpap,MSpapp,MSxapp,4,4,MSpappaa MSpappap MSpapppa MSpapppp,2859.6584418,0.35714285714,True,MSpapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+TAB-1_SYS674.csv,TAB-1,0,MS,MSppp,MSpppa,MSxppa,4,1,MSpppapp,22.189184991,0.063492063492,False,MSpppp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+TBX-2_SYS143.csv,TBX-2,0,ABal,ABalaap,ABalaapp,ABalaapp,5,4,ABalaappaa ABalaappap ABalaappppa ABalaappppp,27.812930231,0.083333333333,False,ABalaapa,ABalaapa,4,36.277888627,0.071428571429,False,False,True,ABalaapa | ABalaapp
+TBX-2_SYS143.csv,TBX-2,0,ABal,ABalapa,ABalapaa,ABalapaa,5,1,ABalapaappa,16.099689276,0.04347826087,False,ABalapap,ABalapxp,5,0,0,False,True,False,ABalapaa | ABalapxp
+TBX-2_SYS143.csv,TBX-2,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,2,ABalpappppa ABalpappppp,20.968756553,0.057142857143,False,ABalpapa,ABalpapa/ABarappa,6,80.587969828,0.16666666667,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+TBX-2_SYS143.csv,TBX-2,0,ABal,ABalppa,ABalppaa,ABalppaa,4,2,ABalppaaaa ABalppaaap,364.56434561,0.33333333333,True,ABalppap,ABalppap/ABarappp,7,54.430655345,0.12121212121,True,False,False,ABalppaa | ABalppap/ABarappp
+TBX-2_SYS143.csv,TBX-2,0,ABar,ABaraaa,ABaraaap,ABalpaap/ABaraaap,6,2,ABaraaapapa ABaraaapapp,30.144543084,0.076923076923,False,ABaraaaa,ABaraaaa,4,0,0,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+TBX-2_SYS143.csv,TBX-2,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,1,ABplaapppp,185.21662628,0.10714285714,True,ABplaapa,ABpxaapa,6,21.631677428,0.075471698113,False,False,False,ABpxaapa | ABpxaapp
+TBX-2_SYS143.csv,TBX-2,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaaapa,7.7814956035,0.02380952381,False,ABplpaap,ABpxpaap,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+TBX-2_SYS143.csv,TBX-2,0,ABpl,ABplppp,ABplpppp,ABpxpppp,7,1,ABplppppppp,82.23083108,0.09375,False,ABplpppa,ABpxpppa,5,24.258890884,0.059701492537,False,False,False,ABpxpppa | ABpxpppp
+TBX-2_SYS143.csv,TBX-2,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,1,ABpraapppp,185.21662628,0.10714285714,True,ABpraapa,ABpxaapa,6,21.631677428,0.075471698113,False,False,False,ABpxaapa | ABpxaapp
+TBX-2_SYS143.csv,TBX-2,0,MS,MSaap,MSaapa,MSxapa,6,4,MSaapaaaa MSaapaaap MSaapaapa MSaapaapp,47.876669699,0.11111111111,True,MSaapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+TBX-2_SYS143.csv,TBX-2,0,MS,MSpap,MSpapa,MSxapa,6,4,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp,47.876669699,0.11111111111,True,MSpapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+TBX-7_SYS106.csv,TBX-7,0,ABal,ABalaap,ABalaapp,ABalaapp,5,2,ABalaappaa ABalaappap,0,0,False,ABalaapa,ABalaapa,4,0,0,False,False,True,ABalaapa | ABalaapp
+TBX-7_SYS106.csv,TBX-7,0,ABal,ABalapp,ABalappa,ABalappa,5,1,ABalappaap,44.786814762,0.076923076923,False,ABalappp,ABalapxp,4,0,0,False,False,False,ABalappa | ABalapxp
+TBX-7_SYS106.csv,TBX-7,0,ABal,ABalppa,ABalppaa,ABalppaa,4,2,ABalppaaaa ABalppaaap,43.747721473,0.11111111111,True,ABalppap,ABalppap/ABarappp,7,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+TBX-7_SYS106.csv,TBX-7,0,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,1,ABaraaaapp,0,0,False,ABaraaap,ABalpaap/ABaraaap,6,15.072271542,0.038461538462,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+TBX-7_SYS106.csv,TBX-7,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,5,ABplaaaaaa ABplaaaaapa ABplaaaaapp ABplaaaapa ABplaaaapp,1758.3225078,1,True,ABplaaap,ABarpapp/ABplaaap,4,67.178341703,0.15,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+TBX-7_SYS106.csv,TBX-7,0,MS,MSaap,MSaapa,MSxapa,7,4,MSaapaaaa MSaapaaap MSaapaapa MSaapaapp,315.98602001,0.37037037037,True,MSaapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+TBX-7_SYS106.csv,TBX-7,0,MS,MSapa,MSapaa,MSxpaa,4,4,MSapaaaa MSapaaap MSapaapa MSapaapp,2774.2927321,0.84210526316,True,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-7_SYS106.csv,TBX-7,0,MS,MSpap,MSpapa,MSxapa,7,4,MSpapaaaa MSpapaaap MSpapaapa MSpapaapp,315.98602001,0.37037037037,True,MSpapp,MSxapp,4,7.2764845848,0.02380952381,False,False,False,MSxapa | MSxapp
+TBX-7_SYS106.csv,TBX-7,0,MS,MSppa,MSppaa,MSxpaa,4,4,MSppaaaa MSppaaap MSppaapa MSppaapp,2774.2927321,0.84210526316,True,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-8_RW10558.csv,TBX-8,15,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaapap,0,0,False,MSaaap,MSxaap,6,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+TBX-8_RW10558.csv,TBX-8,15,MS,MSaap,MSaapp,MSxapp,4,2,MSaapppa MSaapppp,0,0,False,MSaapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+TBX-8_RW10558.csv,TBX-8,15,MS,MSapa,MSapap,MSxpap,4,4,MSapapaa MSapapap MSapappa MSapappp,462.51854438,0.72727272727,True,MSapaa,MSxpaa,4,17.670654344,0.052631578947,False,True,False,MSxpaa | MSxpap
+TBX-8_RW10558.csv,TBX-8,15,MS,MSapp,MSappp,MSxppp,4,4,MSapppaa MSapppap MSappppa MSappppp,480.98972024,0.79166666667,True,MSappa,MSxppa,4,16.641888743,0.031746031746,False,True,False,MSxppa | MSxppp
+TBX-8_RW10558.csv,TBX-8,15,MS,MSpap,MSpapp,MSxapp,4,2,MSpapppa MSpapppp,0,0,False,MSpapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+TBX-8_RW10558.csv,TBX-8,15,MS,MSppa,MSppap,MSxpap,4,4,MSppapaa MSppapap MSppappa MSppappp,462.51854438,0.72727272727,True,MSppaa,MSxpaa,4,17.670654344,0.052631578947,False,True,False,MSxpaa | MSxpap
+TBX-8_RW10558.csv,TBX-8,15,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,480.98972024,0.79166666667,True,MSpppa,MSxppa,4,16.641888743,0.031746031746,False,True,False,MSxppa | MSxppp
+TBX-9_SYS229.csv,TBX-9,23,MS,MSaap,MSaapp,MSxapp,4,2,MSaapppa MSaapppp,7.2764845848,0.02380952381,False,MSaapa,MSxapa,5,0,0,False,False,False,MSxapa | MSxapp
+TBX-9_SYS229.csv,TBX-9,23,MS,MSapa,MSapap,MSxpap,4,4,MSapapaa MSapapap MSapappa MSapappp,619.60031416,0.72727272727,True,MSapaa,MSxpaa,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-9_SYS229.csv,TBX-9,23,MS,MSapp,MSappp,MSxppp,4,4,MSapppaa MSapppap MSappppa MSappppp,369.13164577,0.625,True,MSappa,MSxppa,4,5.5472962478,0.015873015873,False,True,False,MSxppa | MSxppp
+TBX-9_SYS229.csv,TBX-9,23,MS,MSpap,MSpapp,MSxapp,4,2,MSpapppa MSpapppp,7.2764845848,0.02380952381,False,MSpapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+TBX-9_SYS229.csv,TBX-9,23,MS,MSppa,MSppap,MSxpap,4,3,MSppapap MSppappa MSppappp,619.60031416,0.72727272727,True,MSppaa,MSxpaa,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-9_SYS229.csv,TBX-9,23,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,369.13164577,0.625,True,MSpppa,MSxppa,4,5.5472962478,0.015873015873,False,True,False,MSxppa | MSxppp
+TBX-9_SYS231.csv,TBX-9,28,MS,MSaap,MSaapp,MSxapp,4,1,MSaapppa,7.2764845848,0.02380952381,False,MSaapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+TBX-9_SYS231.csv,TBX-9,28,MS,MSapa,MSapap,MSxpap,4,4,MSapapaa MSapapap MSapappa MSapappp,619.60031416,0.72727272727,True,MSapaa,MSxpaa,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-9_SYS231.csv,TBX-9,28,MS,MSpap,MSpapp,MSxapp,4,2,MSpapppa MSpapppp,7.2764845848,0.02380952381,False,MSpapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+TBX-9_SYS231.csv,TBX-9,28,MS,MSppa,MSppap,MSxpap,4,4,MSppapaa MSppapap MSppappa MSppappp,619.60031416,0.72727272727,True,MSppaa,MSxpaa,4,0,0,False,True,False,MSxpaa | MSxpap
+TBX-9_SYS231.csv,TBX-9,28,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,369.13164577,0.625,True,MSpppa,MSxppa,4,5.5472962478,0.015873015873,False,True,False,MSxppa | MSxppp
+TLP-1_SYS107.csv,TLP-1,15,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpapppa ABarpapppp,268.71336681,0.25,True,ABarpapa,ABarpapa/ABplaaaa,5,144.33990736,0.2380952381,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+TLP-1_SYS107.csv,TLP-1,15,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprappppa ABprappppp,696.86019523,0.57142857143,True,ABprappa,ABpxappa,4,289.62720841,0.375,True,True,False,ABpxappa | ABpxappp
+TLP-1_SYS107.csv,TLP-1,15,MS,MSpaa,MSpaaa,MSxaaa,6,1,MSpaaappp,7.7187294971,0.034482758621,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+TTX-1_SYS644.csv,TTX-1,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,6,3,ABalpaapaaa ABalpaapaap ABalpaapapa,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+TTX-1_SYS644.csv,TTX-1,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,3,ABalpappapa ABalpappapp ABalpappppa,10.484378276,0.028571428571,False,ABalpapa,ABalpapa/ABarappa,6,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+TTX-1_SYS644.csv,TTX-1,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,7,3,ABarapapapa ABarapapapp ABarapapppa,10.484378276,0.028571428571,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+TTX-1_SYS644.csv,TTX-1,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpappaa ABarpappap,16.794585426,0.05,False,ABarpapa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+TTX-1_SYS644.csv,TTX-1,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,2,ABplaaapaa ABplaaapap,16.794585426,0.05,False,ABplaaaa,ABarpapa/ABplaaaa,5,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+TTX-1_SYS644.csv,TTX-1,0,ABpl,ABplaap,ABplaapa,ABpxaapa,5,2,ABplaapappa ABplaapappp,0,0,False,ABplaapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+TTX-1_SYS644.csv,TTX-1,0,ABpr,ABpraap,ABpraapa,ABpxaapa,5,2,ABpraapappa ABpraapappp,0,0,False,ABpraapp,ABpxaapp,4,7.7173594283,0.035714285714,False,False,False,ABpxaapa | ABpxaapp
+TTX-1_SYS644.csv,TTX-1,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,3,ABprpappapp ABprpapppaa ABprpapppap,0,0,False,ABprpapa,ABpxpapa,6,0,0,False,False,False,ABprpapp | ABpxpapa
+TTX-1_SYS644.csv,TTX-1,0,MS,MSaaa,MSaaap,MSxaap,6,2,MSaaappa MSaaappp,12.41804093,0.045454545455,False,MSaaaa,MSxaaa,6,0,0,False,True,False,MSxaaa | MSxaap
+TTX-1_SYS644.csv,TTX-1,0,MS,MSaap,MSaapp,MSxapp,4,2,MSaappaa MSaappap,0,0,False,MSaapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+TTX-1_SYS644.csv,TTX-1,0,MS,MSapp,MSappa,MSxppa,4,1,MSappaap,5.5472962478,0.015873015873,False,MSappp,MSxppp,4,0,0,False,True,False,MSxppa | MSxppp
+TTX-1_SYS644.csv,TTX-1,0,MS,MSpaa,MSpaap,MSxaap,4,3,MSpaapaa MSpaapapa MSpaapapp,12.41804093,0.045454545455,False,MSpaaa,MSxaaa,6,0,0,False,False,False,MSxaaa | MSxaap
+TTX-1_SYS644.csv,TTX-1,0,MS,MSpap,MSpapp,MSxapp,4,2,MSpappaa MSpappap,0,0,False,MSpapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+TTX-3_RW10713.csv,TTX-3,0,ABal,ABalaap,ABalaapa,ABalaapa,4,1,ABalaapaaa,0,0,False,ABalaapp,ABalaapp,5,0,0,False,False,True,ABalaapa | ABalaapp
+TTX-3_RW10713.csv,TTX-3,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapapaa,0,0,False,ABalpapp,ABalpapp/ABarapap,6,0,0,False,True,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+TTX-3_RW10713.csv,TTX-3,0,ABal,ABalppp,ABalpppa,ABalpppa/ABpraaaa,5,2,ABalpppappa ABalpppappp,0,0,False,ABalpppp,ABalpppp/ABpraaap,8,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+TTX-3_RW10713.csv,TTX-3,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,1,ABarappapaa,0,0,False,ABarappp,ABalppap/ABarappp,5,4.5358879454,0.015151515152,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+TTX-3_RW10713.csv,TTX-3,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,5,2,ABpraaaappa ABpraaaappp,0,0,False,ABpraaap,ABalpppp/ABpraaap,5,0,0,False,True,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+TTX-3_RW10713.csv,TTX-3,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,1,ABprpappapp,0,0,False,ABprpapa,ABpxpapa,6,0,0,False,False,False,ABprpapp | ABpxpapa
+UNC-120_SYS167.csv,UNC-120,5,ABpl,ABplpap,ABplpapa,ABpxpapa,6,1,ABplpapapaa,9.4056565619,0.032258064516,False,ABplpapp,ABplpapp,5,14.427308009,0.058823529412,False,False,False,ABplpapp | ABpxpapa
+UNC-120_SYS167.csv,UNC-120,5,ABpr,ABprpap,ABprpapa,ABpxpapa,5,2,ABprpapapap ABprpapapp,9.4056565619,0.032258064516,False,ABprpapp,ABprpapp,7,21.302430607,0.066666666667,False,False,False,ABprpapp | ABpxpapa
+UNC-120_SYS167.csv,UNC-120,5,ABpr,ABprppp,ABprpppp,ABpxpppp,6,1,ABprppppaaa,9.1367590088,0.03125,False,ABprpppa,ABpxpppa,5,30.323613604,0.074626865672,False,False,False,ABpxpppa | ABpxpppp
+UNC-120_SYS167.csv,UNC-120,5,MS,MSaap,MSaapp,MSxapp,4,2,MSaapppa MSaapppp,94.594299602,0.095238095238,False,MSaapa,MSxapa,6,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+UNC-120_SYS167.csv,UNC-120,5,MS,MSpap,MSpapp,MSxapp,4,4,MSpappaa MSpappap MSpapppa MSpapppp,94.594299602,0.095238095238,False,MSpapa,MSxapa,5,9.5753339398,0.037037037037,False,False,False,MSxapa | MSxapp
+UNC-130_RW11144.csv,UNC-130,0,ABar,ABarapa,ABarapap,ABalpapp/ABarapap,7,1,ABarapapapp,10.484378276,0.028571428571,False,ABarapaa,ABalpaaa/ABarapaa,5,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpapp/ABarapap
+UNC-130_RW11144.csv,UNC-130,0,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,2,ABarpapppa ABarpapppp,16.794585426,0.05,False,ABarpapa,ABarpapa/ABplaaaa,5,52.48723904,0.095238095238,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-130_RW11144.csv,UNC-130,0,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,4,ABplaaapaa ABplaaapap ABplaaappa ABplaaappp,16.794585426,0.05,False,ABplaaaa,ABarpapa/ABplaaaa,5,52.48723904,0.095238095238,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-130_RW11144.csv,UNC-130,0,ABpl,ABplapa,ABplapap,ABpxapap,4,1,ABplapappa,83.800721883,0.18604651163,True,ABplapaa,ABpxapaa,4,6.3224313542,0.018867924528,False,True,False,ABpxapaa | ABpxapap
+UNC-130_RW11144.csv,UNC-130,0,ABpl,ABplpap,ABplpapp,ABplpapp,6,2,ABplpappaap ABplpapppa,1110.9027167,0.94117647059,True,ABplpapa,ABpxpapa,5,0,0,False,False,False,ABplpapp | ABpxpapa
+UNC-130_RW11144.csv,UNC-130,0,ABpr,ABprapa,ABprapap,ABpxapap,4,1,ABprapappa,83.800721883,0.18604651163,True,ABprapaa,ABpxapaa,5,6.3224313542,0.018867924528,False,False,False,ABpxapaa | ABpxapap
+UNC-130_RW11144.csv,UNC-130,0,ABpr,ABprpap,ABprpapp,ABprpapp,6,6,ABprpappaaa ABprpappaap ABprpappapa ABprpappapp ABprpapppa ABprpapppp,1022.5166692,0.8,True,ABprpapa,ABpxpapa,6,0,0,False,True,False,ABprpapp | ABpxpapa
+UNC-130_RW11144.csv,UNC-130,0,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaaaa,0,0,False,MSpapp,MSxapp,3,21.829453754,0.047619047619,False,False,False,MSxapa | MSxapp
+UNC-3_SYS70.csv,UNC-3,0,ABal,ABalapa,ABalapap,ABalapxp,7,1,ABalapapapa,0,0,False,ABalapaa,ABalapaa,5,0,0,False,False,False,ABalapaa | ABalapxp
+UNC-3_SYS70.csv,UNC-3,0,ABpr,ABprapp,ABprappp,ABpxappp,4,1,ABprapppaa,0,0,False,ABprappa,ABpxappa,4,5.9107593553,0.025,False,True,False,ABpxappa | ABpxappp
+UNC-30_SYS69.csv,UNC-30,16,ABpl,ABplaap,ABplaapa,ABpxaapa,6,2,ABplaapapa ABplaapappp,0,0,False,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+UNC-30_SYS69.csv,UNC-30,16,ABpr,ABpraap,ABpraapa,ABpxaapa,4,2,ABpraapapa ABpraapapp,0,0,False,ABpraapp,ABpxaapp,4,0,0,False,True,False,ABpxaapa | ABpxaapp
+UNC-30_SYS69.csv,UNC-30,16,MS,MSaaa,MSaaaa,MSxaaa,5,1,MSaaaaaa,15.437458994,0.034482758621,False,MSaaap,MSxaap,5,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+UNC-30_SYS69.csv,UNC-30,16,MS,MSapa,MSapaa,MSxpaa,4,2,MSapaaaa MSapaaap,35.341308689,0.052631578947,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+UNC-30_SYS743.csv,UNC-30,0,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaaaa,15.437458994,0.034482758621,False,MSaaap,MSxaap,6,6.2090204649,0.022727272727,False,True,False,MSxaaa | MSxaap
+UNC-30_SYS743.csv,UNC-30,0,MS,MSapa,MSapaa,MSxpaa,4,2,MSapaaaa MSapaaap,35.341308689,0.052631578947,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+UNC-30_SYS743.csv,UNC-30,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaaaa,35.341308689,0.052631578947,False,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+UNC-39_SYS174.csv,UNC-39,0,ABal,ABalaaa,ABalaaap,ABalaaap,5,5,ABalaaapal ABalaaapar ABalaaappl ABalaaapprl ABalaaapprr,3591.6437453,0.83333333333,True,ABalaaaa,ABalaaaa,4,211.27185658,0.13157894737,True,False,True,ABalaaaa | ABalaaap
+UNC-39_SYS174.csv,UNC-39,0,ABal,ABalapa,ABalapaa,ABalapaa,4,4,ABalapaaaa ABalapaaap ABalapaapa ABalapaapp,5361.1965289,1,True,ABalapap,ABalapxp,7,260.21337497,0.20454545455,True,False,False,ABalapaa | ABalapxp
+UNC-39_SYS174.csv,UNC-39,0,ABal,ABalapp,ABalappa,ABalappa,4,4,ABalappaaa ABalappaap ABalappapa ABalappapp,4344.3210319,0.76923076923,True,ABalappp,ABalapxp,7,260.21337497,0.20454545455,True,False,False,ABalappa | ABalapxp
+UNC-39_SYS174.csv,UNC-39,0,ABal,ABalppa,ABalppaa,ABalppaa,4,2,ABalppaapa ABalppaapp,7860.0072913,1,True,ABalppap,ABalppap/ABarappp,7,13.607663836,0.045454545455,False,False,False,ABalppaa | ABalppap/ABarappp
+UNC-39_SYS174.csv,UNC-39,0,ABpr,ABpraaa,ABpraaaa,ABalpppa/ABpraaaa,4,2,ABpraaaapa ABpraaaapp,4239.4424586,0.80434782609,True,ABpraaap,ABalpppp/ABpraaap,5,176.68128303,0.19230769231,True,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+UNC-42_SYS86.csv,UNC-42,0,ABal,ABalapp,ABalappa,ABalappa,4,1,ABalappappa,0,0,False,ABalappp,ABalapxp,7,12.391113094,0.045454545455,False,False,False,ABalappa | ABalapxp
+UNC-42_SYS86.csv,UNC-42,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,1,ABalpapapaa,80.587969828,0.16666666667,True,ABalpapp,ABalpapp/ABarapap,7,31.453134829,0.028571428571,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+UNC-42_SYS86.csv,UNC-42,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppaav,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,5,23.465548664,0.065217391304,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+UNC-42_SYS86.csv,UNC-42,0,ABpl,ABplpap,ABplpapa,ABpxpapa,6,2,ABplpapaap ABplpapapap,28.216969686,0.096774193548,False,ABplpapp,ABplpapp,5,0,0,False,False,False,ABplpapp | ABpxpapa
+UNC-42_SYS86.csv,UNC-42,0,ABpl,ABplppa,ABplppaa,ABpxppaa,5,1,ABplppaaaaa,38.892951042,0.057692307692,False,ABplppap,ABpxppap,5,119.47716791,0.10344827586,True,True,False,ABpxppaa | ABpxppap
+UNC-42_SYS86.csv,UNC-42,0,ABpr,ABpraaa,ABpraaap,ABalpppp/ABpraaap,6,2,ABpraaappaa ABpraaappap,16.061934821,0.038461538462,False,ABpraaaa,ABalpppa/ABpraaaa,4,23.465548664,0.065217391304,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+UNC-42_SYS86.csv,UNC-42,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapappa,10.815838714,0.037735849057,False,ABpraapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+UNC-42_SYS86.csv,UNC-42,0,ABpr,ABprpap,ABprpapa,ABpxpapa,6,2,ABprpapaap ABprpapapap,28.216969686,0.096774193548,False,ABprpapp,ABprpapp,6,0,0,False,True,False,ABprpapp | ABpxpapa
+UNC-62_SYS116.csv,UNC-62,1,ABar,ABarpaa,ABarpaap,ABarpaap,4,3,ABarpaapap ABarpaappa ABarpaappp,594.78127398,0.7,True,ABarpaaa,ABarpaaa,4,168.67740847,0.21428571429,True,True,True,ABarpaaa | ABarpaap
+UNC-62_SYS116.csv,UNC-62,1,ABar,ABarpap,ABarpapp,ABarpapp/ABplaaap,4,3,ABarpappaa ABarpapppa ABarpapppp,705.37258788,0.5,True,ABarpapa,ABarpapa/ABplaaaa,5,183.70533664,0.42857142857,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-62_SYS116.csv,UNC-62,1,ABpl,ABplaaa,ABplaaap,ABarpapp/ABplaaap,4,1,ABplaaappp,705.37258788,0.5,True,ABplaaaa,ABarpapa/ABplaaaa,5,183.70533664,0.42857142857,True,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-62_SYS116.csv,UNC-62,1,ABpl,ABplaap,ABplaapp,ABpxaapp,4,3,ABplaappap ABplaapppa ABplaapppp,61.738875426,0.21428571429,True,ABplaapa,ABpxaapa,6,70.302951642,0.20754716981,True,False,False,ABpxaapa | ABpxaapp
+UNC-62_SYS116.csv,UNC-62,1,ABpl,ABplapp,ABplappa,ABpxappa,4,4,ABplappaaa ABplappaap ABplappapa ABplappapp,709.29112263,0.725,True,ABplappp,ABpxappp,4,140.4960071,0.32653061224,True,True,False,ABpxappa | ABpxappp
+UNC-62_SYS116.csv,UNC-62,1,ABpl,ABplppa,ABplppap,ABpxppap,4,4,ABplppapaa ABplppapap ABplppappa ABplppappp,1111.1376616,0.89655172414,True,ABplppaa,ABpxppaa,4,396.70810062,0.55769230769,True,True,False,ABpxppaa | ABpxppap
+UNC-62_SYS116.csv,UNC-62,1,ABpl,ABplppp,ABplpppa,ABpxpppa,5,2,ABplpppaaa ABplpppaap,236.52418611,0.28358208955,True,ABplpppp,ABpxpppp,4,73.094072071,0.15625,True,False,False,ABpxpppa | ABpxpppp
+UNC-62_SYS116.csv,UNC-62,1,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraapppa ABpraapppp,61.738875426,0.21428571429,True,ABpraapa,ABpxaapa,6,70.302951642,0.20754716981,True,False,False,ABpxaapa | ABpxaapp
+UNC-62_SYS116.csv,UNC-62,1,ABpr,ABprapp,ABprappa,ABpxappa,4,4,ABprappaaa ABprappaap ABprappapa ABprappapp,709.29112263,0.725,True,ABprappp,ABpxappp,4,140.4960071,0.32653061224,True,True,False,ABpxappa | ABpxappp
+UNC-62_SYS116.csv,UNC-62,1,ABpr,ABprppa,ABprppap,ABpxppap,4,4,ABprppapaa ABprppapap ABprppappa ABprppappp,1111.1376616,0.89655172414,True,ABprppaa,ABpxppaa,4,396.70810062,0.55769230769,True,True,False,ABpxppaa | ABpxppap
+UNC-62_SYS116.csv,UNC-62,1,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppaaa ABprpppaap,236.52418611,0.28358208955,True,ABprpppp,ABpxpppp,5,73.094072071,0.15625,True,True,False,ABpxpppa | ABpxpppp
+UNC-62_SYS116.csv,UNC-62,1,MS,MSaap,MSaapp,MSxapp,4,2,MSaapppa MSaapppp,240.1239913,0.35714285714,True,MSaapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+UNC-62_SYS116.csv,UNC-62,1,MS,MSapp,MSappp,MSxppp,4,4,MSapppaa MSapppap MSappppa MSappppp,167.78711171,0.45833333333,True,MSappa,MSxppa,4,144.22970244,0.26984126984,True,True,False,MSxppa | MSxppp
+UNC-62_SYS116.csv,UNC-62,1,MS,MSpaa,MSpaaa,MSxaaa,6,2,MSpaaappa MSpaaappp,100.34348346,0.20689655172,True,MSpaap,MSxaap,4,43.463143255,0.090909090909,False,False,False,MSxaaa | MSxaap
+UNC-62_SYS116.csv,UNC-62,1,MS,MSpap,MSpapp,MSxapp,4,3,MSpappaa MSpapppa MSpapppp,240.1239913,0.35714285714,True,MSpapa,MSxapa,6,0,0,False,False,False,MSxapa | MSxapp
+UNC-62_SYS116.csv,UNC-62,1,MS,MSppp,MSpppp,MSxppp,4,4,MSppppaa MSppppap MSpppppa MSpppppp,167.78711171,0.45833333333,True,MSpppa,MSxppa,4,144.22970244,0.26984126984,True,True,False,MSxppa | MSxppp
+UNC-86_SYS68.csv,UNC-86,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,1,ABalpapppa,178.2344307,0.057142857143,False,ABalpapa,ABalpapa/ABarappa,6,64.470375862,0.055555555556,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+UNC-86_SYS68.csv,UNC-86,0,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapp,0,0,False,ABarpapp,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-86_SYS68.csv,UNC-86,0,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,5,1,ABplaaaaapp,0,0,False,ABplaaap,ABarpapp/ABplaaap,4,0,0,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+UNC-86_SYS68.csv,UNC-86,0,ABpr,ABprapa,ABprapaa,ABpxapaa,4,1,ABprapaaap,18.967294063,0.056603773585,False,ABprapap,ABpxapap,4,11.971531698,0.046511627907,False,True,False,ABpxapaa | ABpxapap
+VAB-15_SYS223.csv,VAB-15,0,ABpl,ABplapp,ABplappp,ABpxappp,4,1,ABplapppaa,0,0,False,ABplappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+VAB-15_SYS223.csv,VAB-15,0,ABpr,ABprapp,ABprappp,ABpxappp,4,2,ABprapppaa ABprapppap,0,0,False,ABprappa,ABpxappa,4,0,0,False,True,False,ABpxappa | ABpxappp
+VAB-15_SYS223.csv,VAB-15,0,ABpr,ABprppa,ABprppap,ABpxppap,5,2,ABprppapaaa ABprppapaap,47.790867165,0.13793103448,True,ABprppaa,ABpxppaa,4,0,0,False,False,False,ABpxppaa | ABpxppap
+VAB-15_SYS223.csv,VAB-15,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,2,ABprpppaaa ABprpppaap,230.45946339,0.37313432836,True,ABprpppp,ABpxpppp,7,0,0,False,False,False,ABpxpppa | ABpxpppp
+VAB-15_SYS223.csv,VAB-15,0,C,Cap,Capp,Cxpp,4,2,Cappaa Cappap,64.845108616,0.14893617021,True,Capa,Cxpa,4,6.4378649465,0.027027027027,False,True,False,Cxpa | Cxpp
+VAB-3_SYS633.csv,VAB-3,0,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaappppp,41.719395347,0.125,True,ABalaapa,ABalaapa,4,18.138944313,0.035714285714,False,False,True,ABalaapa | ABalaapp
+VAB-3_SYS633.csv,VAB-3,0,ABal,ABalapp,ABalappp,ABalapxp,6,2,ABalapppapa ABalapppapp,6.1955565468,0.022727272727,False,ABalappa,ABalappa,3,0,0,False,False,False,ABalappa | ABalapxp
+VAB-3_SYS633.csv,VAB-3,0,ABpl,ABplapa,ABplapaa,ABpxapaa,4,1,ABplapaapa,0,0,False,ABplapap,ABpxapap,4,17.957297546,0.06976744186,False,True,False,ABpxapaa | ABpxapap
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABal,ABalaap,ABalaapp,ABalaapp,5,1,ABalaappaa,0,0,False,ABalaapa,ABalaapa,4,36.277888627,0.071428571429,False,False,True,ABalaapa | ABalaapp
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,8,4,ABalpaapaaa ABalpaapaap ABalpaapapa ABalpaapppa,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,6,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaaaa,0,0,False,ABalppap,ABalppap/ABarappp,8,13.607663836,0.045454545455,False,False,False,ABalppaa | ABalppap/ABarappp
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABpl,ABplaap,ABplaapp,ABpxaapp,4,2,ABplaappaa ABplaappap,7.7173594283,0.035714285714,False,ABplaapa,ABpxaapa,4,32.447516143,0.11320754717,True,True,False,ABpxaapa | ABpxaapp
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,0,0,False,ABplppap,ABpxppap,4,0,0,False,True,False,ABpxppaa | ABpxppap
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABpr,ABpraap,ABpraapp,ABpxaapp,4,2,ABpraappaa ABpraappap,7.7173594283,0.035714285714,False,ABpraapa,ABpxaapa,7,32.447516143,0.11320754717,True,False,False,ABpxaapa | ABpxaapp
+Y48G1C.6_SYS485.csv,Y48G1C.6,0,ABpr,ABprapp,ABprappa,ABpxappa,4,1,ABprappaap,23.643037421,0.1,True,ABprappp,ABpxappp,4,5.6198402841,0.020408163265,False,True,False,ABpxappa | ABpxappp
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABal,ABalapp,ABalappa,ABalappa,5,1,ABalappappp,0,0,False,ABalappp,ABalapxp,6,18.586669641,0.045454545455,False,False,False,ABalappa | ABalapxp
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABal,ABalppa,ABalppaa,ABalppaa,4,4,ABalppaaaa ABalppaaap ABalppaapa ABalppaapp,29.165147649,0.074074074074,False,ABalppap,ABalppap/ABarappp,7,40.822991509,0.12121212121,True,False,False,ABalppaa | ABalppap/ABarappp
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,1,ABarpapaapa,13.12180976,0.047619047619,False,ABarpapp,ABarpapp/ABplaaap,4,33.589170851,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABpl,ABplapa,ABplapap,ABpxapap,4,2,ABplapapap ABplapappa,29.928829244,0.093023255814,False,ABplapaa,ABpxapaa,4,25.289725417,0.037735849057,False,True,False,ABpxapaa | ABpxapap
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABpl,ABplapp,ABplappa,ABpxappa,4,3,ABplappaaa ABplappaap ABplappapp,11.821518711,0.05,False,ABplappp,ABpxappp,4,22.479361137,0.081632653061,False,True,False,ABpxappa | ABpxappp
+Y56A3A.28_SYS508.csv,Y56A3A.28,2,ABpr,ABprppa,ABprppap,ABpxppap,4,1,ABprppapaa,23.895433583,0.068965517241,False,ABprppaa,ABpxppaa,4,15.557180417,0.038461538462,False,True,False,ABpxppaa | ABpxppap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABal,ABalapa,ABalapaa,ABalapaa,6,2,ABalapaapaa ABalapaapap,0,0,False,ABalapap,ABalapxp,5,37.173339281,0.11363636364,True,False,False,ABalapaa | ABalapxp
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABal,ABalpap,ABalpapp,ABalpapp/ABarapap,7,1,ABalpappaaa,20.968756553,0.057142857143,False,ABalpapa,ABalpapa/ABarappa,6,56.41157888,0.13888888889,True,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABar,ABaraaa,ABaraaaa,ABaraaaa,4,1,ABaraaaapp,50.999592003,0.12195121951,True,ABaraaap,ABalpaap/ABaraaap,6,30.144543084,0.076923076923,False,False,False,ABalpaap/ABaraaap | ABaraaaa
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABar,ABarpaa,ABarpaap,ABarpaap,4,1,ABarpaapaa,38.372985418,0.2,False,ABarpaaa,ABarpaaa,4,32.129030185,0.095238095238,False,True,True,ABarpaaa | ABarpaap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABpl,ABplpap,ABplpapp,ABplpapp,5,1,ABplpappap,57.709232034,0.23529411765,True,ABplpapa,ABpxpapa,4,9.4056565619,0.032258064516,False,False,False,ABplpapp | ABpxpapa
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,15.557180417,0.038461538462,False,ABplppap,ABpxppap,4,0,0,False,True,False,ABpxppaa | ABpxppap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABpl,ABplppp,ABplpppa,ABpxpppa,5,1,ABplpppapp,30.323613604,0.074626865672,False,ABplpppp,ABpxpppp,5,63.957313062,0.15625,True,True,False,ABpxpppa | ABpxpppp
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,ABpr,ABprppp,ABprpppa,ABpxpppa,5,1,ABprpppapp,30.323613604,0.074626865672,False,ABprpppp,ABpxpppp,6,63.957313062,0.15625,True,False,False,ABpxpppa | ABpxpppp
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaappa,31.045102325,0.11363636364,True,MSaaaa,MSxaaa,6,23.156188491,0.068965517241,False,True,False,MSxaaa | MSxaap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,MS,MSpaa,MSpaap,MSxaap,4,1,MSpaapp,31.045102325,0.11363636364,True,MSpaaa,MSxaaa,5,23.156188491,0.068965517241,False,False,False,MSxaaa | MSxaap
+Y73E7A.1_SYS714.csv,Y73E7A.1,0,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaapa,29.451090574,0.087719298246,False,MSppap,MSxpap,4,52.360589929,0.15151515152,True,True,False,MSxpaa | MSxpap
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABal,ABalaaa,ABalaaap,ABalaaap,5,4,ABalaaapar ABalaaappl ABalaaapprl ABalaaapprr,0,0,False,ABalaaaa,ABalaaaa,4,0,0,False,False,True,ABalaaaa | ABalaaap
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABal,ABalaap,ABalaapp,ABalaapp,4,1,ABalaappppp,0,0,False,ABalaapa,ABalaapa,4,0,0,False,True,True,ABalaapa | ABalaapp
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABal,ABalapp,ABalappp,ABalapxp,6,4,ABalapppapa ABalapppapp ABalappppaa ABalappppap,0,0,False,ABalappa,ABalappa,3,0,0,False,False,False,ABalappa | ABalapxp
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABal,ABalpaa,ABalpaap,ABalpaap/ABaraaap,7,6,ABalpaapaaa ABalpaapaap ABalpaapapa ABalpaapapp ABalpaapppa ABalpaapppp,0,0,False,ABalpaaa,ABalpaaa/ABarapaa,4,0,0,False,False,False,ABalpaaa/ABarapaa | ABalpaap/ABaraaap
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABal,ABalppa,ABalppaa,ABalppaa,4,1,ABalppaapa,0,0,False,ABalppap,ABalppap/ABarappp,6,0,0,False,False,False,ABalppaa | ABalppap/ABarappp
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABpl,ABplpap,ABplpapp,ABplpapp,5,2,ABplpappaaa ABplpappaap,0,0,False,ABplpapa,ABpxpapa,5,0,0,False,True,False,ABplpapp | ABpxpapa
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABpl,ABplppa,ABplppaa,ABpxppaa,4,1,ABplppaaap,0,0,False,ABplppap,ABpxppap,4,0,0,False,True,False,ABpxppaa | ABpxppap
+Y75B8A.6_SYS80.csv,Y75B8A.6,0,ABpr,ABprpap,ABprpapp,ABprpapp,8,5,ABprpappapa ABprpappapp ABprpapppaa ABprpappppa ABprpappppp,0,0,False,ABprpapa,ABpxpapa,6,0,0,False,False,False,ABprpapp | ABpxpapa
+ZAG-1_SYS102.csv,ZAG-1,0,ABal,ABalaap,ABalaapa,ABalaapa,4,1,ABalaapaaa,0,0,False,ABalaapp,ABalaapp,4,41.719395347,0.083333333333,False,True,True,ABalaapa | ABalaapp
+ZAG-1_SYS102.csv,ZAG-1,0,ABal,ABalpap,ABalpapa,ABalpapa/ABarappa,6,3,ABalpapaaaa ABalpapapaa ABalpapapap,32.235187931,0.083333333333,False,ABalpapp,ABalpapp/ABarapap,7,0,0,False,False,False,ABalpapa/ABarappa | ABalpapp/ABarapap
+ZAG-1_SYS102.csv,ZAG-1,0,ABal,ABalppp,ABalpppp,ABalpppp/ABpraaap,8,1,ABalppppaav,16.061934821,0.038461538462,False,ABalpppa,ABalpppa/ABpraaaa,6,0,0,False,False,False,ABalpppa/ABpraaaa | ABalpppp/ABpraaap
+ZAG-1_SYS102.csv,ZAG-1,0,ABar,ABarapp,ABarappa,ABalpapa/ABarappa,5,3,ABarappapaa ABarappapap ABarappapp,32.235187931,0.083333333333,False,ABarappp,ABalppap/ABarappp,5,40.822991509,0.075757575758,False,True,False,ABalpapa/ABarappa | ABalppap/ABarappp
+ZAG-1_SYS102.csv,ZAG-1,0,ABpl,ABplaap,ABplaapa,ABpxaapa,6,1,ABplaapappa,27.039596786,0.094339622642,False,ABplaapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+ZAG-1_SYS102.csv,ZAG-1,0,ABpl,ABplpaa,ABplpaap,ABpxpaap,6,1,ABplpaapppp,0,0,False,ABplpaaa,ABpxpaaa,6,0,0,False,True,False,ABpxpaaa | ABpxpaap
+ZAG-1_SYS102.csv,ZAG-1,0,ABpr,ABpraap,ABpraapa,ABpxaapa,6,1,ABpraapappa,27.039596786,0.094339622642,False,ABpraapp,ABpxaapp,4,0,0,False,False,False,ABpxaapa | ABpxaapp
+ZAG-1_SYS102.csv,ZAG-1,0,ABpr,ABprpaa,ABprpaap,ABpxpaap,5,1,ABprpaapppa,0,0,False,ABprpaaa,ABpxpaaa,6,0,0,False,False,False,ABpxpaaa | ABpxpaap
+ZAG-1_SYS102.csv,ZAG-1,0,ABpr,ABprppp,ABprpppp,ABpxpppp,7,1,ABprppppaaa,0,0,False,ABprpppa,ABpxpppa,5,6.0647227209,0.014925373134,False,False,False,ABpxpppa | ABpxpppp
+ZAG-1_SYS102.csv,ZAG-1,0,MS,MSapa,MSapaa,MSxpaa,4,1,MSapaaaa,35.341308689,0.087719298246,False,MSapap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+ZAG-1_SYS102.csv,ZAG-1,0,MS,MSpaa,MSpaaa,MSxaaa,5,1,MSpaaaapa,0,0,False,MSpaap,MSxaap,3,6.2090204649,0.022727272727,False,False,False,MSxaaa | MSxaap
+ZAG-1_SYS102.csv,ZAG-1,0,MS,MSppa,MSppaa,MSxpaa,4,2,MSppaaaa MSppaapp,35.341308689,0.087719298246,False,MSppap,MSxpap,4,0,0,False,True,False,MSxpaa | MSxpap
+ZFH-2_SYS986.csv,ZFH-2,0,ABpl,ABplpaa,ABplpaaa,ABpxpaaa,6,1,ABplpaaaapa,0,0,False,ABplpaap,ABpxpaap,5,70.404119647,0.10810810811,True,False,False,ABpxpaaa | ABpxpaap
+ZFH-2_SYS986.csv,ZFH-2,0,ABpr,ABprpap,ABprpapp,ABprpapp,7,2,ABprpappppa ABprpappppp,0,0,False,ABprpapa,ABpxpapa,6,0,0,False,False,False,ABprpapp | ABpxpapa
+ZFH-2_SYS986.csv,ZFH-2,0,MS,MSaaa,MSaaap,MSxaap,6,1,MSaaappp,0,0,False,MSaaaa,MSxaaa,6,0,0,False,True,False,MSxaaa | MSxaap
+ZFH-2_SYS986.csv,ZFH-2,0,MS,MSaap,MSaapp,MSxapp,4,2,MSaappaa MSaappap,0,0,False,MSaapa,MSxapa,6,19.15066788,0.037037037037,False,False,False,MSxapa | MSxapp
+ZIP-8_SYS163.csv,ZIP-8,12,ABar,ABarpaa,ABarpaaa,ABarpaaa,4,4,ABarpaaaaa ABarpaaaap ABarpaaapa ABarpaaapp,465.87093769,0.40476190476,True,ABarpaap,ABarpaap,4,306.98388335,0.4,True,True,True,ABarpaaa | ABarpaap
+ZIP-8_SYS163.csv,ZIP-8,12,C,Cap,Capp,Cxpp,4,2,Cappaa Cappap,29.475049371,0.085106382979,False,Capa,Cxpa,4,77.254379358,0.10810810811,True,True,False,Cxpa | Cxpp
+ZIP-8_SYS163.csv,ZIP-8,12,MS,MSaap,MSaapa,MSxapa,6,4,MSaapaapa MSaapaapp MSaapapa MSaapapp,172.35601092,0.44444444444,True,MSaapp,MSxapp,4,36.382422924,0.11904761905,True,False,False,MSxapa | MSxapp
+ZIP-8_SYS163.csv,ZIP-8,12,MS,MSpap,MSpapa,MSxapa,6,5,MSpapaaap MSpapaapa MSpapaapp MSpapapa MSpapapp,172.35601092,0.44444444444,True,MSpapp,MSxapp,4,36.382422924,0.11904761905,True,False,False,MSxapa | MSxapp
+ZIP-8_SYS454.csv,ZIP-8,17,ABal,ABalapa,ABalapaa,ABalapaa,4,3,ABalapaaaa ABalapaaap ABalapaapp,660.08726032,0.60869565217,True,ABalapap,ABalapxp,5,483.25341065,0.52272727273,True,False,False,ABalapaa | ABalapxp
+ZIP-8_SYS454.csv,ZIP-8,17,ABpl,ABplppp,ABplpppa,ABpxpppa,5,2,ABplpppaaa ABplpppaap,266.84779972,0.32835820896,True,ABplpppp,ABpxpppp,6,328.92332432,0.4375,True,False,False,ABpxpppa | ABpxpppp
+ZIP-8_SYS454.csv,ZIP-8,17,MS,MSpap,MSpapa,MSxapa,6,3,MSpapaapa MSpapapa MSpapapp,172.35601092,0.44444444444,True,MSpapp,MSxapp,3,36.382422924,0.11904761905,True,False,False,MSxapa | MSxapp
+ZTF-11_SYS99.csv,ZTF-11,27,ABar,ABarpap,ABarpapa,ABarpapa/ABplaaaa,5,3,ABarpapaaa ABarpapaapa ABarpapaapp,91.85266832,0.33333333333,True,ABarpapp,ABarpapp/ABplaaap,4,33.589170851,0.05,False,False,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+ZTF-11_SYS99.csv,ZTF-11,27,ABpl,ABplaaa,ABplaaaa,ABarpapa/ABplaaaa,4,2,ABplaaaaaa ABplaaaaap,91.85266832,0.33333333333,True,ABplaaap,ABarpapp/ABplaaap,4,33.589170851,0.05,False,True,False,ABarpapa/ABplaaaa | ABarpapp/ABplaaap
+ZTF-11_SYS99.csv,ZTF-11,27,ABpl,ABplapp,ABplappp,ABpxappp,4,4,ABplapppaa ABplapppap ABplappppa ABplappppp,977.85220944,0.91836734694,True,ABplappa,ABpxappa,4,65.018352908,0.225,True,True,False,ABpxappa | ABpxappp
+ZTF-11_SYS99.csv,ZTF-11,27,ABpr,ABpraap,ABpraapa,ABpxaapa,5,5,ABpraapaaa ABpraapaap ABpraapapa ABpraapappa ABpraapappp,129.79006457,0.33962264151,True,ABpraapp,ABpxaapp,4,84.890953711,0.17857142857,True,False,False,ABpxaapa | ABpxaapp
+ZTF-11_SYS99.csv,ZTF-11,27,ABpr,ABprapp,ABprappp,ABpxappp,4,4,ABprapppaa ABprapppap ABprappppa ABprappppp,977.85220944,0.91836734694,True,ABprappa,ABpxappa,4,65.018352908,0.225,True,True,False,ABpxappa | ABpxappp
+ZTF-11_SYS99.csv,ZTF-11,27,MS,MSaaa,MSaaaa,MSxaaa,6,1,MSaaaaapp,38.593647486,0.1724137931,True,MSaaap,MSxaap,6,31.045102325,0.11363636364,True,True,False,MSxaaa | MSxaap
+ZTF-11_SYS99.csv,ZTF-11,27,MS,MSpaa,MSpaap,MSxaap,3,1,MSpaapaa,31.045102325,0.11363636364,True,MSpaaa,MSxaaa,6,38.593647486,0.1724137931,True,False,False,MSxaaa | MSxaap
+ZTF-11_SYS99.csv,ZTF-11,27,MS,MSpap,MSpapa,MSxapa,6,1,MSpapaaaa,19.15066788,0.074074074074,False,MSpapp,MSxapp,4,14.55296917,0.047619047619,False,False,False,MSxapa | MSxapp
+ZTF-11_SYS99.csv,ZTF-11,27,MS,MSppa,MSppaa,MSxpaa,4,1,MSppaapa,29.451090574,0.087719298246,False,MSppap,MSxpap,4,69.814119906,0.18181818182,True,True,False,MSxpaa | MSxpap

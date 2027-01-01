@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lineagebounds"
+version = "1.0.0"
+description = "Exact partial-identification bounds, concentration tests, and labeling budgets for expression gains across incomplete cell lineages"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Haihui Huang", email = "tomyhwang@sgu.edu.cn" },
+    { name = "Meng Zhang", email = "zhangmeng@sgu.edu.cn" },
+    { name = "Dingkui Kang", email = "kdk550@foxmail.com" },
+    { name = "Yanan Zhou", email = "nannanbdkk@163.com" },
+    { name = "Yong Liang", email = "yliang@szu.edu.cn" },
+]
+keywords = [
+    "cell lineage",
+    "lineage tracing",
+    "single-cell RNA-seq",
+    "clonal barcoding",
+    "gene expression",
+    "partial identification",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+multigene = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+]
+reproduce = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+    "openpyxl>=3.1",
+]
+
+[project.scripts]
+lineagebounds = "lineagebounds:main"
+
+[project.urls]
+Homepage = "https://github.com/bio-ai-source/LineageBounds"
+Repository = "https://github.com/bio-ai-source/LineageBounds"
+Issues = "https://github.com/bio-ai-source/LineageBounds/issues"
+
+[tool.setuptools]
+py-modules = ["lineagebounds"]

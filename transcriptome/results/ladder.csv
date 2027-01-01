@@ -1,0 +1,16 @@
+panel,units,record,certified,recorded,share
+transcriptome,7220,sizes,11529,114688,0.1005249023
+transcriptome,7220,occupied,35066,114688,0.3057512556
+transcriptome,7220,branch_sizes,37662,114688,0.3283865792
+transcriptome,7220,families,44961,114688,0.3920288086
+transcriptome,7220,branches,69120,114688,0.6026785714
+promoter,64,sizes,4571,5475,0.8348858447
+promoter,64,occupied,4625,5475,0.8447488584
+promoter,64,branch_sizes,5049,5475,0.9221917808
+promoter,64,families,4787,5475,0.8743378995
+promoter,64,branches,5117,5475,0.9346118721
+protein,96,sizes,3188,5120,0.62265625
+protein,96,occupied,3498,5120,0.683203125
+protein,96,branch_sizes,4181,5120,0.8166015625
+protein,96,families,3918,5120,0.765234375
+protein,96,branches,4521,5120,0.8830078125

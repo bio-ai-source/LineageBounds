@@ -1,0 +1,565 @@
+rule,founder_position,pal1_founder,hlh1_founder,pal1_positive_endpoints,hlh1_positive_endpoints
+detected 10%,ABalaaaa,0,0,0,0
+detected 10%,ABalaaap,0,0,0,0
+detected 10%,ABalaapa,0,0,0,0
+detected 10%,ABalaapp,0,0,0,0
+detected 10%,ABalapaa,0,0,0,0
+detected 10%,ABalapap,0,0,0,0
+detected 10%,ABalappa,0,0,0,0
+detected 10%,ABalappp,0,0,0,0
+detected 10%,ABalpaaa,0,0,0,0
+detected 10%,ABalpaap,0,0,0,0
+detected 10%,ABalpapa,0,0,0,0
+detected 10%,ABalpapp,0,0,0,0
+detected 10%,ABalppaa,0,0,0,0
+detected 10%,ABalppap,0,0,0,0
+detected 10%,ABalpppa,0,0,0,0
+detected 10%,ABalpppp,0,0,0,0
+detected 10%,ABaraaaa,0,0,0,0
+detected 10%,ABaraaap,0,0,0,0
+detected 10%,ABaraapa,0,0,0,0
+detected 10%,ABaraapp,0,0,0,0
+detected 10%,ABarapaa,0,0,0,0
+detected 10%,ABarapap,0,0,0,0
+detected 10%,ABarappa,0,0,0,0
+detected 10%,ABarappp,0,0,0,0
+detected 10%,ABarpaaa,0,0,0,0
+detected 10%,ABarpaap,0,0,0,0
+detected 10%,ABarpapa,1,0,0,0
+detected 10%,ABarpapp,0,0,0,0
+detected 10%,ABarppap,0,0,1,0
+detected 10%,ABarpppp,0,0,1,0
+detected 10%,ABplaaaa,1,0,0,0
+detected 10%,ABplaaap,0,0,0,0
+detected 10%,ABplaapa,0,0,0,0
+detected 10%,ABplaapp,0,0,0,0
+detected 10%,ABplapaa,0,0,0,0
+detected 10%,ABplapap,0,0,0,0
+detected 10%,ABplappa,0,0,0,0
+detected 10%,ABplappp,0,0,0,0
+detected 10%,ABplpaaa,0,0,0,0
+detected 10%,ABplpaap,0,0,0,0
+detected 10%,ABplpapa,0,0,0,0
+detected 10%,ABplpapp,0,0,2,0
+detected 10%,ABplppaa,0,0,1,0
+detected 10%,ABplppap,0,0,2,0
+detected 10%,ABplpppa,0,0,1,0
+detected 10%,ABplpppp,1,0,5,0
+detected 10%,ABpraaaa,0,0,0,0
+detected 10%,ABpraaap,0,0,0,0
+detected 10%,ABpraapa,0,0,0,0
+detected 10%,ABpraapp,0,0,0,0
+detected 10%,ABprapaa,0,0,0,0
+detected 10%,ABprapap,0,0,0,0
+detected 10%,ABprappa,0,0,0,0
+detected 10%,ABprappp,0,0,0,0
+detected 10%,ABprpaaa,0,0,0,0
+detected 10%,ABprpaap,0,0,0,0
+detected 10%,ABprpapa,0,0,0,0
+detected 10%,ABprpapp,0,0,0,0
+detected 10%,ABprppaa,0,0,1,0
+detected 10%,ABprppap,0,0,2,0
+detected 10%,ABprpppa,0,0,1,0
+detected 10%,ABprpppp,1,0,5,0
+detected 10%,Caap,1,0,1,0
+detected 10%,Capa,1,1,0,4
+detected 10%,Capp,1,1,0,4
+detected 10%,Cpap,1,0,2,0
+detected 10%,Cppa,1,1,0,4
+detected 10%,Cppp,1,1,0,4
+detected 10%,Da,1,1,0,8
+detected 10%,Dp,1,1,0,8
+detected 10%,Eala,0,0,1,0
+detected 10%,Ealp,0,0,2,0
+detected 10%,Eara,0,0,1,0
+detected 10%,Earp,0,0,2,0
+detected 10%,Epla,0,0,2,0
+detected 10%,Eplp,0,0,1,0
+detected 10%,Epra,0,0,2,0
+detected 10%,Eprp,0,0,1,0
+detected 10%,MSaaaa,0,0,0,0
+detected 10%,MSaaap,0,0,0,0
+detected 10%,MSaapa,0,0,0,0
+detected 10%,MSaapp,0,0,0,2
+detected 10%,MSapaa,0,0,1,1
+detected 10%,MSapap,1,1,0,3
+detected 10%,MSappa,0,0,1,1
+detected 10%,MSappp,1,1,0,4
+detected 10%,MSpaaa,0,0,0,0
+detected 10%,MSpaap,0,0,0,0
+detected 10%,MSpapa,0,0,0,0
+detected 10%,MSpapp,0,0,0,4
+detected 10%,MSppaa,0,0,1,1
+detected 10%,MSppap,1,1,0,3
+detected 10%,MSpppa,0,0,1,1
+detected 10%,MSpppp,1,1,0,4
+detected 5%,ABalaaaa,0,0,0,0
+detected 5%,ABalaaap,0,0,0,0
+detected 5%,ABalaapa,0,0,0,1
+detected 5%,ABalaapp,0,0,0,0
+detected 5%,ABalapaa,0,0,0,0
+detected 5%,ABalapap,0,0,0,0
+detected 5%,ABalappa,0,0,0,0
+detected 5%,ABalappp,0,0,0,0
+detected 5%,ABalpaaa,0,0,0,0
+detected 5%,ABalpaap,0,0,0,1
+detected 5%,ABalpapa,0,0,0,0
+detected 5%,ABalpapp,0,0,0,0
+detected 5%,ABalppaa,0,0,0,1
+detected 5%,ABalppap,0,0,0,0
+detected 5%,ABalpppa,0,0,0,0
+detected 5%,ABalpppp,0,0,0,0
+detected 5%,ABaraaaa,1,0,0,0
+detected 5%,ABaraaap,0,0,0,0
+detected 5%,ABaraapa,0,0,0,0
+detected 5%,ABaraapp,0,0,0,0
+detected 5%,ABarapaa,0,0,0,0
+detected 5%,ABarapap,0,0,0,0
+detected 5%,ABarappa,0,0,0,0
+detected 5%,ABarappp,0,0,0,0
+detected 5%,ABarpaaa,0,0,0,0
+detected 5%,ABarpaap,0,0,0,0
+detected 5%,ABarpapa,1,0,0,0
+detected 5%,ABarpapp,0,0,0,0
+detected 5%,ABarppap,0,0,1,1
+detected 5%,ABarpppp,0,0,1,1
+detected 5%,ABplaaaa,1,0,0,0
+detected 5%,ABplaaap,0,0,0,0
+detected 5%,ABplaapa,0,0,1,0
+detected 5%,ABplaapp,0,0,0,0
+detected 5%,ABplapaa,0,0,0,0
+detected 5%,ABplapap,0,0,1,0
+detected 5%,ABplappa,0,0,1,0
+detected 5%,ABplappp,0,1,0,0
+detected 5%,ABplpaaa,0,0,1,0
+detected 5%,ABplpaap,0,0,0,1
+detected 5%,ABplpapa,0,0,0,0
+detected 5%,ABplpapp,0,0,2,0
+detected 5%,ABplppaa,0,0,1,0
+detected 5%,ABplppap,0,0,2,0
+detected 5%,ABplpppa,1,0,2,0
+detected 5%,ABplpppp,1,0,5,1
+detected 5%,ABpraaaa,0,0,0,0
+detected 5%,ABpraaap,0,0,0,0
+detected 5%,ABpraapa,0,0,1,0
+detected 5%,ABpraapp,0,0,0,0
+detected 5%,ABprapaa,0,0,0,0
+detected 5%,ABprapap,0,0,1,0
+detected 5%,ABprappa,0,0,1,0
+detected 5%,ABprappp,0,1,0,0
+detected 5%,ABprpaaa,0,0,1,0
+detected 5%,ABprpaap,0,0,0,1
+detected 5%,ABprpapa,0,0,0,0
+detected 5%,ABprpapp,0,0,0,0
+detected 5%,ABprppaa,0,0,1,0
+detected 5%,ABprppap,0,0,2,0
+detected 5%,ABprpppa,1,0,2,0
+detected 5%,ABprpppp,1,0,5,1
+detected 5%,Caap,1,0,2,0
+detected 5%,Capa,1,1,0,4
+detected 5%,Capp,1,1,0,4
+detected 5%,Cpap,1,0,4,0
+detected 5%,Cppa,1,1,0,4
+detected 5%,Cppp,1,1,0,4
+detected 5%,Da,1,1,0,8
+detected 5%,Dp,1,1,0,8
+detected 5%,Eala,0,0,1,0
+detected 5%,Ealp,0,0,2,0
+detected 5%,Eara,0,0,1,0
+detected 5%,Earp,0,0,2,0
+detected 5%,Epla,0,0,2,1
+detected 5%,Eplp,0,0,2,1
+detected 5%,Epra,0,0,2,1
+detected 5%,Eprp,0,0,2,1
+detected 5%,MSaaaa,0,0,0,1
+detected 5%,MSaaap,0,0,0,0
+detected 5%,MSaapa,0,0,0,0
+detected 5%,MSaapp,0,0,0,2
+detected 5%,MSapaa,1,0,1,1
+detected 5%,MSapap,1,1,0,3
+detected 5%,MSappa,0,1,1,1
+detected 5%,MSappp,1,1,0,4
+detected 5%,MSpaaa,0,0,0,0
+detected 5%,MSpaap,0,0,0,0
+detected 5%,MSpapa,0,0,0,0
+detected 5%,MSpapp,0,0,0,4
+detected 5%,MSppaa,1,0,1,1
+detected 5%,MSppap,1,1,0,3
+detected 5%,MSpppa,0,1,1,1
+detected 5%,MSpppp,1,1,0,4
+detected 20%,ABalaaaa,0,0,0,0
+detected 20%,ABalaaap,0,0,0,0
+detected 20%,ABalaapa,0,0,0,0
+detected 20%,ABalaapp,0,0,0,0
+detected 20%,ABalapaa,0,0,0,0
+detected 20%,ABalapap,0,0,0,0
+detected 20%,ABalappa,0,0,0,0
+detected 20%,ABalappp,0,0,0,0
+detected 20%,ABalpaaa,0,0,0,0
+detected 20%,ABalpaap,0,0,0,0
+detected 20%,ABalpapa,0,0,0,0
+detected 20%,ABalpapp,0,0,0,0
+detected 20%,ABalppaa,0,0,0,0
+detected 20%,ABalppap,0,0,0,0
+detected 20%,ABalpppa,0,0,0,0
+detected 20%,ABalpppp,0,0,0,0
+detected 20%,ABaraaaa,0,0,0,0
+detected 20%,ABaraaap,0,0,0,0
+detected 20%,ABaraapa,0,0,0,0
+detected 20%,ABaraapp,0,0,0,0
+detected 20%,ABarapaa,0,0,0,0
+detected 20%,ABarapap,0,0,0,0
+detected 20%,ABarappa,0,0,0,0
+detected 20%,ABarappp,0,0,0,0
+detected 20%,ABarpaaa,0,0,0,0
+detected 20%,ABarpaap,0,0,0,0
+detected 20%,ABarpapa,0,0,0,0
+detected 20%,ABarpapp,0,0,0,0
+detected 20%,ABarppap,0,0,1,0
+detected 20%,ABarpppp,0,0,1,0
+detected 20%,ABplaaaa,0,0,0,0
+detected 20%,ABplaaap,0,0,0,0
+detected 20%,ABplaapa,0,0,0,0
+detected 20%,ABplaapp,0,0,0,0
+detected 20%,ABplapaa,0,0,0,0
+detected 20%,ABplapap,0,0,0,0
+detected 20%,ABplappa,0,0,0,0
+detected 20%,ABplappp,0,0,0,0
+detected 20%,ABplpaaa,0,0,0,0
+detected 20%,ABplpaap,0,0,0,0
+detected 20%,ABplpapa,0,0,0,0
+detected 20%,ABplpapp,0,0,2,0
+detected 20%,ABplppaa,0,0,0,0
+detected 20%,ABplppap,0,0,2,0
+detected 20%,ABplpppa,0,0,1,0
+detected 20%,ABplpppp,1,0,5,0
+detected 20%,ABpraaaa,0,0,0,0
+detected 20%,ABpraaap,0,0,0,0
+detected 20%,ABpraapa,0,0,0,0
+detected 20%,ABpraapp,0,0,0,0
+detected 20%,ABprapaa,0,0,0,0
+detected 20%,ABprapap,0,0,0,0
+detected 20%,ABprappa,0,0,0,0
+detected 20%,ABprappp,0,0,0,0
+detected 20%,ABprpaaa,0,0,0,0
+detected 20%,ABprpaap,0,0,0,0
+detected 20%,ABprpapa,0,0,0,0
+detected 20%,ABprpapp,0,0,0,0
+detected 20%,ABprppaa,0,0,0,0
+detected 20%,ABprppap,0,0,2,0
+detected 20%,ABprpppa,0,0,1,0
+detected 20%,ABprpppp,1,0,4,0
+detected 20%,Caap,1,0,0,0
+detected 20%,Capa,1,1,0,4
+detected 20%,Capp,1,1,0,4
+detected 20%,Cpap,1,0,1,0
+detected 20%,Cppa,1,1,0,4
+detected 20%,Cppp,1,1,0,4
+detected 20%,Da,1,1,0,8
+detected 20%,Dp,1,1,0,8
+detected 20%,Eala,0,0,0,0
+detected 20%,Ealp,0,0,1,0
+detected 20%,Eara,0,0,0,0
+detected 20%,Earp,0,0,1,0
+detected 20%,Epla,0,0,1,0
+detected 20%,Eplp,0,0,1,0
+detected 20%,Epra,0,0,1,0
+detected 20%,Eprp,0,0,1,0
+detected 20%,MSaaaa,0,0,0,0
+detected 20%,MSaaap,0,0,0,0
+detected 20%,MSaapa,0,0,0,0
+detected 20%,MSaapp,0,0,0,2
+detected 20%,MSapaa,0,0,1,1
+detected 20%,MSapap,0,1,0,3
+detected 20%,MSappa,0,0,1,1
+detected 20%,MSappp,0,1,0,4
+detected 20%,MSpaaa,0,0,0,0
+detected 20%,MSpaap,0,0,0,0
+detected 20%,MSpapa,0,0,0,0
+detected 20%,MSpapp,0,0,0,4
+detected 20%,MSppaa,0,0,1,1
+detected 20%,MSppap,0,1,0,3
+detected 20%,MSpppa,0,0,1,1
+detected 20%,MSpppp,0,1,0,4
+at least 25 CPM,ABalaaaa,0,0,0,0
+at least 25 CPM,ABalaaap,0,0,0,0
+at least 25 CPM,ABalaapa,0,0,0,1
+at least 25 CPM,ABalaapp,0,0,1,0
+at least 25 CPM,ABalapaa,0,0,2,0
+at least 25 CPM,ABalapap,0,0,0,0
+at least 25 CPM,ABalappa,0,0,1,0
+at least 25 CPM,ABalappp,0,0,0,0
+at least 25 CPM,ABalpaaa,0,0,0,1
+at least 25 CPM,ABalpaap,0,0,0,1
+at least 25 CPM,ABalpapa,0,0,0,0
+at least 25 CPM,ABalpapp,0,0,0,0
+at least 25 CPM,ABalppaa,0,0,0,1
+at least 25 CPM,ABalppap,0,0,0,1
+at least 25 CPM,ABalpppa,0,0,0,0
+at least 25 CPM,ABalpppp,0,0,1,2
+at least 25 CPM,ABaraaaa,1,0,0,0
+at least 25 CPM,ABaraaap,0,0,0,0
+at least 25 CPM,ABaraapa,0,0,0,0
+at least 25 CPM,ABaraapp,0,0,0,0
+at least 25 CPM,ABarapaa,0,0,0,1
+at least 25 CPM,ABarapap,0,0,0,0
+at least 25 CPM,ABarappa,0,0,1,0
+at least 25 CPM,ABarappp,0,0,1,0
+at least 25 CPM,ABarpaaa,0,0,0,0
+at least 25 CPM,ABarpaap,0,0,0,0
+at least 25 CPM,ABarpapa,1,0,0,0
+at least 25 CPM,ABarpapp,0,0,0,0
+at least 25 CPM,ABarppap,0,0,2,0
+at least 25 CPM,ABarpppp,0,0,2,0
+at least 25 CPM,ABplaaaa,1,0,0,0
+at least 25 CPM,ABplaaap,0,0,0,0
+at least 25 CPM,ABplaapa,0,0,2,0
+at least 25 CPM,ABplaapp,0,0,0,0
+at least 25 CPM,ABplapaa,0,0,1,0
+at least 25 CPM,ABplapap,0,0,0,0
+at least 25 CPM,ABplappa,0,0,0,0
+at least 25 CPM,ABplappp,0,0,2,0
+at least 25 CPM,ABplpaaa,0,0,1,0
+at least 25 CPM,ABplpaap,0,0,0,1
+at least 25 CPM,ABplpapa,0,0,2,1
+at least 25 CPM,ABplpapp,0,0,2,1
+at least 25 CPM,ABplppaa,0,0,2,0
+at least 25 CPM,ABplppap,0,0,4,0
+at least 25 CPM,ABplpppa,1,0,2,0
+at least 25 CPM,ABplpppp,1,0,5,1
+at least 25 CPM,ABpraaaa,0,0,0,0
+at least 25 CPM,ABpraaap,0,0,1,1
+at least 25 CPM,ABpraapa,0,0,2,0
+at least 25 CPM,ABpraapp,0,0,0,0
+at least 25 CPM,ABprapaa,0,0,1,0
+at least 25 CPM,ABprapap,0,0,0,0
+at least 25 CPM,ABprappa,0,0,0,0
+at least 25 CPM,ABprappp,0,0,2,0
+at least 25 CPM,ABprpaaa,0,0,1,0
+at least 25 CPM,ABprpaap,0,0,0,1
+at least 25 CPM,ABprpapa,0,0,2,1
+at least 25 CPM,ABprpapp,0,0,0,0
+at least 25 CPM,ABprppaa,0,0,2,0
+at least 25 CPM,ABprppap,0,0,4,0
+at least 25 CPM,ABprpppa,1,0,2,0
+at least 25 CPM,ABprpppp,1,0,5,1
+at least 25 CPM,Caap,1,0,2,1
+at least 25 CPM,Capa,1,1,0,4
+at least 25 CPM,Capp,1,1,0,4
+at least 25 CPM,Cpap,1,0,4,0
+at least 25 CPM,Cppa,1,1,0,4
+at least 25 CPM,Cppp,1,1,0,4
+at least 25 CPM,Da,1,1,0,8
+at least 25 CPM,Dp,1,1,0,8
+at least 25 CPM,Eala,0,0,0,0
+at least 25 CPM,Ealp,0,0,1,0
+at least 25 CPM,Eara,0,0,0,0
+at least 25 CPM,Earp,0,0,1,0
+at least 25 CPM,Epla,0,0,1,0
+at least 25 CPM,Eplp,0,0,1,0
+at least 25 CPM,Epra,0,0,1,0
+at least 25 CPM,Eprp,0,0,1,0
+at least 25 CPM,MSaaaa,0,0,0,2
+at least 25 CPM,MSaaap,0,0,0,0
+at least 25 CPM,MSaapa,0,0,0,0
+at least 25 CPM,MSaapp,0,0,0,2
+at least 25 CPM,MSapaa,0,0,2,2
+at least 25 CPM,MSapap,1,1,0,4
+at least 25 CPM,MSappa,0,1,1,2
+at least 25 CPM,MSappp,1,1,1,4
+at least 25 CPM,MSpaaa,0,0,1,1
+at least 25 CPM,MSpaap,0,0,0,0
+at least 25 CPM,MSpapa,0,0,0,0
+at least 25 CPM,MSpapp,0,0,0,4
+at least 25 CPM,MSppaa,0,0,2,2
+at least 25 CPM,MSppap,1,1,0,4
+at least 25 CPM,MSpppa,0,1,1,1
+at least 25 CPM,MSpppp,1,1,1,4
+at least 50 CPM,ABalaaaa,0,0,0,0
+at least 50 CPM,ABalaaap,0,0,0,0
+at least 50 CPM,ABalaapa,0,0,0,0
+at least 50 CPM,ABalaapp,0,0,0,0
+at least 50 CPM,ABalapaa,0,0,0,0
+at least 50 CPM,ABalapap,0,0,0,0
+at least 50 CPM,ABalappa,0,0,0,0
+at least 50 CPM,ABalappp,0,0,0,0
+at least 50 CPM,ABalpaaa,0,0,0,0
+at least 50 CPM,ABalpaap,0,0,0,0
+at least 50 CPM,ABalpapa,0,0,0,0
+at least 50 CPM,ABalpapp,0,0,0,0
+at least 50 CPM,ABalppaa,0,0,0,0
+at least 50 CPM,ABalppap,0,0,0,0
+at least 50 CPM,ABalpppa,0,0,0,0
+at least 50 CPM,ABalpppp,0,0,0,0
+at least 50 CPM,ABaraaaa,0,0,0,0
+at least 50 CPM,ABaraaap,0,0,0,0
+at least 50 CPM,ABaraapa,0,0,0,0
+at least 50 CPM,ABaraapp,0,0,0,0
+at least 50 CPM,ABarapaa,0,0,0,0
+at least 50 CPM,ABarapap,0,0,0,0
+at least 50 CPM,ABarappa,0,0,1,0
+at least 50 CPM,ABarappp,0,0,0,0
+at least 50 CPM,ABarpaaa,0,0,0,0
+at least 50 CPM,ABarpaap,0,0,0,0
+at least 50 CPM,ABarpapa,1,0,0,0
+at least 50 CPM,ABarpapp,0,0,0,0
+at least 50 CPM,ABarppap,0,0,1,0
+at least 50 CPM,ABarpppp,0,0,1,0
+at least 50 CPM,ABplaaaa,1,0,0,0
+at least 50 CPM,ABplaaap,0,0,0,0
+at least 50 CPM,ABplaapa,0,0,1,0
+at least 50 CPM,ABplaapp,0,0,0,0
+at least 50 CPM,ABplapaa,0,0,0,0
+at least 50 CPM,ABplapap,0,0,0,0
+at least 50 CPM,ABplappa,0,0,0,0
+at least 50 CPM,ABplappp,0,0,0,0
+at least 50 CPM,ABplpaaa,0,0,1,0
+at least 50 CPM,ABplpaap,0,0,0,1
+at least 50 CPM,ABplpapa,0,0,0,0
+at least 50 CPM,ABplpapp,0,0,2,0
+at least 50 CPM,ABplppaa,0,0,1,0
+at least 50 CPM,ABplppap,0,0,3,0
+at least 50 CPM,ABplpppa,0,0,2,0
+at least 50 CPM,ABplpppp,1,0,5,1
+at least 50 CPM,ABpraaaa,0,0,0,0
+at least 50 CPM,ABpraaap,0,0,0,0
+at least 50 CPM,ABpraapa,0,0,1,0
+at least 50 CPM,ABpraapp,0,0,0,0
+at least 50 CPM,ABprapaa,0,0,0,0
+at least 50 CPM,ABprapap,0,0,0,0
+at least 50 CPM,ABprappa,0,0,0,0
+at least 50 CPM,ABprappp,0,0,0,0
+at least 50 CPM,ABprpaaa,0,0,1,0
+at least 50 CPM,ABprpaap,0,0,0,1
+at least 50 CPM,ABprpapa,0,0,0,0
+at least 50 CPM,ABprpapp,0,0,0,0
+at least 50 CPM,ABprppaa,0,0,1,0
+at least 50 CPM,ABprppap,0,0,3,0
+at least 50 CPM,ABprpppa,0,0,2,0
+at least 50 CPM,ABprpppp,1,0,5,1
+at least 50 CPM,Caap,1,0,2,0
+at least 50 CPM,Capa,1,1,0,4
+at least 50 CPM,Capp,1,1,0,4
+at least 50 CPM,Cpap,1,0,2,0
+at least 50 CPM,Cppa,1,1,0,4
+at least 50 CPM,Cppp,1,1,0,4
+at least 50 CPM,Da,1,1,0,8
+at least 50 CPM,Dp,1,1,0,8
+at least 50 CPM,Eala,0,0,0,0
+at least 50 CPM,Ealp,0,0,1,0
+at least 50 CPM,Eara,0,0,0,0
+at least 50 CPM,Earp,0,0,1,0
+at least 50 CPM,Epla,0,0,1,0
+at least 50 CPM,Eplp,0,0,0,0
+at least 50 CPM,Epra,0,0,1,0
+at least 50 CPM,Eprp,0,0,0,0
+at least 50 CPM,MSaaaa,0,0,0,0
+at least 50 CPM,MSaaap,0,0,0,0
+at least 50 CPM,MSaapa,0,0,0,0
+at least 50 CPM,MSaapp,0,0,0,2
+at least 50 CPM,MSapaa,0,0,1,2
+at least 50 CPM,MSapap,1,1,0,3
+at least 50 CPM,MSappa,0,0,1,1
+at least 50 CPM,MSappp,0,1,0,4
+at least 50 CPM,MSpaaa,0,0,0,0
+at least 50 CPM,MSpaap,0,0,0,0
+at least 50 CPM,MSpapa,0,0,0,0
+at least 50 CPM,MSpapp,0,0,0,4
+at least 50 CPM,MSppaa,0,0,1,2
+at least 50 CPM,MSppap,1,1,0,3
+at least 50 CPM,MSpppa,0,0,1,1
+at least 50 CPM,MSpppp,0,1,0,4
+at least 100 CPM,ABalaaaa,0,0,0,0
+at least 100 CPM,ABalaaap,0,0,0,0
+at least 100 CPM,ABalaapa,0,0,0,0
+at least 100 CPM,ABalaapp,0,0,0,0
+at least 100 CPM,ABalapaa,0,0,0,0
+at least 100 CPM,ABalapap,0,0,0,0
+at least 100 CPM,ABalappa,0,0,0,0
+at least 100 CPM,ABalappp,0,0,0,0
+at least 100 CPM,ABalpaaa,0,0,0,0
+at least 100 CPM,ABalpaap,0,0,0,0
+at least 100 CPM,ABalpapa,0,0,0,0
+at least 100 CPM,ABalpapp,0,0,0,0
+at least 100 CPM,ABalppaa,0,0,0,0
+at least 100 CPM,ABalppap,0,0,0,0
+at least 100 CPM,ABalpppa,0,0,0,0
+at least 100 CPM,ABalpppp,0,0,0,0
+at least 100 CPM,ABaraaaa,0,0,0,0
+at least 100 CPM,ABaraaap,0,0,0,0
+at least 100 CPM,ABaraapa,0,0,0,0
+at least 100 CPM,ABaraapp,0,0,0,0
+at least 100 CPM,ABarapaa,0,0,0,0
+at least 100 CPM,ABarapap,0,0,0,0
+at least 100 CPM,ABarappa,0,0,1,0
+at least 100 CPM,ABarappp,0,0,0,0
+at least 100 CPM,ABarpaaa,0,0,0,0
+at least 100 CPM,ABarpaap,0,0,0,0
+at least 100 CPM,ABarpapa,0,0,0,0
+at least 100 CPM,ABarpapp,0,0,0,0
+at least 100 CPM,ABarppap,0,0,1,0
+at least 100 CPM,ABarpppp,0,0,1,0
+at least 100 CPM,ABplaaaa,0,0,0,0
+at least 100 CPM,ABplaaap,0,0,0,0
+at least 100 CPM,ABplaapa,0,0,0,0
+at least 100 CPM,ABplaapp,0,0,0,0
+at least 100 CPM,ABplapaa,0,0,0,0
+at least 100 CPM,ABplapap,0,0,0,0
+at least 100 CPM,ABplappa,0,0,0,0
+at least 100 CPM,ABplappp,0,0,0,0
+at least 100 CPM,ABplpaaa,0,0,0,0
+at least 100 CPM,ABplpaap,0,0,0,0
+at least 100 CPM,ABplpapa,0,0,0,0
+at least 100 CPM,ABplpapp,0,0,2,0
+at least 100 CPM,ABplppaa,0,0,1,0
+at least 100 CPM,ABplppap,0,0,2,0
+at least 100 CPM,ABplpppa,0,0,1,0
+at least 100 CPM,ABplpppp,1,0,5,0
+at least 100 CPM,ABpraaaa,0,0,0,0
+at least 100 CPM,ABpraaap,0,0,0,0
+at least 100 CPM,ABpraapa,0,0,0,0
+at least 100 CPM,ABpraapp,0,0,0,0
+at least 100 CPM,ABprapaa,0,0,0,0
+at least 100 CPM,ABprapap,0,0,0,0
+at least 100 CPM,ABprappa,0,0,0,0
+at least 100 CPM,ABprappp,0,0,0,0
+at least 100 CPM,ABprpaaa,0,0,0,0
+at least 100 CPM,ABprpaap,0,0,0,0
+at least 100 CPM,ABprpapa,0,0,0,0
+at least 100 CPM,ABprpapp,0,0,0,0
+at least 100 CPM,ABprppaa,0,0,1,0
+at least 100 CPM,ABprppap,0,0,2,0
+at least 100 CPM,ABprpppa,0,0,1,0
+at least 100 CPM,ABprpppp,1,0,5,0
+at least 100 CPM,Caap,1,0,2,0
+at least 100 CPM,Capa,1,1,0,4
+at least 100 CPM,Capp,1,1,0,4
+at least 100 CPM,Cpap,1,0,2,0
+at least 100 CPM,Cppa,1,1,0,4
+at least 100 CPM,Cppp,1,1,0,4
+at least 100 CPM,Da,1,1,0,8
+at least 100 CPM,Dp,1,1,0,8
+at least 100 CPM,Eala,0,0,0,0
+at least 100 CPM,Ealp,0,0,1,0
+at least 100 CPM,Eara,0,0,0,0
+at least 100 CPM,Earp,0,0,1,0
+at least 100 CPM,Epla,0,0,1,0
+at least 100 CPM,Eplp,0,0,0,0
+at least 100 CPM,Epra,0,0,1,0
+at least 100 CPM,Eprp,0,0,0,0
+at least 100 CPM,MSaaaa,0,0,0,0
+at least 100 CPM,MSaaap,0,0,0,0
+at least 100 CPM,MSaapa,0,0,0,0
+at least 100 CPM,MSaapp,0,0,0,2
+at least 100 CPM,MSapaa,0,0,1,1
+at least 100 CPM,MSapap,0,1,0,3
+at least 100 CPM,MSappa,0,0,1,1
+at least 100 CPM,MSappp,0,1,0,4
+at least 100 CPM,MSpaaa,0,0,0,0
+at least 100 CPM,MSpaap,0,0,0,0
+at least 100 CPM,MSpapa,0,0,0,0
+at least 100 CPM,MSpapp,0,0,0,4
+at least 100 CPM,MSppaa,0,0,1,1
+at least 100 CPM,MSppap,0,1,0,3
+at least 100 CPM,MSpppa,0,0,1,1
+at least 100 CPM,MSpppp,0,1,0,4

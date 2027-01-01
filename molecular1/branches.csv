@@ -1,0 +1,33 @@
+file,strain,assay,level,rule,primary,ancestor,branch,muscle_branch,endpoints,positive,gains,founders,cells
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Caa,Caaa,0,4,0,0,1,Caaaaa Caaaap Caaapa Caaapp
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Caa,Caap,0,2,0,0,1,Caapa Caapp
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cap,Capa,1,2,2,2,1,Capaa Capap
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cap,Capp,1,2,2,2,1,Cappa Cappp
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cpa,Cpaa,0,4,0,0,2,Cpaaaa Cpaaap Cpaapa Cpaapp
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cpa,Cpap,0,4,0,0,1,Cpapaa Cpapap Cpappd Cpappv
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cpp,Cppa,1,2,2,2,1,Cppaa Cppap
+CD20070111_hlh1_4.csv,RW10097,promoter,300,primary,1,Cpp,Cppp,1,2,2,2,1,Cpppa Cpppp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Caa,Caaa,0,4,0,0,1,Caaaaa Caaaap Caaapa Caaapp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Caa,Caap,0,2,0,0,1,Caapa Caapp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cap,Capa,1,2,2,2,1,Capaa Capap
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cap,Capp,1,2,2,2,1,Cappa Cappp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cpa,Cpaa,0,4,0,0,1,Cpaaaa Cpaaap Cpaapa Cpaapp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cpa,Cpap,0,2,0,0,1,Cpapa Cpapp
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cpp,Cppa,1,2,2,2,1,Cppaa Cppap
+CD20070313_rw10026_hlh1_8.csv,RW10112,promoter,300,primary,1,Cpp,Cppp,1,2,2,2,1,Cpppa Cpppp
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Caa,Caaa,0,4,0,0,1,Caaaaa Caaaap Caaapa Caaapp
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Caa,Caap,0,3,0,0,1,Caapa Caappd Caappv
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cap,Capa,1,2,2,2,1,Capaa Capap
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cap,Capp,1,2,2,2,1,Cappa Cappp
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cpa,Cpaa,0,4,0,0,1,Cpaaaa Cpaaap Cpaapa Cpaapp
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cpa,Cpap,0,2,0,0,1,Cpapa Cpapp
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cpp,Cppa,1,2,2,2,1,Cppaa Cppap
+CD20070904_hlh-1_4.csv,RW10097,promoter,300,primary,1,Cpp,Cppp,1,2,2,2,1,Cpppa Cpppp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Caa,Caaa,0,4,0,0,1,Caaaaa Caaaap Caaapa Caaapp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Caa,Caap,0,3,0,0,1,Caapa Caappd Caappv
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cap,Capa,1,4,4,4,1,Capaaa Capaap Capapa Capapp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cap,Capp,1,4,4,4,1,Cappaa Cappap Capppa Capppp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cpa,Cpaa,0,4,0,0,1,Cpaaaa Cpaaap Cpaapa Cpaapp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cpa,Cpap,0,4,0,0,1,Cpapaa Cpapap Cpappd Cpappv
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cpp,Cppa,1,4,4,4,1,Cppaaa Cppaap Cppapa Cppapp
+HLH-1_RW10481.csv,RW10481,protein,450,adjusted,1,Cpp,Cppp,1,4,4,4,1,Cpppaa Cpppap Cppppa Cppppp

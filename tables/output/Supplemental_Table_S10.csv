@@ -1,0 +1,5 @@
+study,arm,founders,endpoints,sizes,occupied,families,recorded,family_minimum,recorded_families
+ES cells,RA,70,1270,0,32,164,383,32,33
+ES cells,SerumLIF,52,843,0,11,25,97,11,18
+ES cells,Meso,96,1838,131,138,258,322,48,49
+HCT116,cisplatin,277,171,49,62,72,153,62,111

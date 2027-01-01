@@ -1,0 +1,7 @@
+gene,layer,founders,endpoints,founder_labels,endpoint_labels,positive_founders,positive_endpoints,certified,recorded,positive_from_positive
+ZTF-6,protein,90,291,49,171,0,280,280,280,0
+ZTF-6,RNA,90,291,49,171,84,268,0,0,268
+HLH-2,protein,90,291,49,171,40,147,26,48,99
+HLH-2,RNA,90,291,49,171,83,229,0,5,224
+EGL-18,protein,90,291,49,171,84,264,0,0,264
+EGL-18,RNA,90,291,49,171,43,165,32,60,105

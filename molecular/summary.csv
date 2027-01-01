@@ -1,0 +1,7 @@
+rule,profiles,genes,gains,covered_gains,margins,branch_margins,paired,branch_paired,linked,margins_nonzero,branch_nonzero,branch_genes
+detected 10%,96,89,5120,4775,1575,2397,1668,2499,3711,13,31,29
+detected 5%,96,89,5120,4775,1699,2536,1772,2642,3895,14,35,33
+detected 20%,96,89,5120,4775,1138,1971,1291,2064,3161,10,28,26
+at least 25 CPM,96,89,5120,4775,1623,2495,1699,2597,3844,13,33,31
+at least 50 CPM,96,89,5120,4775,1340,2246,1473,2346,3483,12,29,27
+at least 100 CPM,96,89,5120,4775,987,1837,1169,1906,2964,9,22,20

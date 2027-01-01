@@ -1,0 +1,515 @@
+label,cells,library,matches,literal,branch
+28_cell_or_earlier,24,199624,,False,
+ABalaaaa,38,99398,ABalaaaa,True,ABal
+ABalaaaal,39,78237,ABalaaaal,True,ABal
+ABalaaaala/ABalaapaaa,96,133389,ABalaaaala ABalaapaaa,False,ABal
+ABalaaaalal/ABalaapaaar,34,30079,ABalaaaalal ABalaapaaar,False,ABal
+ABalaaaalp/ABalaapaap,111,166077,ABalaaaalp ABalaapaap,False,ABal
+ABalaaaar,40,87537,ABalaaaar,True,ABal
+ABalaaaarx,124,204734,ABalaaaarl ABalaaaarr,False,ABal
+ABalaaaarxp/ABalapppaap/ABplpappaaa,242,247027,ABalaaaarlp ABalaaaarrp ABalapppaap ABplpappaaa,False,
+ABalaaap,30,87982,ABalaaap,True,ABal
+ABalaaapal/ABalaaappr,146,250576,ABalaaapal ABalaaappr,False,ABal
+ABalaaapalr/ABalaaapprl,55,46773,ABalaaapalr ABalaaapprl,False,ABal
+ABalaaapar/ABalaaappl,145,263683,ABalaaapar ABalaaappl,False,ABal
+ABalaaapx,44,94633,ABalaaapa ABalaaapp,False,ABal
+ABalaapa,28,55130,ABalaapa,True,ABal
+ABalaapaa,71,146332,ABalaapaa,True,ABal
+ABalaapap/ABalppaap,154,298661,ABalaapap ABalppaap,False,ABal
+ABalaapapp/ABalppaapp,59,99785,ABalaapapp ABalppaapp,False,ABal
+ABalaapp,24,71909,ABalaapp,True,ABal
+ABalaappa/ABalppaaa,106,211579,ABalaappa ABalppaaa,False,ABal
+ABalaappap/ABalppaaap,119,277153,ABalaappap ABalppaaap,False,ABal
+ABalaappapa/ABalppaaapa,197,207605,ABalaappapa ABalppaaapa,False,ABal
+ABalaappp/ABalapaap,83,200466,ABalaappp ABalapaap,False,ABal
+ABalaapppa/ABalapaapa,162,248557,ABalaapppa ABalapaapa,False,ABal
+ABalaapppaa/ABalapaapaa,125,121953,ABalaapppaa ABalapaapaa,False,ABal
+ABalaapppp/ABalapaapp,100,206356,ABalaapppp ABalapaapp,False,ABal
+ABalaax,5,32443,ABalaaa ABalaap,False,ABal
+ABalaax/ABalapxa,15,72202,ABalaaa ABalaap ABalapaa ABalappa,False,ABal
+ABalapaa,23,62113,ABalapaa,True,ABal
+ABalapaaa,33,82535,ABalapaaa,True,ABal
+ABalapaaa/ABalappap,32,90071,ABalapaaa ABalappap,False,ABal
+ABalapaaaa/ABalappapa,189,273168,ABalapaaaa ABalappapa,False,ABal
+ABalapaaaaa/ABalappapaa,43,33451,ABalapaaaaa ABalappapaa,False,ABal
+ABalapaaap/ABalappapp,104,175412,ABalapaaap ABalappapp,False,ABal
+ABalapaaapa/ABalappappa,223,263170,ABalapaaapa ABalappappa,False,ABal
+ABalapapa,20,45533,ABalapapa,True,ABal
+ABalappa,13,22328,ABalappa,True,ABal
+ABalappaa,29,55791,ABalappaa,True,ABal
+ABalappaap,110,178393,ABalappaap,True,ABal
+ABalappaapa,36,40864,ABalappaapa,True,ABal
+ABalappap,41,93752,ABalappap,True,ABal
+ABalapppa,27,73812,ABalapppa,True,ABal
+ABalapppaa,108,178924,ABalapppaa,True,ABal
+ABalapppaaa,36,38638,ABalapppaaa,True,ABal
+ABalapx,12,74745,ABalapa ABalapp,False,ABal
+ABalapxp,44,161406,ABalapap ABalappp,False,ABal
+ABalapxpa,18,34850,ABalapapa ABalapppa,False,ABal
+ABalapxpap,42,88439,ABalapapap ABalapppap,False,ABal
+ABalapxpap/ABpxpaaapp,105,144487,ABalapapap ABalapppap ABplpaaapp ABprpaaapp,False,
+ABalapxpapa/ABpxpaaappa,353,508667,ABalapapapa ABalapppapa ABplpaaappa ABprpaaappa,False,
+ABalapxpapaa/ABpxpaaappaa,115,97440,ABalapppapaa ABplpaaappaa ABprpaaappaa,False,
+ABalapxpp,43,108872,ABalapapp ABalapppp,False,ABal
+ABalapxppa,106,204699,ABalapappa ABalappppa,False,ABal
+ABalapxppa/ABalaapppp/ABalapaapp/ABalppappp/ABarappppp,96,128599,ABalaapppp ABalapaapp ABalapappa ABalappppa ABalppappp ABarappppp,False,
+ABalapxppaa/ABalaappppa/ABalapaappa/ABalppapppa/ABarapppppa,226,307682,ABalaappppa ABalapaappa ABalapappaa ABalappppaa ABalppapppa ABarapppppa,False,
+ABalapxppaaa/ABalaappppaa/ABalapaappaa/ABalppapppaa/ABarapppppaa,118,96506,ABalaappppaa ABalapaappaa ABalapappaaa ABalppapppaa ABarapppppaa,False,
+ABalapxppap/ABalaappppp/ABalapaappp/ABalppapppp/ABarapppppp,278,323090,ABalaappppp ABalapaappp ABalapappap ABalappppap ABalppapppp ABarapppppp,False,
+ABalapxppp,103,155095,ABalapappp ABalappppp,False,ABal
+ABalapxpppa,42,29899,ABalapapppa ABalapppppa,False,ABal
+ABalapxpppp/ABalaapappp/ABalppaappp,244,225094,ABalaapappp ABalapapppp ABalapppppp ABalppaappp,False,ABal
+ABalpaaa/ABarapaa,22,36062,ABalpaaa ABarapaa,False,
+ABalpaaaa/ABarapaaa,49,104390,ABalpaaaa ABarapaaa,False,
+ABalpaaaaa/ABarapaaaa,107,197429,ABalpaaaaa ABarapaaaa,False,
+ABalpaaaap/ABarapaaap,104,142930,ABalpaaaap ABarapaaap,False,
+ABalpaaap/ABarapaap,47,88301,ABalpaaap ABarapaap,False,
+ABalpaaapa/ABarapaapa,86,113272,ABalpaaapa ABarapaapa,False,
+ABalpaaapp/ABarapaapp,50,68262,ABalpaaapp ABarapaapp,False,
+ABalpaap/ABaraaap,26,66347,ABalpaap ABaraaap,False,
+ABalpaapa/ABaraaapa,72,229378,ABalpaapa ABaraaapa,False,
+ABalpaapaa/ABaraaapaa,76,153437,ABalpaapaa ABaraaapaa,False,
+ABalpaapaaa/ABalpaappap/ABaraaapaaa/ABaraaappax/ABarapapapa,52,61936,ABalpaapaaa ABalpaappap ABaraaapaaa ABaraaappaa ABaraaappap ABarapapapa,False,
+ABalpaapap/ABaraaapap,71,211969,ABalpaapap ABaraaapap,False,
+ABalpaapapa/ABaraaapapa/ABalpappppa,167,577085,ABalpaapapa ABalpappppa ABaraaapapa,False,
+ABalpaapp/ABaraaapp,118,238420,ABalpaapp ABaraaapp,False,
+ABalpaappa/ABaraaappa,89,131773,ABalpaappa ABaraaappa,False,
+ABalpaappp,60,96639,ABalpaappp,True,ABal
+ABalpaapppx/ABalpapaaap/ABaraaapppp,170,343420,ABalpaapppa ABalpaapppp ABalpapaaap ABaraaapppp,False,
+ABalpapa/ABarappa,36,124088,ABalpapa ABarappa,False,
+ABalpapaa/ABarappaa,113,226149,ABalpapaa ABarappaa,False,
+ABalpapaaa,61,105440,ABalpapaaa,True,ABal
+ABalpapaap/ABarappaap,75,91120,ABalpapaap ABarappaap,False,
+ABalpapaapa/ABarappaapa,107,133953,ABalpapaapa ABarappaapa,False,
+ABalpapap/ABarappap,61,142869,ABalpapap ABarappap,False,
+ABalpapapa/ABarappapa,111,219654,ABalpapapa ABarappapa,False,
+ABalpapapaa/ABalppapaaa/ABalpppapad/ABarappapaa/ABarapppaaa/ABpraaaapad,92,97188,ABalpapapaa ABalppapaaa ABalpppapad ABarappapaa ABarapppaaa ABpraaaapad,False,
+ABalpapapapp/ABarappapapp/ABalpapappp/ABarappappp,126,103005,ABalpapapapp ABalpapappp ABarappapapp ABarappappp,False,
+ABalpapapp/ABarappapp,110,158985,ABalpapapp ABarappapp,False,
+ABalpapp/ABarapap,35,95380,ABalpapp ABarapap,False,
+ABalpappa/ABarapapa,53,134031,ABalpappa ABarapapa,False,
+ABalpappaa/ABarapapaa,211,326325,ABalpappaa ABarapapaa,False,
+ABalpappap,49,94088,ABalpappap,True,ABal
+ABalpappp/ABarapapp,39,125788,ABalpappp ABarapapp,False,
+ABalpapppa/ABarapappa,122,172770,ABalpapppa ABarapappa,False,
+ABalpapppp/ABarapappp,103,292081,ABalpapppp ABarapappp,False,
+ABalpax,21,134105,ABalpaa ABalpap,False,ABal
+ABalpax/ABaraax,10,47346,ABalpaa ABalpap ABaraaa ABaraap,False,
+ABalppa,17,83172,ABalppa,True,ABal
+ABalppaa,27,68575,ABalppaa,True,ABal
+ABalppap/ABarappp,66,220464,ABalppap ABarappp,False,
+ABalppapa/ABarapppa,87,194347,ABalppapa ABarapppa,False,
+ABalppapaa/ABarapppaa,150,224201,ABalppapaa ABarapppaa,False,
+ABalppapap/ABarapppap,106,153453,ABalppapap ABarapppap,False,
+ABalppapp/ABarapppp,44,92460,ABalppapp ABarapppp,False,
+ABalppappa/ABarappppa,147,235524,ABalppappa ABarappppa,False,
+ABalppappaa/ABarappppaa/ABpxpapaaaa,196,165666,ABalppappaa ABarappppaa ABplpapaaaa ABprpapaaaa,False,
+ABalppappap/ABarappppap,153,155462,ABalppappap ABarappppap,False,
+ABalppappp/ABarappppp,100,177398,ABalppappp ABarappppp,False,
+ABalppp/ABpraaa,31,128145,ABalppp ABpraaa,False,
+ABalpppa/ABpraaaa,46,127847,ABalpppa ABpraaaa,False,
+ABalpppaa/ABpraaaaa,98,208061,ABalpppaa ABpraaaaa,False,
+ABalpppaaa/ABpraaaaaa,135,218398,ABalpppaaa ABpraaaaaa,False,
+ABalpppaaaa/ABpraaaaaaa,127,114910,ABalpppaaaa ABpraaaaaaa,False,
+ABalpppaap/ABpraaaaap,122,158108,ABalpppaap ABpraaaaap,False,
+ABalpppap/ABpraaaap,86,224035,ABalpppap ABpraaaap,False,
+ABalpppapa/ABpraaaapa,185,297146,ABalpppapa ABpraaaapa,False,
+ABalpppapav/ABpraaaapav,157,191657,ABalpppapav ABpraaaapav,False,
+ABalpppapp/ABpraaaapp,115,190891,ABalpppapp ABpraaaapp,False,
+ABalpppappp/ABpraaaappp,150,243049,ABalpppappp ABpraaaappp,False,
+ABalpppapppa/ABpraaaapppa,124,145824,ABalpppapppa ABpraaaapppa,False,
+ABalpppp/ABpraaap,26,62259,ABalpppp ABpraaap,False,
+ABalppppa/ABpraaapa,56,119240,ABalppppa ABpraaapa,False,
+ABalppppaa/ABpraaapaa,189,392935,ABalppppaa ABpraaapaa,False,
+ABalppppaad/ABpraaapaad,259,410536,ABalppppaad ABpraaapaad,False,
+ABalppppap/ABpraaapap,143,243770,ABalppppap ABpraaapap,False,
+ABalppppapa/ABpraaapapa,208,287619,ABalppppapa ABpraaapapa,False,
+ABalppppapaa/ABpraaapapaa,60,56929,,False,
+ABalppppp/ABpraaapp,98,281874,ABalppppp ABpraaapp,False,
+ABalpppppa/ABpraaappa,143,235310,ABalpppppa ABpraaappa,False,
+ABalpppppaa/ABpraaappaa,89,104612,ABalpppppaa ABpraaappaa,False,
+ABalpppppap/ABpraaappap,150,144845,ABalpppppap ABpraaappap,False,
+ABalpppppp/ABpraaappp,98,296247,ABalpppppp ABpraaappp,False,
+ABalppppppa/ABpraaapppa,149,245187,ABalppppppa ABpraaapppa,False,
+ABalppppppaa/ABpraaapppaa,181,298242,ABalppppppaa ABpraaapppaa,False,
+ABalppppppp/ABpraaapppp,123,205345,ABalppppppp ABpraaapppp,False,
+ABalpppppppa/ABpraaappppa,199,293916,ABalpppppppa ABpraaappppa,False,
+ABalpppppppp/ABpraaappppp,83,86075,ABalpppppppp ABpraaappppp,False,
+ABaraaaa,41,117648,ABaraaaa,True,ABar
+ABaraaaaa,39,63300,ABaraaaaa,True,ABar
+ABaraaaaax,109,169450,ABaraaaaaa ABaraaaaap,False,ABar
+ABaraaaap,27,55696,ABaraaaap,True,ABar
+ABaraaaapa,57,93397,ABaraaaapa,True,ABar
+ABaraaappp,31,53119,ABaraaappp,True,ABar
+ABaraaapppa/ABalpaappaa,60,83297,ABalpaappaa ABaraaapppa,False,
+ABaraapaaa,42,62956,ABaraapaaa,True,ABar
+ABaraappaa,46,60584,ABaraappaa,True,ABar
+ABaraapx,24,83223,ABaraapa ABaraapp,False,ABar
+ABaraapxa,49,125859,ABaraapaa ABaraappa,False,ABar
+ABaraapxap,86,187647,ABaraapaap ABaraappap,False,ABar
+ABaraapxapp/ABarapapppa,190,396277,ABaraapaapp ABaraappapp ABarapapppa,False,ABar
+ABaraapxp,26,63908,ABaraapap ABaraappp,False,ABar
+ABaraapxpa,114,265410,ABaraapapa ABaraapppa,False,ABar
+ABaraapxpaa,70,87115,ABaraapapaa ABaraapppaa,False,ABar
+ABaraapxpp,92,128380,ABaraapapp ABaraapppp,False,ABar
+ABaraax,20,113820,ABaraaa ABaraap,False,ABar
+ABarapa,12,62392,ABarapa,True,ABar
+ABarapapap,57,95161,ABarapapap,True,ABar
+ABarapapapp,59,60210,ABarapapapp,True,ABar
+ABarappaaa,77,127961,ABarappaaa,True,ABar
+ABarpaa,8,57857,ABarpaa,True,ABar
+ABarpaaa,42,124498,ABarpaaa,True,ABar
+ABarpaaaa,41,91490,ABarpaaaa,True,ABar
+ABarpaaaaa,56,93773,ABarpaaaaa,True,ABar
+ABarpaaaap/ABarpaaapa,36,62562,ABarpaaaap ABarpaaapa,False,ABar
+ABarpaaaapp/ABarpaaapap/ABpxpaaapap,116,97737,ABarpaaaapp ABarpaaapap ABplpaaapap ABprpaaapap,False,
+ABarpaaap,60,105260,ABarpaaap,True,ABar
+ABarpaap,10,52120,ABarpaap,True,ABar
+ABarpaapaa,92,316700,ABarpaapaa,True,ABar
+ABarpaapap/ABarpaappx,81,440100,ABarpaapap ABarpaappa ABarpaappp,False,ABar
+ABarpaapx,43,172098,ABarpaapa ABarpaapp,False,ABar
+ABarpaapxx,119,413480,ABarpaapaa ABarpaapap ABarpaappa ABarpaappp,False,ABar
+ABarpap/ABplaaa,24,108665,ABarpap ABplaaa,False,
+ABarpapa/ABplaaaa,21,76209,ABarpapa ABplaaaa,False,
+ABarpapaa/ABplaaaaa,99,215439,ABarpapaa ABplaaaaa,False,
+ABarpapaaa/ABplaaaaaa,85,122236,ABarpapaaa ABplaaaaaa,False,
+ABarpapaap/ABplaaaaap,94,180755,ABarpapaap ABplaaaaap,False,
+ABarpapaapp/ABplaaaaapp,125,228810,ABarpapaapp ABplaaaaapp,False,
+ABarpapaappa/ABplaaaaappa/ABpxpaappppa,111,109594,ABarpapaappa ABplaaaaappa ABplpaappppa ABprpaappppa,False,
+ABarpapaappp/ABplaaaaappp,78,85531,ABarpapaappp ABplaaaaappp,False,
+ABarpapap/ABplaaaap,32,73973,ABarpapap ABplaaaap,False,
+ABarpapapx/ABplaaaapx,44,81741,ABarpapapa ABarpapapp ABplaaaapa ABplaaaapp,False,
+ABarpapp/ABplaaap,20,59543,ABarpapp ABplaaap,False,
+ABarpappa/ABplaaapa,61,156812,ABarpappa ABplaaapa,False,
+ABarpappaa/ABplaaapaa,23,14852,ABarpappaa ABplaaapaa,False,
+ABarpappap/ABplaaapap,85,197491,ABarpappap ABplaaapap,False,
+ABarpappp/ABplaaapp,51,167789,ABarpappp ABplaaapp,False,
+ABarpapppx/ABplaaappx,145,467654,ABarpapppa ABarpapppp ABplaaappa ABplaaappp,False,
+ABarppx,37,176825,ABarppa ABarppp,False,ABar
+ABarppxa,4,6227,ABarppaa ABarpppa,False,ABar
+ABarppxaa,47,121425,ABarppaaa ABarpppaa,False,ABar
+ABarppxaaa,54,45166,ABarppaaaa ABarpppaaa,False,ABar
+ABarppxaap,88,237381,ABarppaaap ABarpppaap,False,ABar
+ABarppxap,44,140657,ABarppaap ABarpppap,False,ABar
+ABarppxapa,98,405231,ABarppaapa ABarpppapa,False,ABar
+ABarppxapp,172,225478,ABarppaapp ABarpppapp,False,ABar
+ABarppxappx,34,32364,ABarppaappa ABarppaappp ABarpppappa ABarpppappp,False,ABar
+ABarppxp,22,103745,ABarppap ABarpppp,False,ABar
+ABarppxpa,32,129975,ABarppapa ABarppppa,False,ABar
+ABarppxpax,206,628011,ABarppapaa ABarppapap ABarppppaa ABarppppap,False,ABar
+ABarppxpp,71,261754,ABarppapp ABarppppp,False,ABar
+ABarppxppa,71,195204,ABarppappa ABarpppppa,False,ABar
+ABarppxppp,62,166799,ABarppappp ABarpppppp,False,ABar
+ABarpx,15,130093,ABarpa ABarpp,False,ABar
+ABaxx,27,270523,ABala ABalp ABara ABarp,False,
+ABplpapp,17,69313,ABplpapp,True,ABpl
+ABplpappa,29,96403,ABplpappa,True,ABpl
+ABplpappaa,47,181414,ABplpappaa,True,ABpl
+ABplpappaap,105,495384,ABplpappaap,True,ABpl
+ABplpappp,51,107859,ABplpappp,True,ABpl
+ABplpapppa,45,81937,ABplpapppa,True,ABpl
+ABplpapppax,39,51227,ABplpapppaa ABplpapppap,False,ABpl
+ABplpapppp,39,61362,ABplpapppp,True,ABpl
+ABplpappppa,16,18256,ABplpappppa,True,ABpl
+ABplpappppp,20,17646,ABplpappppp,True,ABpl
+ABplpappppp/ABpxppppaap,90,198999,ABplpappppp ABplppppaap ABprppppaap,False,
+ABplppppapx,46,72066,ABplppppapa ABplppppapp,False,ABpl
+ABprpapp,15,46943,ABprpapp,True,ABpr
+ABprpappa,55,132652,ABprpappa,True,ABpr
+ABprpappaa,51,92140,ABprpappaa,True,ABpr
+ABprpappaaa,30,36005,ABprpappaaa,True,ABpr
+ABprpappaap,69,75376,ABprpappaap,True,ABpr
+ABprpappap,57,106555,ABprpappap,True,ABpr
+ABprpappapa,43,38588,ABprpappapa,True,ABpr
+ABprpappp,42,104848,ABprpappp,True,ABpr
+ABprpapppa,60,112084,ABprpapppa,True,ABpr
+ABprpapppap,78,102054,ABprpapppap,True,ABpr
+ABprpapppp,37,62639,ABprpapppp,True,ABpr
+ABprpppaaaa,44,62325,ABprpppaaaa,True,ABpr
+ABprppppapa,35,44514,ABprppppapa,True,ABpr
+ABprppppapp,48,61793,ABprppppapp,True,ABpr
+ABpxaap,27,158744,ABplaap ABpraap,False,
+ABpxaapa,53,184914,ABplaapa ABpraapa,False,
+ABpxaapaa,99,202975,ABplaapaa ABpraapaa,False,
+ABpxaapaaa,185,290795,ABplaapaaa ABpraapaaa,False,
+ABpxaapaaaa,113,141441,ABplaapaaaa ABpraapaaaa,False,
+ABpxaapaaap/ABalaaapall/ABalaaapprr/ABalppapapp/ABarapppapp,131,120436,ABalaaapall ABalaaapprr ABalppapapp ABarapppapp ABplaapaaap ABpraapaaap,False,
+ABpxaapaap,169,345947,ABplaapaap ABpraapaap,False,
+ABpxaapaapa,79,66769,ABplaapaapa ABpraapaapa,False,
+ABpxaapaapp,218,373471,ABplaapaapp ABpraapaapp,False,
+ABpxaapap,75,184258,ABplaapap ABpraapap,False,
+ABpxaapapa,160,253253,ABplaapapa ABpraapapa,False,
+ABpxaapapaa,140,140739,ABplaapapaa ABpraapapaa,False,
+ABpxaapapap,51,49132,ABplaapapap ABpraapapap,False,
+ABpxaapapp,111,203081,ABplaapapp ABpraapapp,False,
+ABpxaapappa,66,60993,ABplaapappa ABpraapappa,False,
+ABpxaapappp,187,261228,ABplaapappp ABpraapappp,False,
+ABpxaapapppa,87,81464,ABplaapapppa ABpraapapppa,False,
+ABpxaapp,28,129578,ABplaapp ABpraapp,False,
+ABpxaappa,57,145085,ABplaappa ABpraappa,False,
+ABpxaappaa,132,251221,ABplaappaa ABpraappaa,False,
+ABpxaappap,154,429025,ABplaappap ABpraappap,False,
+ABpxaappp,38,160609,ABplaappp ABpraappp,False,
+ABpxaapppa,185,931530,ABplaapppa ABpraapppa,False,
+ABpxaapppp,202,964267,ABplaapppp ABpraapppp,False,
+ABpxapa,9,53851,ABplapa ABprapa,False,
+ABpxapaa,53,158167,ABplapaa ABprapaa,False,
+ABpxapaaa,86,233183,ABplapaaa ABprapaaa,False,
+ABpxapaaaa,123,189576,ABplapaaaa ABprapaaaa,False,
+ABpxapaaaap,109,159248,ABplapaaaap ABprapaaaap,False,
+ABpxapaaaapa,65,67078,ABplapaaaapa ABprapaaaapa,False,
+ABpxapaaap,121,202828,ABplapaaap ABprapaaap,False,
+ABpxapaaapa,237,320524,ABplapaaapa ABprapaaapa,False,
+ABpxapaaapad,18,15013,ABplapaaapad ABprapaaapad,False,
+ABpxapaaapav,21,17649,ABplapaaapav ABprapaaapav,False,
+ABpxapaap,46,86981,ABplapaap ABprapaap,False,
+ABpxapaapa,67,79842,ABplapaapa ABprapaapa,False,
+ABpxapaapp,86,177235,ABplapaapp ABprapaapp,False,
+ABpxapap,43,167063,ABplapap ABprapap,False,
+ABpxapapa,64,218059,ABplapapa ABprapapa,False,
+ABpxapapaa,127,334996,ABplapapaa ABprapapaa,False,
+ABpxapapap,73,245337,ABplapapap ABprapapap,False,
+ABpxapapp,25,60471,ABplapapp ABprapapp,False,
+ABpxapappa,169,457723,ABplapappa ABprapappa,False,
+ABpxapappp,270,471012,ABplapappp ABprapappp,False,
+ABpxapapppp,143,201135,ABplapapppp ABprapapppp,False,
+ABpxapp,10,51348,ABplapp ABprapp,False,
+ABpxappa,40,169183,ABplappa ABprappa,False,
+ABpxappaa,44,175088,ABplappaa ABprappaa,False,
+ABpxappaaa,99,304227,ABplappaaa ABprappaaa,False,
+ABpxappaap,94,285880,ABplappaap ABprappaap,False,
+ABpxappap,79,260151,ABplappap ABprappap,False,
+ABpxappapa,136,399769,ABplappapa ABprappapa,False,
+ABpxappapp,111,335890,ABplappapp ABprappapp,False,
+ABpxappp,49,177941,ABplappp ABprappp,False,
+ABpxapppa,156,308164,ABplapppa ABprapppa,False,
+ABpxapppaa,210,247224,ABplapppaa ABprapppaa,False,
+ABpxapppaaa,31,30220,ABplapppaaa ABprapppaaa,False,
+ABpxapppap,95,148083,ABplapppap ABprapppap,False,
+ABpxapppapp,117,171577,ABplapppapp ABprapppapp,False,
+ABpxapppappp,65,69568,ABplapppappp,False,ABpl
+ABpxapppp,30,55568,ABplapppp ABprapppp,False,
+ABpxappppa,74,137909,ABplappppa ABprappppa,False,
+ABpxappppp,151,323957,ABplappppp ABprappppp,False,
+ABpxax,17,119482,ABplaa ABplap ABpraa ABprap,False,
+ABpxp,12,125669,ABplp ABprp,False,
+ABpxpa,13,77580,ABplpa ABprpa,False,
+ABpxpaa,10,49017,ABplpaa ABprpaa,False,
+ABpxpaaa,42,128510,ABplpaaa ABprpaaa,False,
+ABpxpaaaa,62,153823,ABplpaaaa ABprpaaaa,False,
+ABpxpaaaaa,195,329612,ABplpaaaaa ABprpaaaaa,False,
+ABpxpaaaaap,180,190911,ABplpaaaaap ABprpaaaaap,False,
+ABpxpaaaap,176,318149,ABplpaaaap ABprpaaaap,False,
+ABpxpaaaapa,86,120929,ABplpaaaapa ABprpaaaapa,False,
+ABpxpaaap,50,120039,ABplpaaap ABprpaaap,False,
+ABpxpaaapa,115,154455,ABplpaaapa ABprpaaapa,False,
+ABpxpaaapp,207,366767,ABplpaaapp ABprpaaapp,False,
+ABpxpaap,37,99426,ABplpaap ABprpaap,False,
+ABpxpaapa,72,147152,ABplpaapa ABprpaapa,False,
+ABpxpaapaa,212,310663,ABplpaapaa ABprpaapaa,False,
+ABpxpaapaaa,125,129755,ABplpaapaaa ABprpaapaaa,False,
+ABpxpaapaap,115,99201,ABplpaapaap ABprpaapaap,False,
+ABpxpaapap,126,190408,ABplpaapap ABprpaapap,False,
+ABpxpaapapa,128,142236,ABplpaapapa ABprpaapapa,False,
+ABpxpaapp,45,95443,ABplpaapp ABprpaapp,False,
+ABpxpaappa,115,206084,ABplpaappa ABprpaappa,False,
+ABpxpaappaa,212,244641,ABplpaappaa ABprpaappaa,False,
+ABpxpaappap,32,26206,ABplpaappap ABprpaappap,False,
+ABpxpaappp,184,314960,ABplpaappp ABprpaappp,False,
+ABpxpaapppa,60,50006,ABplpaapppa ABprpaapppa,False,
+ABpxpap,9,48259,ABplpap ABprpap,False,
+ABpxpapa,31,106319,ABplpapa ABprpapa,False,
+ABpxpapaa,87,179969,ABplpapaa ABprpapaa,False,
+ABpxpapaaa,196,296319,ABplpapaaa ABprpapaaa,False,
+ABpxpapaaap,18,16316,ABplpapaaap ABprpapaaap,False,
+ABpxpapaap,152,236754,ABplpapaap ABprpapaap,False,
+ABpxpapaapa/ABpxpapappa,153,131794,ABplpapaapa ABplpapappa ABprpapaapa ABprpapappa,False,
+ABpxpapaapp/ABpxppaaaaa,116,89039,ABplpapaapp ABplppaaaaa ABprpapaapp ABprppaaaaa,False,
+ABpxpapap,67,157957,ABplpapap ABprpapap,False,
+ABpxpapapa,148,347741,ABplpapapa ABprpapapa,False,
+ABpxpapapaa,149,143159,ABplpapapaa ABprpapapaa,False,
+ABpxpapapap,132,134838,ABplpapapap ABprpapapap,False,
+ABpxpapapp,121,205336,ABplpapapp ABprpapapp,False,
+ABpxpp,9,60859,ABplpp ABprpp,False,
+ABpxppa,18,92349,ABplppa ABprppa,False,
+ABpxppaa,52,128558,ABplppaa ABprppaa,False,
+ABpxppaaa,118,231321,ABplppaaa ABprppaaa,False,
+ABpxppaaaa,134,243902,ABplppaaaa ABprppaaaa,False,
+ABpxppaaaap,223,320553,ABplppaaaap ABprppaaaap,False,
+ABpxppaaaapp,36,36028,ABplppaaaapp ABprppaaaapp,False,
+ABpxppaap,67,129645,ABplppaap ABprppaap,False,
+ABpxppaapa,133,225383,ABplppaapa ABprppaapa,False,
+ABpxppaapap,100,86316,ABplppaapap ABprppaapap,False,
+ABpxppaapp,156,261218,ABplppaapp ABprppaapp,False,
+ABpxppap,29,83698,ABplppap ABprppap,False,
+ABpxppapa,104,208964,ABplppapa ABprppapa,False,
+ABpxppapaa,234,383642,ABplppapaa ABprppapaa,False,
+ABpxppapap,145,210758,ABplppapap ABprppapap,False,
+ABpxppapp,70,172120,ABplppapp ABprppapp,False,
+ABpxppappa,173,258057,ABplppappa ABprppappa,False,
+ABpxppappp,220,331304,ABplppappp ABprppappp,False,
+ABpxppp,24,115446,ABplppp ABprppp,False,
+ABpxpppa,67,164888,ABplpppa ABprpppa,False,
+ABpxpppaa,47,110657,ABplpppaa ABprpppaa,False,
+ABpxpppaaa,176,274063,ABplpppaaa ABprpppaaa,False,
+ABpxpppaap,135,218915,ABplpppaap ABprpppaap,False,
+ABpxpppaapa,138,167251,ABplpppaapa ABprpppaapa,False,
+ABpxpppap,89,191912,ABplpppap ABprpppap,False,
+ABpxpppapa,136,329359,ABplpppapa ABprpppapa,False,
+ABpxpppp,32,109448,ABplpppp ABprpppp,False,
+ABpxppppa,65,154788,ABplppppa ABprppppa,False,
+ABpxppppaa,169,318244,ABplppppaa ABprppppaa,False,
+ABpxppppaaa,55,45528,ABplppppaaa ABprppppaaa,False,
+ABpxppppap,151,322252,ABplppppap ABprppppap,False,
+ABpxppppp,76,172155,ABplppppp ABprppppp,False,
+ABpxpppppa,102,196962,ABplpppppa ABprpppppa,False,
+ABpxpppppp,90,147493,ABplpppppp ABprpppppp,False,
+Caapa,96,209092,Caapa,True,C
+Caapaa,55,50061,Caapaa,True,C
+Caappv,14,13153,Caappv,True,C
+Cpapa,40,146894,Cpapa,True,C
+Cpapax,157,604772,Cpapaa Cpapap,False,C
+Cpappv,61,146995,Cpappv,True,C
+Cx,14,111232,Ca Cp,False,C
+Cxa,6,46770,Caa Cpa,False,C
+Cxaa,8,54252,Caaa Cpaa,False,C
+Cxaaax/Cxaapa,458,2530574,Caaaaa Caaaap Caaapa Cpaaaa Cpaaap Cpaapa,False,C
+Cxaapp,60,263229,Caaapp Cpaapp,False,C
+Cxaax,42,222124,Caaaa Caaap Cpaaa Cpaap,False,C
+Cxap,13,82330,Caap Cpap,False,C
+Cxapp,75,233383,Caapp Cpapp,False,C
+Cxappd,72,111502,Caappd Cpappd,False,C
+Cxp,16,100751,Cap Cpp,False,C
+Cxpa,37,155331,Capa Cppa,False,C
+Cxpaa,126,355032,Capaa Cppaa,False,C
+Cxpaaa,105,242817,Capaaa Cppaaa,False,C
+Cxpaaax,115,216344,Capaaaa Capaaap Cppaaaa Cppaaap,False,C
+Cxpaap,102,229325,Capaap Cppaap,False,C
+Cxpaapx,114,228339,Capaapa Capaapp Cppaapa Cppaapp,False,C
+Cxpap,153,387998,Capap Cppap,False,C
+Cxpapa,108,241338,Capapa Cppapa,False,C
+Cxpapax,92,124003,Capapaa Capapap Cppapaa Cppapap,False,C
+Cxpapp,101,206988,Capapp Cppapp,False,C
+Cxpappx,94,168265,Capappa Capappp Cppappa Cppappp,False,C
+Cxpp,47,169635,Capp Cppp,False,C
+Cxppa,109,346583,Cappa Cpppa,False,C
+Cxppaa,98,209719,Cappaa Cpppaa,False,C
+Cxppaax,116,223113,Cappaaa Cappaap Cpppaaa Cpppaap,False,C
+Cxppap,144,330867,Cappap Cpppap,False,C
+Cxppapx,105,261690,Cappapa Cappapp Cpppapa Cpppapp,False,C
+Cxppp,125,267034,Cappp Cpppp,False,C
+Cxpppa,139,281539,Capppa Cppppa,False,C
+Cxpppax,95,129793,Capppaa Capppap Cppppaa Cppppap,False,C
+Cxpppp,133,294000,Capppp Cppppp,False,C
+Cxppppx,154,240617,Cappppd Cappppv Cpppppd Cpppppv,False,C
+Dx,28,170737,Da Dp,False,D
+Dxa,53,196512,Daa Dpa,False,D
+Dxaap,74,111548,Daaap Dpaap,False,D
+Dxap,87,302451,Daap Dpap,False,D
+Dxapa,89,160958,Daapa Dpapa,False,D
+Dxapp,79,139613,Daapp Dpapp,False,D
+Dxapx,73,190002,Daapa Daapp Dpapa Dpapp,False,D
+Dxp,20,106410,Dap Dpp,False,D
+Dxpap,83,137783,Dapap Dppap,False,D
+Dxpp,152,614932,Dapp Dppp,False,D
+Dxppa,90,262169,Dappa Dpppa,False,D
+Dxppax,123,274343,Dappaa Dappap Dpppaa Dpppap,False,D
+Dxppp,111,245231,Dappp Dpppp,False,D
+Dxpppx,90,202999,Dapppa Dapppp Dppppa Dppppp,False,D
+Dxxa,227,705645,Daaa Dapa Dpaa Dppa,False,D
+Dxxaa,240,396577,Daaaa Dapaa Dpaaa Dppaa,False,D
+Dxxax,136,238606,Daaaa Daaap Dapaa Dapap Dpaaa Dpaap Dppaa Dppap,False,D
+Eaxaa,86,621535,Ealaa Earaa,False,E
+Eaxap/Eaxpa,77,562928,Ealap Ealpa Earap Earpa,False,E
+Eaxpp/Epxap,47,263985,Ealpp Earpp Eplap Eprap,False,E
+Epxaa,46,363502,Eplaa Epraa,False,E
+Epxpa,40,273333,Eplpa Eprpa,False,E
+Epxpp,54,407250,Eplpp Eprpp,False,E
+Exx,12,118567,Eal Ear Epl Epr,False,E
+Exxx,111,940787,Eala Ealp Eara Earp Epla Eplp Epra Eprp,False,E
+MSaaaaa,45,134536,MSaaaaa,True,MS
+MSaaaaaa,235,291847,MSaaaaaa,True,MS
+MSaaaaaax/MSxpaaaax,165,176862,MSaaaaaal MSaaaaaar MSapaaaad MSapaaaav MSppaaaad MSppaaaav,False,MS
+MSaaaaap,91,224286,MSaaaaap,True,MS
+MSaaaaapa,54,114399,MSaaaaapa,True,MS
+MSaaaap,73,178184,MSaaaap,True,MS
+MSaaaapa,68,127231,MSaaaapa,True,MS
+MSaaaapp,45,77690,MSaaaapp,True,MS
+MSaaaappp/MSxapaapp,243,416376,MSaaaappp MSaapaapp MSpapaapp,False,MS
+MSaaapaa,64,178704,MSaaapaa,True,MS
+MSaaapapp,29,39964,MSaaapapp,True,MS
+MSaaapp,84,128476,MSaaapp,True,MS
+MSaaappp,31,41861,MSaaappp,True,MS
+MSaappa,111,157957,MSaappa,True,MS
+MSapaap,90,166647,MSapaap,True,MS
+MSapaapp,203,412794,MSapaapp,True,MS
+MSappaaa,123,168437,MSappaaa,True,MS
+MSpaaaa,39,126652,MSpaaaa,True,MS
+MSpaaaaa,93,141970,MSpaaaaa,True,MS
+MSpaaaap,67,194550,MSpaaaap,True,MS
+MSpaaap,24,60186,MSpaaap,True,MS
+MSpaaapa,50,68987,MSpaaapa,True,MS
+MSpaaapp,58,189230,MSpaaapp,True,MS
+MSpaaappp/MSxapappa,143,250990,MSaapappa MSpaaappp MSpapappa,False,MS
+MSpaapaa,82,110858,MSpaapaa,True,MS
+MSpappa,74,130655,MSpappa,True,MS
+MSpappax,50,73515,MSpappaa MSpappap,False,MS
+MSppaap,97,136689,MSppaap,True,MS
+MSppaapp,13,15408,MSppaapp,True,MS
+MSpppaaa,144,188477,MSpppaaa,True,MS
+MSx,6,63508,MSa MSp,False,MS
+MSxa,6,33809,MSaa MSpa,False,MS
+MSxaa,17,78991,MSaaa MSpaa,False,MS
+MSxaaa,29,129555,MSaaaa MSpaaa,False,MS
+MSxaap,44,161056,MSaaap MSpaap,False,MS
+MSxaapa,82,266457,MSaaapa MSpaapa,False,MS
+MSxaapap,56,126682,MSaaapap MSpaapap,False,MS
+MSxaapapa/ABalpappapp,304,522069,ABalpappapp MSaaapapa MSpaapapa,False,
+MSxap,17,105922,MSaap MSpap,False,MS
+MSxapa,27,104435,MSaapa MSpapa,False,MS
+MSxapaa,126,396104,MSaapaa MSpapaa,False,MS
+MSxapaaa,123,374638,MSaapaaa MSpapaaa,False,MS
+MSxapaap,131,317714,MSaapaap MSpapaap,False,MS
+MSxapaapa,74,118683,MSaapaapa MSpapaapa,False,MS
+MSxapap,103,260431,MSaapap MSpapap,False,MS
+MSxapapa,119,165158,MSaapapa MSpapapa,False,MS
+MSxapapaa,74,91754,MSaapapaa MSpapapaa,False,MS
+MSxapapp,117,239779,MSaapapp MSpapapp,False,MS
+MSxapp,42,137429,MSaapp MSpapp,False,MS
+MSxappp,280,753978,MSaappp MSpappp,False,MS
+MSxapppa,111,254324,MSaapppa MSpapppa,False,MS
+MSxapppax,118,247651,MSaapppaa MSaapppap MSpapppaa MSpapppap,False,MS
+MSxapppp,147,270225,MSaapppp MSpapppp,False,MS
+MSxappppx,133,257067,MSaappppa MSaappppp MSpappppa MSpappppp,False,MS
+MSxp,14,97723,MSap MSpp,False,MS
+MSxpa,17,107113,MSapa MSppa,False,MS
+MSxpaa,57,169773,MSapaa MSppaa,False,MS
+MSxpaaa,154,321842,MSapaaa MSppaaa,False,MS
+MSxpaaaa,274,362195,MSapaaaa MSppaaaa,False,MS
+MSxpaaap,262,400379,MSapaaap MSppaaap,False,MS
+MSxpap,33,114590,MSapap MSppap,False,MS
+MSxpapa,161,354794,MSapapa MSppapa,False,MS
+MSxpapaa,621,907633,MSapapaa MSppapaa,False,MS
+MSxpapap,155,245148,MSapapap MSppapap,False,MS
+MSxpapp,199,428739,MSapapp MSppapp,False,MS
+MSxpappa,149,208069,MSapappa MSppappa,False,MS
+MSxpappp,110,159171,MSapappp MSppappp,False,MS
+MSxpp,18,84801,MSapp MSppp,False,MS
+MSxppa,63,180268,MSappa MSpppa,False,MS
+MSxppaa,201,417562,MSappaa MSpppaa,False,MS
+MSxppaaa,122,148739,MSappaaa MSpppaaa,False,MS
+MSxppaap,315,412247,MSappaap MSpppaap,False,MS
+MSxppap,215,358863,MSappap MSpppap,False,MS
+MSxppapp,99,178323,MSappapp MSpppapp,False,MS
+MSxppp,24,89399,MSappp MSpppp,False,MS
+MSxpppa,142,308141,MSapppa MSppppa,False,MS
+MSxpppaa,94,141265,MSapppaa MSppppaa,False,MS
+MSxpppap,98,133729,MSapppap MSppppap,False,MS
+MSxpppax,49,62776,MSapppaa MSapppap MSppppaa MSppppap,False,MS
+MSxpppp,268,581681,MSapppp MSppppp,False,MS
+MSxppppa,76,111601,MSappppa MSpppppa,False,MS
+MSxppppp,89,132203,MSappppp MSpppppp,False,MS
+MSxppppx,85,111185,MSappppa MSappppp MSpppppa MSpppppp,False,MS
+Z2/Z3:pseudotime_bin_1,97,702174,,False,
+Z2/Z3:pseudotime_bin_2,271,2447911,,False,
+Z2/Z3:pseudotime_bin_3,118,876259,,False,

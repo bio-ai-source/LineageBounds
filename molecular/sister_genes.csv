@@ -1,0 +1,1219 @@
+panel,subset,measure,gene,pairs,concordance,shuffle_mean
+positive founders,all,cpm,ALR-1,11,0.72727272727,0.52597402597
+positive founders,all,cpm,CEH-13,1,0,0.5
+positive founders,all,cpm,CEH-20,9,0.44444444444,0.48185941043
+positive founders,all,cpm,CEH-27,6,0.83333333333,0.50510204082
+positive founders,all,cpm,CEH-32,6,0.75,0.50170068027
+positive founders,all,cpm,CEH-36,5,0.6,0.53469387755
+positive founders,all,cpm,CEH-43,1,1,0.54081632653
+positive founders,all,cpm,CEH-74,9,0.33333333333,0.50340136054
+positive founders,all,cpm,CEH-83,3,0.33333333333,0.44217687075
+positive founders,all,cpm,CND-1,12,0.66666666667,0.49914965986
+positive founders,all,cpm,DPFF-1,4,0.5,0.50765306122
+positive founders,all,cpm,DVE-1,11,0.54545454545,0.52690166976
+positive founders,all,cpm,ELT-1,4,0.125,0.48724489796
+positive founders,all,cpm,ELT-2,2,0.75,0.52040816327
+positive founders,all,cpm,ELT-6,1,1,0.5306122449
+positive founders,all,cpm,EOR-1,1,1,0.47959183673
+positive founders,all,cpm,ETS-7,1,0,0.48979591837
+positive founders,all,cpm,F23B12.7,9,0.33333333333,0.49092970522
+positive founders,all,cpm,FKH-2,6,0.83333333333,0.52551020408
+positive founders,all,cpm,HLH-14,8,0.75,0.49617346939
+positive founders,all,cpm,HLH-2,6,0.5,0.46258503401
+positive founders,all,cpm,HLH-3,5,0.8,0.57346938776
+positive founders,all,cpm,HMBX-1,2,0.5,0.40816326531
+positive founders,all,cpm,HND-1,4,0.5,0.46683673469
+positive founders,all,cpm,IRX-1,8,0.875,0.47448979592
+positive founders,all,cpm,LAG-1,4,0.75,0.48724489796
+positive founders,all,cpm,LIM-7,5,0.4,0.51632653061
+positive founders,all,cpm,LIN-32,9,0.44444444444,0.53287981859
+positive founders,all,cpm,MLS-2,5,1,0.5693877551
+positive founders,all,cpm,NFI-1,4,0,0.48979591837
+positive founders,all,cpm,NGN-1,5,0.4,0.47755102041
+positive founders,all,cpm,NHR-102,3,0.66666666667,0.44897959184
+positive founders,all,cpm,NHR-12,4,0.375,0.48214285714
+positive founders,all,cpm,PAL-1,3,0.66666666667,0.45918367347
+positive founders,all,cpm,PHA-4,5,0.4,0.51428571429
+positive founders,all,cpm,REF-1,3,0.66666666667,0.5306122449
+positive founders,all,cpm,REF-2,11,0.63636363636,0.51669758813
+positive founders,all,cpm,SEM-2,12,0.625,0.51955782313
+positive founders,all,cpm,SPTF-1,9,1,0.51927437642
+positive founders,all,cpm,T07F8.4,1,0,0.59183673469
+positive founders,all,cpm,TBX-8,4,0.5,0.55612244898
+positive founders,all,cpm,TBX-9,3,1,0.57482993197
+positive founders,all,cpm,TLP-1,3,1,0.51700680272
+positive founders,all,cpm,UNC-120,4,0.25,0.52551020408
+positive founders,all,cpm,UNC-30,3,0.83333333333,0.47278911565
+positive founders,all,cpm,UNC-62,9,0.88888888889,0.4977324263
+positive founders,all,cpm,Y56A3A.28,6,0.33333333333,0.41496598639
+positive founders,all,cpm,ZIP-8,5,0.6,0.52244897959
+positive founders,all,cpm,ZTF-11,6,0.75,0.47789115646
+positive founders,all,rate,ALR-1,11,0.63636363636,0.52782931354
+positive founders,all,rate,CEH-13,1,0,0.54081632653
+positive founders,all,rate,CEH-20,9,0.44444444444,0.5
+positive founders,all,rate,CEH-27,6,0.66666666667,0.48469387755
+positive founders,all,rate,CEH-32,6,0.75,0.48469387755
+positive founders,all,rate,CEH-36,5,0.6,0.48979591837
+positive founders,all,rate,CEH-43,1,1,0.39795918367
+positive founders,all,rate,CEH-74,9,0.44444444444,0.52380952381
+positive founders,all,rate,CEH-83,3,0.66666666667,0.40816326531
+positive founders,all,rate,CND-1,12,0.75,0.52976190476
+positive founders,all,rate,DPFF-1,4,0.75,0.55357142857
+positive founders,all,rate,DVE-1,11,0.54545454545,0.56400742115
+positive founders,all,rate,ELT-1,4,0.125,0.47193877551
+positive founders,all,rate,ELT-2,2,0.75,0.42857142857
+positive founders,all,rate,ELT-6,1,1,0.4693877551
+positive founders,all,rate,EOR-1,1,1,0.52040816327
+positive founders,all,rate,ETS-7,1,0,0.5306122449
+positive founders,all,rate,F23B12.7,9,0.44444444444,0.50453514739
+positive founders,all,rate,FKH-2,6,0.83333333333,0.52551020408
+positive founders,all,rate,HLH-14,8,0.75,0.50637755102
+positive founders,all,rate,HLH-2,6,0.16666666667,0.45238095238
+positive founders,all,rate,HLH-3,5,0.8,0.58163265306
+positive founders,all,rate,HMBX-1,2,0.5,0.31632653061
+positive founders,all,rate,HND-1,4,0.5,0.50255102041
+positive founders,all,rate,IRX-1,8,0.875,0.48214285714
+positive founders,all,rate,LAG-1,4,0.75,0.50255102041
+positive founders,all,rate,LIM-7,5,0.4,0.52448979592
+positive founders,all,rate,LIN-32,9,0.33333333333,0.55555555556
+positive founders,all,rate,MLS-2,5,1,0.5693877551
+positive founders,all,rate,NFI-1,4,0,0.53571428571
+positive founders,all,rate,NGN-1,5,0.4,0.4612244898
+positive founders,all,rate,NHR-102,3,0.66666666667,0.48299319728
+positive founders,all,rate,NHR-12,4,0.375,0.49234693878
+positive founders,all,rate,PAL-1,3,0.66666666667,0.46598639456
+positive founders,all,rate,PHA-4,5,0.4,0.51836734694
+positive founders,all,rate,REF-1,3,0.66666666667,0.54421768707
+positive founders,all,rate,REF-2,11,0.72727272727,0.50742115028
+positive founders,all,rate,SEM-2,12,0.70833333333,0.4906462585
+positive founders,all,rate,SPTF-1,9,0.77777777778,0.50340136054
+positive founders,all,rate,T07F8.4,1,1,0.59183673469
+positive founders,all,rate,TBX-8,4,0.5,0.57653061224
+positive founders,all,rate,TBX-9,3,1,0.58843537415
+positive founders,all,rate,TLP-1,3,1,0.51700680272
+positive founders,all,rate,UNC-120,4,0.25,0.54591836735
+positive founders,all,rate,UNC-30,3,0.83333333333,0.46598639456
+positive founders,all,rate,UNC-62,9,1,0.51360544218
+positive founders,all,rate,Y56A3A.28,6,0.33333333333,0.45918367347
+positive founders,all,rate,ZIP-8,5,0.6,0.44489795918
+positive founders,all,rate,ZTF-11,6,0.75,0.48129251701
+positive founders,all,binary,ALR-1,11,0.63636363636,0.50649350649
+positive founders,all,binary,CEH-13,1,0.5,0.5
+positive founders,all,binary,CEH-20,9,0.5,0.49659863946
+positive founders,all,binary,CEH-27,6,0.66666666667,0.48469387755
+positive founders,all,binary,CEH-32,6,0.75,0.50340136054
+positive founders,all,binary,CEH-36,5,0.5,0.52040816327
+positive founders,all,binary,CEH-43,1,0.5,0.4693877551
+positive founders,all,binary,CEH-74,9,0.44444444444,0.51020408163
+positive founders,all,binary,CEH-83,3,0.5,0.45918367347
+positive founders,all,binary,CND-1,12,0.70833333333,0.50765306122
+positive founders,all,binary,DPFF-1,4,0.5,0.52551020408
+positive founders,all,binary,DVE-1,11,0.5,0.52875695733
+positive founders,all,binary,ELT-1,4,0.5,0.47704081633
+positive founders,all,binary,ELT-2,2,0.5,0.48469387755
+positive founders,all,binary,ELT-6,1,0.5,0.48979591837
+positive founders,all,binary,EOR-1,1,0.5,0.51020408163
+positive founders,all,binary,ETS-7,1,0.5,0.52040816327
+positive founders,all,binary,F23B12.7,9,0.44444444444,0.50340136054
+positive founders,all,binary,FKH-2,6,0.83333333333,0.51700680272
+positive founders,all,binary,HLH-14,8,0.625,0.51403061224
+positive founders,all,binary,HLH-2,6,0.5,0.48469387755
+positive founders,all,binary,HLH-3,5,0.5,0.5306122449
+positive founders,all,binary,HMBX-1,2,0.5,0.41836734694
+positive founders,all,binary,HND-1,4,0.75,0.49489795918
+positive founders,all,binary,IRX-1,8,0.625,0.48596938776
+positive founders,all,binary,LAG-1,4,0.75,0.50765306122
+positive founders,all,binary,LIM-7,5,0.6,0.49591836735
+positive founders,all,binary,LIN-32,9,0.38888888889,0.52721088435
+positive founders,all,binary,MLS-2,5,0.9,0.54285714286
+positive founders,all,binary,NFI-1,4,0.375,0.51785714286
+positive founders,all,binary,NGN-1,5,0.4,0.49387755102
+positive founders,all,binary,NHR-102,3,0.5,0.48299319728
+positive founders,all,binary,NHR-12,4,0.5,0.50255102041
+positive founders,all,binary,PAL-1,3,0.33333333333,0.48299319728
+positive founders,all,binary,PHA-4,5,0.6,0.52653061224
+positive founders,all,binary,REF-1,3,0.5,0.51020408163
+positive founders,all,binary,REF-2,11,0.59090909091,0.50649350649
+positive founders,all,binary,SEM-2,12,0.66666666667,0.50170068027
+positive founders,all,binary,SPTF-1,9,0.55555555556,0.5
+positive founders,all,binary,T07F8.4,1,0.5,0.51020408163
+positive founders,all,binary,TBX-8,4,0.75,0.52806122449
+positive founders,all,binary,TBX-9,3,0.83333333333,0.53741496599
+positive founders,all,binary,TLP-1,3,0.5,0.50340136054
+positive founders,all,binary,UNC-120,4,0.5,0.51785714286
+positive founders,all,binary,UNC-30,3,0.5,0.48299319728
+positive founders,all,binary,UNC-62,9,0.61111111111,0.49886621315
+positive founders,all,binary,Y56A3A.28,6,0.41666666667,0.48469387755
+positive founders,all,binary,ZIP-8,5,0.4,0.50612244898
+positive founders,all,binary,ZTF-11,6,0.5,0.49829931973
+positive founders,equal size,cpm,ALR-1,5,0.8,0.48611111111
+positive founders,equal size,cpm,CEH-20,3,0.66666666667,0.48611111111
+positive founders,equal size,cpm,CEH-27,3,1,0.51388888889
+positive founders,equal size,cpm,CEH-32,2,1,0.57638888889
+positive founders,equal size,cpm,CEH-36,1,0.5,0.625
+positive founders,equal size,cpm,CEH-74,4,0.25,0.49305555556
+positive founders,equal size,cpm,CEH-83,1,0,0.38888888889
+positive founders,equal size,cpm,CND-1,7,0.57142857143,0.52777777778
+positive founders,equal size,cpm,DVE-1,4,0.375,0.51388888889
+positive founders,equal size,cpm,ELT-1,2,0,0.53472222222
+positive founders,equal size,cpm,F23B12.7,2,0,0.50694444444
+positive founders,equal size,cpm,HLH-14,2,0.5,0.45833333333
+positive founders,equal size,cpm,HLH-2,4,0.25,0.43402777778
+positive founders,equal size,cpm,HLH-3,2,1,0.61111111111
+positive founders,equal size,cpm,HND-1,1,0,0.38888888889
+positive founders,equal size,cpm,IRX-1,4,1,0.51388888889
+positive founders,equal size,cpm,LAG-1,3,0.66666666667,0.50462962963
+positive founders,equal size,cpm,LIN-32,3,0.33333333333,0.43981481481
+positive founders,equal size,cpm,MLS-2,2,1,0.59027777778
+positive founders,equal size,cpm,NFI-1,3,0,0.46759259259
+positive founders,equal size,cpm,NHR-102,1,1,0.59722222222
+positive founders,equal size,cpm,NHR-12,1,1,0.54166666667
+positive founders,equal size,cpm,PAL-1,2,0.5,0.46527777778
+positive founders,equal size,cpm,PHA-4,3,0.33333333333,0.55092592593
+positive founders,equal size,cpm,REF-1,1,0.5,0.45833333333
+positive founders,equal size,cpm,REF-2,7,0.71428571429,0.48015873016
+positive founders,equal size,cpm,SEM-2,3,0.66666666667,0.51851851852
+positive founders,equal size,cpm,SPTF-1,3,1,0.48611111111
+positive founders,equal size,cpm,TBX-8,3,0.66666666667,0.58796296296
+positive founders,equal size,cpm,TBX-9,2,1,0.58333333333
+positive founders,equal size,cpm,TLP-1,1,1,0.45833333333
+positive founders,equal size,cpm,UNC-30,3,0.83333333333,0.51388888889
+positive founders,equal size,cpm,UNC-62,5,1,0.5
+positive founders,equal size,cpm,Y56A3A.28,3,0.66666666667,0.5
+positive founders,equal size,cpm,ZIP-8,2,0.5,0.58333333333
+positive founders,equal size,cpm,ZTF-11,4,0.75,0.47916666667
+positive founders,equal size,rate,ALR-1,5,0.6,0.43055555556
+positive founders,equal size,rate,CEH-20,3,0.66666666667,0.54166666667
+positive founders,equal size,rate,CEH-27,3,0.66666666667,0.45833333333
+positive founders,equal size,rate,CEH-32,2,1,0.49305555556
+positive founders,equal size,rate,CEH-36,1,0.5,0.51388888889
+positive founders,equal size,rate,CEH-74,4,0.25,0.51388888889
+positive founders,equal size,rate,CEH-83,1,1,0.38888888889
+positive founders,equal size,rate,CND-1,7,0.71428571429,0.57142857143
+positive founders,equal size,rate,DVE-1,4,0.375,0.56944444444
+positive founders,equal size,rate,ELT-1,2,0,0.53472222222
+positive founders,equal size,rate,F23B12.7,2,0.5,0.57638888889
+positive founders,equal size,rate,HLH-14,2,0.5,0.43055555556
+positive founders,equal size,rate,HLH-2,4,0,0.42708333333
+positive founders,equal size,rate,HLH-3,2,1,0.63888888889
+positive founders,equal size,rate,HND-1,1,0,0.38888888889
+positive founders,equal size,rate,IRX-1,4,1,0.5
+positive founders,equal size,rate,LAG-1,3,0.66666666667,0.45833333333
+positive founders,equal size,rate,LIN-32,3,0.33333333333,0.46759259259
+positive founders,equal size,rate,MLS-2,2,1,0.54861111111
+positive founders,equal size,rate,NFI-1,3,0,0.53240740741
+positive founders,equal size,rate,NHR-102,1,1,0.65277777778
+positive founders,equal size,rate,NHR-12,1,1,0.51388888889
+positive founders,equal size,rate,PAL-1,2,0.5,0.45138888889
+positive founders,equal size,rate,PHA-4,3,0.33333333333,0.56944444444
+positive founders,equal size,rate,REF-1,1,0.5,0.48611111111
+positive founders,equal size,rate,REF-2,7,0.85714285714,0.44444444444
+positive founders,equal size,rate,SEM-2,3,0.66666666667,0.46296296296
+positive founders,equal size,rate,SPTF-1,3,0.66666666667,0.43055555556
+positive founders,equal size,rate,TBX-8,3,0.66666666667,0.64351851852
+positive founders,equal size,rate,TBX-9,2,1,0.63888888889
+positive founders,equal size,rate,TLP-1,1,1,0.48611111111
+positive founders,equal size,rate,UNC-30,3,0.83333333333,0.51388888889
+positive founders,equal size,rate,UNC-62,5,1,0.52222222222
+positive founders,equal size,rate,Y56A3A.28,3,0.66666666667,0.57407407407
+positive founders,equal size,rate,ZIP-8,2,0.5,0.48611111111
+positive founders,equal size,rate,ZTF-11,4,0.75,0.51388888889
+positive founders,equal size,binary,ALR-1,5,0.7,0.46111111111
+positive founders,equal size,binary,CEH-20,3,0.5,0.49537037037
+positive founders,equal size,binary,CEH-27,3,0.83333333333,0.4537037037
+positive founders,equal size,binary,CEH-32,2,1,0.52777777778
+positive founders,equal size,binary,CEH-36,1,0.5,0.58333333333
+positive founders,equal size,binary,CEH-74,4,0.25,0.52083333333
+positive founders,equal size,binary,CEH-83,1,0.5,0.47222222222
+positive founders,equal size,binary,CND-1,7,0.71428571429,0.51587301587
+positive founders,equal size,binary,DVE-1,4,0.5,0.52083333333
+positive founders,equal size,binary,ELT-1,2,0.5,0.47222222222
+positive founders,equal size,binary,F23B12.7,2,0.5,0.53472222222
+positive founders,equal size,binary,HLH-14,2,0.5,0.47916666667
+positive founders,equal size,binary,HLH-2,4,0.5,0.46875
+positive founders,equal size,binary,HLH-3,2,0.5,0.52083333333
+positive founders,equal size,binary,HND-1,1,0.5,0.47222222222
+positive founders,equal size,binary,IRX-1,4,0.75,0.47222222222
+positive founders,equal size,binary,LAG-1,3,0.66666666667,0.47685185185
+positive founders,equal size,binary,LIN-32,3,0.5,0.5
+positive founders,equal size,binary,MLS-2,2,1,0.5625
+positive founders,equal size,binary,NFI-1,3,0.33333333333,0.53703703704
+positive founders,equal size,binary,NHR-102,1,0.5,0.51388888889
+positive founders,equal size,binary,NHR-12,1,0.5,0.5
+positive founders,equal size,binary,PAL-1,2,0.25,0.48611111111
+positive founders,equal size,binary,PHA-4,3,0.66666666667,0.56944444444
+positive founders,equal size,binary,REF-1,1,0.5,0.5
+positive founders,equal size,binary,REF-2,7,0.71428571429,0.49603174603
+positive founders,equal size,binary,SEM-2,3,0.66666666667,0.51388888889
+positive founders,equal size,binary,SPTF-1,3,0.33333333333,0.47222222222
+positive founders,equal size,binary,TBX-8,3,0.83333333333,0.5462962963
+positive founders,equal size,binary,TBX-9,2,1,0.5625
+positive founders,equal size,binary,TLP-1,1,0.5,0.5
+positive founders,equal size,binary,UNC-30,3,0.5,0.49537037037
+positive founders,equal size,binary,UNC-62,5,0.5,0.51111111111
+positive founders,equal size,binary,Y56A3A.28,3,0.5,0.52777777778
+positive founders,equal size,binary,ZIP-8,2,0.25,0.52083333333
+positive founders,equal size,binary,ZTF-11,4,0.5,0.50347222222
+positive founders,exact names,cpm,CEH-20,1,0,0.36842105263
+positive founders,exact names,cpm,CEH-27,1,1,0.60526315789
+positive founders,exact names,cpm,CEH-32,1,1,0.63157894737
+positive founders,exact names,cpm,CEH-36,1,0.5,0.63157894737
+positive founders,exact names,cpm,CND-1,1,1,0.60526315789
+positive founders,exact names,cpm,DVE-1,1,0,0.36842105263
+positive founders,exact names,cpm,F23B12.7,1,0,0.71052631579
+positive founders,exact names,cpm,FKH-2,1,1,0.71052631579
+positive founders,exact names,cpm,HLH-14,1,1,0.71052631579
+positive founders,exact names,cpm,HLH-3,1,1,0.60526315789
+positive founders,exact names,cpm,IRX-1,1,1,0.36842105263
+positive founders,exact names,cpm,LAG-1,1,1,0.71052631579
+positive founders,exact names,cpm,LIN-32,2,0.5,0.55263157895
+positive founders,exact names,cpm,MLS-2,1,1,0.63157894737
+positive founders,exact names,cpm,PHA-4,1,0,0.63157894737
+positive founders,exact names,cpm,REF-2,1,1,0.63157894737
+positive founders,exact names,cpm,SEM-2,2,0.5,0.46052631579
+positive founders,exact names,cpm,UNC-62,1,1,0.36842105263
+positive founders,exact names,cpm,ZIP-8,1,1,0.63157894737
+positive founders,exact names,rate,CEH-20,1,0,0.36842105263
+positive founders,exact names,rate,CEH-27,1,1,0.60526315789
+positive founders,exact names,rate,CEH-32,1,1,0.63157894737
+positive founders,exact names,rate,CEH-36,1,0.5,0.63157894737
+positive founders,exact names,rate,CND-1,1,1,0.60526315789
+positive founders,exact names,rate,DVE-1,1,0,0.36842105263
+positive founders,exact names,rate,F23B12.7,1,1,0.81578947368
+positive founders,exact names,rate,FKH-2,1,1,0.81578947368
+positive founders,exact names,rate,HLH-14,1,1,0.81578947368
+positive founders,exact names,rate,HLH-3,1,1,0.60526315789
+positive founders,exact names,rate,IRX-1,1,1,0.36842105263
+positive founders,exact names,rate,LAG-1,1,1,0.81578947368
+positive founders,exact names,rate,LIN-32,2,0.5,0.60526315789
+positive founders,exact names,rate,MLS-2,1,1,0.63157894737
+positive founders,exact names,rate,PHA-4,1,0,0.63157894737
+positive founders,exact names,rate,REF-2,1,1,0.63157894737
+positive founders,exact names,rate,SEM-2,2,0.5,0.40789473684
+positive founders,exact names,rate,UNC-62,1,1,0.36842105263
+positive founders,exact names,rate,ZIP-8,1,1,0.63157894737
+positive founders,exact names,binary,CEH-20,1,0.5,0.36842105263
+positive founders,exact names,binary,CEH-27,1,1,0.55263157895
+positive founders,exact names,binary,CEH-32,1,1,0.63157894737
+positive founders,exact names,binary,CEH-36,1,0.5,0.63157894737
+positive founders,exact names,binary,CND-1,1,1,0.55263157895
+positive founders,exact names,binary,DVE-1,1,0.5,0.36842105263
+positive founders,exact names,binary,F23B12.7,1,0.5,0.60526315789
+positive founders,exact names,binary,FKH-2,1,1,0.60526315789
+positive founders,exact names,binary,HLH-14,1,1,0.60526315789
+positive founders,exact names,binary,HLH-3,1,0.5,0.55263157895
+positive founders,exact names,binary,IRX-1,1,1,0.36842105263
+positive founders,exact names,binary,LAG-1,1,1,0.60526315789
+positive founders,exact names,binary,LIN-32,2,0.25,0.52631578947
+positive founders,exact names,binary,MLS-2,1,1,0.63157894737
+positive founders,exact names,binary,PHA-4,1,0.5,0.63157894737
+positive founders,exact names,binary,REF-2,1,1,0.63157894737
+positive founders,exact names,binary,SEM-2,2,0.75,0.51315789474
+positive founders,exact names,binary,UNC-62,1,0.5,0.36842105263
+positive founders,exact names,binary,ZIP-8,1,0.5,0.63157894737
+all series,all,cpm,ALR-1,11,0.72727272727,0.52840909091
+all series,all,cpm,AST-1,7,0.42857142857,0.49702380952
+all series,all,cpm,ATF-7,13,0.46153846154,0.50427350427
+all series,all,cpm,BAZ-2,7,0.71428571429,0.47321428571
+all series,all,cpm,BED-3,2,0.5,0.51215277778
+all series,all,cpm,BLMP-1,6,0.41666666667,0.47337962963
+all series,all,cpm,C16A3.4,3,0.66666666667,0.44560185185
+all series,all,cpm,CEBP-1,9,0.38888888889,0.48456790123
+all series,all,cpm,CEH-10,2,0.75,0.53472222222
+all series,all,cpm,CEH-13,1,0,0.49652777778
+all series,all,cpm,CEH-14,1,0.5,0.47222222222
+all series,all,cpm,CEH-16,5,0.8,0.47847222222
+all series,all,cpm,CEH-17,2,0.5,0.55034722222
+all series,all,cpm,CEH-2,3,0.83333333333,0.5
+all series,all,cpm,CEH-20,10,0.4,0.47951388889
+all series,all,cpm,CEH-22,2,0.5,0.49826388889
+all series,all,cpm,CEH-27,6,0.83333333333,0.51909722222
+all series,all,cpm,CEH-30,9,0.77777777778,0.50385802469
+all series,all,cpm,CEH-31,4,0.79166666667,0.52835648148
+all series,all,cpm,CEH-32,6,0.75,0.5162037037
+all series,all,cpm,CEH-34,3,1,0.50694444444
+all series,all,cpm,CEH-36,5,0.6,0.51666666667
+all series,all,cpm,CEH-40,9,0.55555555556,0.46759259259
+all series,all,cpm,CEH-41,11,0.36363636364,0.47411616162
+all series,all,cpm,CEH-43,1,1,0.51388888889
+all series,all,cpm,CEH-44,4,0,0.51475694444
+all series,all,cpm,CEH-45,4,0.75,0.47482638889
+all series,all,cpm,CEH-48,9,0.5,0.49652777778
+all series,all,cpm,CEH-5,1,1,0.50694444444
+all series,all,cpm,CEH-6,4,0.5,0.48524305556
+all series,all,cpm,CEH-60,1,0,0.49652777778
+all series,all,cpm,CEH-74,9,0.33333333333,0.4799382716
+all series,all,cpm,CEH-8,1,1,0.57986111111
+all series,all,cpm,CEH-83,3,0.33333333333,0.51041666667
+all series,all,cpm,CES-2,13,0.42307692308,0.52617521368
+all series,all,cpm,CFI-1,2,0.5,0.56944444444
+all series,all,cpm,CND-1,12,0.66666666667,0.50665509259
+all series,all,cpm,COG-1,10,0.8,0.47916666667
+all series,all,cpm,CRH-2,2,1,0.49652777778
+all series,all,cpm,DAF-19,1,1,0.47222222222
+all series,all,cpm,DAF-8,2,0.5,0.43576388889
+all series,all,cpm,DMD-4,1,1,0.5
+all series,all,cpm,DMD-5,8,0.375,0.4921875
+all series,all,cpm,DPFF-1,4,0.5,0.484375
+all series,all,cpm,DSC-1,1,0.5,0.49652777778
+all series,all,cpm,DVE-1,11,0.54545454545,0.49558080808
+all series,all,cpm,EFL-3,5,0.6,0.53541666667
+all series,all,cpm,EGL-13,3,1,0.5775462963
+all series,all,cpm,EGL-38,1,0.5,0.48611111111
+all series,all,cpm,EGL-44,8,0.4375,0.50911458333
+all series,all,cpm,EGL-46,2,0.5,0.50868055556
+all series,all,cpm,EGL-5,1,0,0.5
+all series,all,cpm,ELT-1,4,0.125,0.48090277778
+all series,all,cpm,ELT-2,2,0.75,0.50868055556
+all series,all,cpm,ELT-3,1,1,0.46180555556
+all series,all,cpm,ELT-4,1,0.5,0.51388888889
+all series,all,cpm,ELT-6,1,1,0.5
+all series,all,cpm,EOR-1,1,1,0.5
+all series,all,cpm,ETS-7,1,0,0.52777777778
+all series,all,cpm,EYG-1,7,0.57142857143,0.50297619048
+all series,all,cpm,F23B12.7,9,0.33333333333,0.4637345679
+all series,all,cpm,FKH-10,1,0.5,0.64583333333
+all series,all,cpm,FKH-2,6,0.83333333333,0.51273148148
+all series,all,cpm,FKH-8,2,0,0.47048611111
+all series,all,cpm,FOS-1,3,0.33333333333,0.48148148148
+all series,all,cpm,GMEB-1,6,0.5,0.51967592593
+all series,all,cpm,HAM-2,6,0.41666666667,0.55787037037
+all series,all,cpm,HBL-1,11,0.54545454545,0.49747474747
+all series,all,cpm,HLH-1,1,1,0.5
+all series,all,cpm,HLH-14,8,0.75,0.49262152778
+all series,all,cpm,HLH-2,6,0.5,0.51331018519
+all series,all,cpm,HLH-3,5,0.8,0.54305555556
+all series,all,cpm,HLH-30,8,0.4375,0.52517361111
+all series,all,cpm,HLH-8,2,0.5,0.51215277778
+all series,all,cpm,HMBX-1,2,0.5,0.43402777778
+all series,all,cpm,HND-1,4,0.5,0.49479166667
+all series,all,cpm,IRX-1,8,0.875,0.47309027778
+all series,all,cpm,LAG-1,4,0.75,0.50520833333
+all series,all,cpm,LET-381,2,0.5,0.51215277778
+all series,all,cpm,LIM-4,1,0,0.42013888889
+all series,all,cpm,LIM-6,2,0.5,0.55034722222
+all series,all,cpm,LIM-7,5,0.4,0.50625
+all series,all,cpm,LIN-1,9,0.77777777778,0.51234567901
+all series,all,cpm,LIN-11,1,0,0.52777777778
+all series,all,cpm,LIN-22,2,0.5,0.47222222222
+all series,all,cpm,LIN-26,3,0.33333333333,0.50115740741
+all series,all,cpm,LIN-32,9,0.44444444444,0.5412808642
+all series,all,cpm,LIN-39,4,0.5,0.48611111111
+all series,all,cpm,M03D4.4,5,0.5,0.51805555556
+all series,all,cpm,MAB-9,1,0.5,0.48611111111
+all series,all,cpm,MBF-1,10,0.8,0.49965277778
+all series,all,cpm,MLS-2,5,1,0.54583333333
+all series,all,cpm,NFI-1,4,0,0.4921875
+all series,all,cpm,NGN-1,5,0.4,0.49583333333
+all series,all,cpm,NHR-102,3,0.66666666667,0.47453703704
+all series,all,cpm,NHR-12,4,0.375,0.48003472222
+all series,all,cpm,NHR-23,5,0.8,0.50069444444
+all series,all,cpm,NHR-25,8,0.5625,0.52213541667
+all series,all,cpm,NHR-35,1,1,0.5
+all series,all,cpm,NHR-67,7,0.71428571429,0.49553571429
+all series,all,cpm,NOB-1,2,1,0.51041666667
+all series,all,cpm,ODD-2,2,0.75,0.49826388889
+all series,all,cpm,PAG-3,4,0.5,0.41579861111
+all series,all,cpm,PAL-1,3,0.66666666667,0.47685185185
+all series,all,cpm,PAX-1,3,0.83333333333,0.54976851852
+all series,all,cpm,PHA-2,2,0.75,0.50173611111
+all series,all,cpm,PHA-4,5,0.4,0.50138888889
+all series,all,cpm,PHP-3,4,0.75,0.48697916667
+all series,all,cpm,PROS-1,5,0.2,0.52986111111
+all series,all,cpm,REF-1,3,0.66666666667,0.53009259259
+all series,all,cpm,REF-2,11,0.63636363636,0.52335858586
+all series,all,cpm,RNT-1,2,0.25,0.48263888889
+all series,all,cpm,SEM-2,15,0.7,0.51666666667
+all series,all,cpm,SEM-4,1,1,0.55208333333
+all series,all,cpm,SKN-1,7,0.14285714286,0.47073412698
+all series,all,cpm,SOX-2,8,0.8125,0.52039930556
+all series,all,cpm,SPTF-1,9,1,0.49768518519
+all series,all,cpm,T07F8.4,1,0,0.57986111111
+all series,all,cpm,TAB-1,6,0.66666666667,0.50173611111
+all series,all,cpm,TBX-2,9,0.77777777778,0.47916666667
+all series,all,cpm,TBX-7,7,0.78571428571,0.46775793651
+all series,all,cpm,TBX-8,4,0.5,0.49305555556
+all series,all,cpm,TBX-9,3,1,0.49189814815
+all series,all,cpm,TLP-1,3,1,0.50578703704
+all series,all,cpm,TTX-1,9,0.72222222222,0.50887345679
+all series,all,cpm,TTX-3,5,0.4,0.49861111111
+all series,all,cpm,UNC-120,4,0.25,0.52170138889
+all series,all,cpm,UNC-130,6,0.66666666667,0.49652777778
+all series,all,cpm,UNC-3,2,0.25,0.54513888889
+all series,all,cpm,UNC-30,3,0.83333333333,0.49768518519
+all series,all,cpm,UNC-39,5,1,0.43263888889
+all series,all,cpm,UNC-42,7,0.57142857143,0.4880952381
+all series,all,cpm,UNC-62,9,0.88888888889,0.47492283951
+all series,all,cpm,UNC-86,3,0.83333333333,0.50925925926
+all series,all,cpm,VAB-15,4,0.875,0.50434027778
+all series,all,cpm,VAB-3,3,0.66666666667,0.56365740741
+all series,all,cpm,Y48G1C.6,6,0.33333333333,0.4849537037
+all series,all,cpm,Y56A3A.28,6,0.33333333333,0.43923611111
+all series,all,cpm,Y73E7A.1,9,0.55555555556,0.48533950617
+all series,all,cpm,Y75B8A.6,8,0.5,0.49001736111
+all series,all,cpm,ZAG-1,9,0.5,0.48418209877
+all series,all,cpm,ZFH-2,4,0.25,0.48958333333
+all series,all,cpm,ZIP-8,5,0.6,0.51597222222
+all series,all,cpm,ZTF-11,6,0.75,0.50868055556
+all series,all,rate,ALR-1,11,0.63636363636,0.52525252525
+all series,all,rate,AST-1,7,0.71428571429,0.51984126984
+all series,all,rate,ATF-7,13,0.61538461538,0.53926282051
+all series,all,rate,BAZ-2,7,0.71428571429,0.52380952381
+all series,all,rate,BED-3,2,0.5,0.453125
+all series,all,rate,BLMP-1,6,0.41666666667,0.53298611111
+all series,all,rate,C16A3.4,3,0.66666666667,0.46180555556
+all series,all,rate,CEBP-1,9,0.38888888889,0.47492283951
+all series,all,rate,CEH-10,2,0.75,0.56597222222
+all series,all,rate,CEH-13,1,0,0.53125
+all series,all,rate,CEH-14,1,0.5,0.38888888889
+all series,all,rate,CEH-16,5,0.6,0.51875
+all series,all,rate,CEH-17,2,0.5,0.53993055556
+all series,all,rate,CEH-2,3,0.83333333333,0.5162037037
+all series,all,rate,CEH-20,10,0.5,0.50347222222
+all series,all,rate,CEH-22,2,0.5,0.52951388889
+all series,all,rate,CEH-27,6,0.66666666667,0.49305555556
+all series,all,rate,CEH-30,9,0.77777777778,0.46913580247
+all series,all,rate,CEH-31,4,0.79166666667,0.49334490741
+all series,all,rate,CEH-32,6,0.75,0.50520833333
+all series,all,rate,CEH-34,3,1,0.48611111111
+all series,all,rate,CEH-36,5,0.6,0.48194444444
+all series,all,rate,CEH-40,9,0.44444444444,0.48726851852
+all series,all,rate,CEH-41,11,0.36363636364,0.45328282828
+all series,all,rate,CEH-43,1,1,0.42361111111
+all series,all,rate,CEH-44,4,0,0.47916666667
+all series,all,rate,CEH-45,4,0.75,0.48958333333
+all series,all,rate,CEH-48,9,0.5,0.50771604938
+all series,all,rate,CEH-5,1,1,0.48958333333
+all series,all,rate,CEH-6,4,0.5,0.51649305556
+all series,all,rate,CEH-60,1,0,0.53125
+all series,all,rate,CEH-74,9,0.44444444444,0.50192901235
+all series,all,rate,CEH-8,1,1,0.57291666667
+all series,all,rate,CEH-83,3,0.66666666667,0.46527777778
+all series,all,rate,CES-2,13,0.34615384615,0.53071581197
+all series,all,rate,CFI-1,2,0.5,0.59548611111
+all series,all,rate,CND-1,12,0.75,0.52112268519
+all series,all,rate,COG-1,10,0.8,0.50625
+all series,all,rate,CRH-2,2,0.5,0.51909722222
+all series,all,rate,DAF-19,1,1,0.54166666667
+all series,all,rate,DAF-8,2,0.5,0.40451388889
+all series,all,rate,DMD-4,1,1,0.52777777778
+all series,all,rate,DMD-5,8,0.375,0.46484375
+all series,all,rate,DPFF-1,4,0.75,0.52951388889
+all series,all,rate,DSC-1,1,0.5,0.44791666667
+all series,all,rate,DVE-1,11,0.54545454545,0.53061868687
+all series,all,rate,EFL-3,5,0.4,0.50555555556
+all series,all,rate,EGL-13,3,1,0.60763888889
+all series,all,rate,EGL-38,1,0.5,0.57638888889
+all series,all,rate,EGL-44,8,0.4375,0.5078125
+all series,all,rate,EGL-46,2,0.5,0.46701388889
+all series,all,rate,EGL-5,1,0,0.54166666667
+all series,all,rate,ELT-1,4,0.125,0.47222222222
+all series,all,rate,ELT-2,2,0.75,0.44618055556
+all series,all,rate,ELT-3,1,1,0.48958333333
+all series,all,rate,ELT-4,1,0.5,0.42361111111
+all series,all,rate,ELT-6,1,1,0.42361111111
+all series,all,rate,EOR-1,1,1,0.52777777778
+all series,all,rate,ETS-7,1,0,0.53472222222
+all series,all,rate,EYG-1,7,0.57142857143,0.47916666667
+all series,all,rate,F23B12.7,9,0.44444444444,0.48070987654
+all series,all,rate,FKH-10,1,0.5,0.68055555556
+all series,all,rate,FKH-2,6,0.83333333333,0.50347222222
+all series,all,rate,FKH-8,2,0,0.42534722222
+all series,all,rate,FOS-1,3,0.33333333333,0.43981481481
+all series,all,rate,GMEB-1,6,0.83333333333,0.53761574074
+all series,all,rate,HAM-2,6,0.41666666667,0.60185185185
+all series,all,rate,HBL-1,11,0.54545454545,0.52367424242
+all series,all,rate,HLH-1,1,0,0.47222222222
+all series,all,rate,HLH-14,8,0.75,0.49175347222
+all series,all,rate,HLH-2,6,0.16666666667,0.47974537037
+all series,all,rate,HLH-3,5,0.8,0.54444444444
+all series,all,rate,HLH-30,8,0.4375,0.48307291667
+all series,all,rate,HLH-8,2,0.5,0.453125
+all series,all,rate,HMBX-1,2,0.5,0.36111111111
+all series,all,rate,HND-1,4,0.5,0.50694444444
+all series,all,rate,IRX-1,8,0.875,0.48177083333
+all series,all,rate,LAG-1,4,0.75,0.515625
+all series,all,rate,LET-381,2,0.5,0.49479166667
+all series,all,rate,LIM-4,1,0,0.42708333333
+all series,all,rate,LIM-6,2,0.5,0.53993055556
+all series,all,rate,LIM-7,5,0.4,0.52291666667
+all series,all,rate,LIN-1,9,0.77777777778,0.54050925926
+all series,all,rate,LIN-11,1,0,0.53472222222
+all series,all,rate,LIN-22,2,0.5,0.48958333333
+all series,all,rate,LIN-26,3,0.33333333333,0.48726851852
+all series,all,rate,LIN-32,9,0.33333333333,0.54668209877
+all series,all,rate,LIN-39,4,0.75,0.52604166667
+all series,all,rate,M03D4.4,5,0.5,0.54722222222
+all series,all,rate,MAB-9,1,0.5,0.57638888889
+all series,all,rate,MBF-1,10,0.8,0.50520833333
+all series,all,rate,MLS-2,5,1,0.54236111111
+all series,all,rate,NFI-1,4,0,0.51475694444
+all series,all,rate,NGN-1,5,0.4,0.47916666667
+all series,all,rate,NHR-102,3,0.66666666667,0.51157407407
+all series,all,rate,NHR-12,4,0.375,0.5078125
+all series,all,rate,NHR-23,5,0.8,0.51527777778
+all series,all,rate,NHR-25,8,0.5625,0.52560763889
+all series,all,rate,NHR-35,1,1,0.57638888889
+all series,all,rate,NHR-67,7,0.71428571429,0.47371031746
+all series,all,rate,NOB-1,2,1,0.55555555556
+all series,all,rate,ODD-2,2,0.75,0.46006944444
+all series,all,rate,PAG-3,4,0.5,0.42274305556
+all series,all,rate,PAL-1,3,0.66666666667,0.47685185185
+all series,all,rate,PAX-1,3,0.83333333333,0.58217592593
+all series,all,rate,PHA-2,2,0.75,0.49826388889
+all series,all,rate,PHA-4,5,0.4,0.50069444444
+all series,all,rate,PHP-3,4,0.75,0.49913194444
+all series,all,rate,PROS-1,5,0.2,0.54652777778
+all series,all,rate,REF-1,3,0.66666666667,0.51851851852
+all series,all,rate,REF-2,11,0.72727272727,0.50757575758
+all series,all,rate,RNT-1,2,0.25,0.54513888889
+all series,all,rate,SEM-2,15,0.76666666667,0.48611111111
+all series,all,rate,SEM-4,1,1,0.62152777778
+all series,all,rate,SKN-1,7,0,0.43055555556
+all series,all,rate,SOX-2,8,0.8125,0.50954861111
+all series,all,rate,SPTF-1,9,0.77777777778,0.49845679012
+all series,all,rate,T07F8.4,1,1,0.57291666667
+all series,all,rate,TAB-1,6,0.5,0.48090277778
+all series,all,rate,TBX-2,9,0.88888888889,0.49691358025
+all series,all,rate,TBX-7,7,0.78571428571,0.46279761905
+all series,all,rate,TBX-8,4,0.5,0.52430555556
+all series,all,rate,TBX-9,3,1,0.52199074074
+all series,all,rate,TLP-1,3,1,0.51041666667
+all series,all,rate,TTX-1,9,0.72222222222,0.49884259259
+all series,all,rate,TTX-3,5,0.4,0.48125
+all series,all,rate,UNC-120,4,0.25,0.53211805556
+all series,all,rate,UNC-130,6,0.66666666667,0.53587962963
+all series,all,rate,UNC-3,2,0.25,0.56597222222
+all series,all,rate,UNC-30,3,0.83333333333,0.46759259259
+all series,all,rate,UNC-39,5,1,0.40625
+all series,all,rate,UNC-42,7,0.57142857143,0.46031746032
+all series,all,rate,UNC-62,9,1,0.50308641975
+all series,all,rate,UNC-86,3,0.83333333333,0.46064814815
+all series,all,rate,VAB-15,4,0.875,0.48177083333
+all series,all,rate,VAB-3,3,0.66666666667,0.57060185185
+all series,all,rate,Y48G1C.6,6,0.33333333333,0.51041666667
+all series,all,rate,Y56A3A.28,6,0.33333333333,0.45891203704
+all series,all,rate,Y73E7A.1,9,0.55555555556,0.46026234568
+all series,all,rate,Y75B8A.6,8,0.5,0.50998263889
+all series,all,rate,ZAG-1,9,0.61111111111,0.47530864198
+all series,all,rate,ZFH-2,4,0.25,0.47569444444
+all series,all,rate,ZIP-8,5,0.6,0.46388888889
+all series,all,rate,ZTF-11,6,0.75,0.48668981481
+all series,all,binary,ALR-1,11,0.63636363636,0.51041666667
+all series,all,binary,AST-1,7,0.57142857143,0.51537698413
+all series,all,binary,ATF-7,13,0.5,0.51469017094
+all series,all,binary,BAZ-2,7,0.42857142857,0.50942460317
+all series,all,binary,BED-3,2,0.5,0.47569444444
+all series,all,binary,BLMP-1,6,0.5,0.50868055556
+all series,all,binary,C16A3.4,3,0.5,0.49189814815
+all series,all,binary,CEBP-1,9,0.5,0.49652777778
+all series,all,binary,CEH-10,2,0.75,0.52604166667
+all series,all,binary,CEH-13,1,0.5,0.50694444444
+all series,all,binary,CEH-14,1,0.5,0.46527777778
+all series,all,binary,CEH-16,5,0.4,0.51666666667
+all series,all,binary,CEH-17,2,0.5,0.50694444444
+all series,all,binary,CEH-2,3,0.5,0.51736111111
+all series,all,binary,CEH-20,10,0.5,0.49965277778
+all series,all,binary,CEH-22,2,0.5,0.515625
+all series,all,binary,CEH-27,6,0.66666666667,0.48900462963
+all series,all,binary,CEH-30,9,0.77777777778,0.48572530864
+all series,all,binary,CEH-31,4,0.54166666667,0.51273148148
+all series,all,binary,CEH-32,6,0.75,0.49884259259
+all series,all,binary,CEH-34,3,0.83333333333,0.48611111111
+all series,all,binary,CEH-36,5,0.5,0.50486111111
+all series,all,binary,CEH-40,9,0.44444444444,0.49729938272
+all series,all,binary,CEH-41,11,0.22727272727,0.48169191919
+all series,all,binary,CEH-43,1,0.5,0.46875
+all series,all,binary,CEH-44,4,0.25,0.48697916667
+all series,all,binary,CEH-45,4,0.75,0.50520833333
+all series,all,binary,CEH-48,9,0.5,0.51080246914
+all series,all,binary,CEH-5,1,0.5,0.51041666667
+all series,all,binary,CEH-6,4,0.5,0.51128472222
+all series,all,binary,CEH-60,1,0,0.50694444444
+all series,all,binary,CEH-74,9,0.44444444444,0.50270061728
+all series,all,binary,CEH-8,1,0.5,0.5
+all series,all,binary,CEH-83,3,0.5,0.48726851852
+all series,all,binary,CES-2,13,0.53846153846,0.51602564103
+all series,all,binary,CFI-1,2,0.5,0.50520833333
+all series,all,binary,CND-1,12,0.70833333333,0.51012731481
+all series,all,binary,COG-1,10,0.55,0.51006944444
+all series,all,binary,CRH-2,2,0.75,0.50694444444
+all series,all,binary,DAF-19,1,0.5,0.54513888889
+all series,all,binary,DAF-8,2,0.5,0.47048611111
+all series,all,binary,DMD-4,1,1,0.52430555556
+all series,all,binary,DMD-5,8,0.4375,0.49045138889
+all series,all,binary,DPFF-1,4,0.5,0.52256944444
+all series,all,binary,DSC-1,1,0.5,0.49652777778
+all series,all,binary,DVE-1,11,0.5,0.51483585859
+all series,all,binary,EFL-3,5,0.6,0.5125
+all series,all,binary,EGL-13,3,0.5,0.52199074074
+all series,all,binary,EGL-38,1,0.5,0.53125
+all series,all,binary,EGL-44,8,0.5,0.49435763889
+all series,all,binary,EGL-46,2,0.5,0.50173611111
+all series,all,binary,EGL-5,1,0.5,0.5
+all series,all,binary,ELT-1,4,0.5,0.48784722222
+all series,all,binary,ELT-2,2,0.5,0.48090277778
+all series,all,binary,ELT-3,1,0.5,0.49305555556
+all series,all,binary,ELT-4,1,0.5,0.46875
+all series,all,binary,ELT-6,1,0.5,0.47916666667
+all series,all,binary,EOR-1,1,0.5,0.52430555556
+all series,all,binary,ETS-7,1,0.5,0.51041666667
+all series,all,binary,EYG-1,7,0.5,0.50396825397
+all series,all,binary,F23B12.7,9,0.44444444444,0.49729938272
+all series,all,binary,FKH-10,1,0.5,0.52083333333
+all series,all,binary,FKH-2,6,0.83333333333,0.50405092593
+all series,all,binary,FKH-8,2,0.5,0.47395833333
+all series,all,binary,FOS-1,3,0.5,0.48032407407
+all series,all,binary,GMEB-1,6,0.66666666667,0.51157407407
+all series,all,binary,HAM-2,6,0.5,0.54166666667
+all series,all,binary,HBL-1,11,0.63636363636,0.50599747475
+all series,all,binary,HLH-1,1,0.5,0.47569444444
+all series,all,binary,HLH-14,8,0.625,0.50173611111
+all series,all,binary,HLH-2,6,0.5,0.49768518519
+all series,all,binary,HLH-3,5,0.5,0.51805555556
+all series,all,binary,HLH-30,8,0.5625,0.50086805556
+all series,all,binary,HLH-8,2,0.5,0.47569444444
+all series,all,binary,HMBX-1,2,0.5,0.44270833333
+all series,all,binary,HND-1,4,0.75,0.50260416667
+all series,all,binary,IRX-1,8,0.625,0.49565972222
+all series,all,binary,LAG-1,4,0.75,0.50868055556
+all series,all,binary,LET-381,2,0.5,0.48090277778
+all series,all,binary,LIM-4,1,0.5,0.5
+all series,all,binary,LIM-6,2,0.5,0.50694444444
+all series,all,binary,LIM-7,5,0.6,0.49375
+all series,all,binary,LIN-1,9,0.72222222222,0.51234567901
+all series,all,binary,LIN-11,1,0.5,0.51041666667
+all series,all,binary,LIN-22,2,0.5,0.484375
+all series,all,binary,LIN-26,3,0.5,0.4837962963
+all series,all,binary,LIN-32,9,0.38888888889,0.51890432099
+all series,all,binary,LIN-39,4,0.75,0.50086805556
+all series,all,binary,M03D4.4,5,0.5,0.52013888889
+all series,all,binary,MAB-9,1,0.5,0.53125
+all series,all,binary,MBF-1,10,0.55,0.50659722222
+all series,all,binary,MLS-2,5,0.9,0.52569444444
+all series,all,binary,NFI-1,4,0.375,0.51649305556
+all series,all,binary,NGN-1,5,0.4,0.50208333333
+all series,all,binary,NHR-102,3,0.5,0.50231481481
+all series,all,binary,NHR-12,4,0.5,0.5
+all series,all,binary,NHR-23,5,0.6,0.49027777778
+all series,all,binary,NHR-25,8,0.5,0.50607638889
+all series,all,binary,NHR-35,1,1,0.52083333333
+all series,all,binary,NHR-67,7,0.71428571429,0.48511904762
+all series,all,binary,NOB-1,2,0.75,0.52083333333
+all series,all,binary,ODD-2,2,0.5,0.48611111111
+all series,all,binary,PAG-3,4,0.5,0.48350694444
+all series,all,binary,PAL-1,3,0.33333333333,0.49884259259
+all series,all,binary,PAX-1,3,0.5,0.53703703704
+all series,all,binary,PHA-2,2,0.5,0.50868055556
+all series,all,binary,PHA-4,5,0.6,0.52083333333
+all series,all,binary,PHP-3,4,0.875,0.50520833333
+all series,all,binary,PROS-1,5,0.5,0.50347222222
+all series,all,binary,REF-1,3,0.5,0.50462962963
+all series,all,binary,REF-2,11,0.59090909091,0.50378787879
+all series,all,binary,RNT-1,2,0.5,0.50520833333
+all series,all,binary,SEM-2,15,0.73333333333,0.49490740741
+all series,all,binary,SEM-4,1,0.5,0.52777777778
+all series,all,binary,SKN-1,7,0.14285714286,0.4880952381
+all series,all,binary,SOX-2,8,0.75,0.51432291667
+all series,all,binary,SPTF-1,9,0.55555555556,0.49922839506
+all series,all,binary,T07F8.4,1,0.5,0.5
+all series,all,binary,TAB-1,6,0.58333333333,0.48611111111
+all series,all,binary,TBX-2,9,0.55555555556,0.50694444444
+all series,all,binary,TBX-7,7,0.71428571429,0.49503968254
+all series,all,binary,TBX-8,4,0.75,0.5078125
+all series,all,binary,TBX-9,3,0.83333333333,0.50810185185
+all series,all,binary,TLP-1,3,0.5,0.49652777778
+all series,all,binary,TTX-1,9,0.5,0.4949845679
+all series,all,binary,TTX-3,5,0.5,0.49513888889
+all series,all,binary,UNC-120,4,0.5,0.50520833333
+all series,all,binary,UNC-130,6,0.75,0.51273148148
+all series,all,binary,UNC-3,2,0.5,0.51736111111
+all series,all,binary,UNC-30,3,0.5,0.49421296296
+all series,all,binary,UNC-39,5,0.6,0.47430555556
+all series,all,binary,UNC-42,7,0.5,0.48363095238
+all series,all,binary,UNC-62,9,0.61111111111,0.49807098765
+all series,all,binary,UNC-86,3,0.5,0.48958333333
+all series,all,binary,VAB-15,4,0.875,0.50520833333
+all series,all,binary,VAB-3,3,0.66666666667,0.52777777778
+all series,all,binary,Y48G1C.6,6,0.5,0.50752314815
+all series,all,binary,Y56A3A.28,6,0.41666666667,0.49884259259
+all series,all,binary,Y73E7A.1,9,0.44444444444,0.47916666667
+all series,all,binary,Y75B8A.6,8,0.5,0.51302083333
+all series,all,binary,ZAG-1,9,0.5,0.5
+all series,all,binary,ZFH-2,4,0.375,0.48958333333
+all series,all,binary,ZIP-8,5,0.4,0.50277777778
+all series,all,binary,ZTF-11,6,0.5,0.50520833333
+all series,equal size,cpm,ALR-1,5,0.8,0.51509433962
+all series,equal size,cpm,AST-1,2,0.5,0.4929245283
+all series,equal size,cpm,ATF-7,2,0,0.48349056604
+all series,equal size,cpm,BAZ-2,2,1,0.48349056604
+all series,equal size,cpm,BED-3,2,0.5,0.51886792453
+all series,equal size,cpm,BLMP-1,2,0.5,0.42688679245
+all series,equal size,cpm,C16A3.4,1,1,0.45283018868
+all series,equal size,cpm,CEBP-1,5,0.4,0.47641509434
+all series,equal size,cpm,CEH-10,2,0.75,0.54716981132
+all series,equal size,cpm,CEH-16,2,0.75,0.45754716981
+all series,equal size,cpm,CEH-17,1,0.5,0.57075471698
+all series,equal size,cpm,CEH-20,5,0.8,0.46132075472
+all series,equal size,cpm,CEH-27,3,1,0.54402515723
+all series,equal size,cpm,CEH-30,2,1,0.51650943396
+all series,equal size,cpm,CEH-31,2,0.75,0.55424528302
+all series,equal size,cpm,CEH-32,2,1,0.53066037736
+all series,equal size,cpm,CEH-34,1,1,0.53773584906
+all series,equal size,cpm,CEH-36,1,0.5,0.60849056604
+all series,equal size,cpm,CEH-40,6,0.5,0.48349056604
+all series,equal size,cpm,CEH-41,3,0.33333333333,0.53144654088
+all series,equal size,cpm,CEH-44,2,0,0.55896226415
+all series,equal size,cpm,CEH-45,1,1,0.4858490566
+all series,equal size,cpm,CEH-48,1,0,0.44339622642
+all series,equal size,cpm,CEH-6,1,0,0.49056603774
+all series,equal size,cpm,CEH-74,4,0.25,0.46226415094
+all series,equal size,cpm,CEH-83,1,0,0.5
+all series,equal size,cpm,CES-2,2,0.5,0.53537735849
+all series,equal size,cpm,CND-1,7,0.57142857143,0.50943396226
+all series,equal size,cpm,COG-1,5,0.9,0.47075471698
+all series,equal size,cpm,DAF-19,1,1,0.46226415094
+all series,equal size,cpm,DMD-5,3,0.33333333333,0.50628930818
+all series,equal size,cpm,DSC-1,1,0.5,0.5
+all series,equal size,cpm,DVE-1,4,0.375,0.45990566038
+all series,equal size,cpm,EFL-3,4,0.5,0.53773584906
+all series,equal size,cpm,EGL-44,4,0.5,0.49056603774
+all series,equal size,cpm,EGL-5,1,0,0.4858490566
+all series,equal size,cpm,ELT-1,2,0,0.51650943396
+all series,equal size,cpm,ELT-3,1,1,0.50471698113
+all series,equal size,cpm,EYG-1,3,0.5,0.53301886792
+all series,equal size,cpm,F23B12.7,2,0,0.48820754717
+all series,equal size,cpm,FKH-8,1,0,0.50943396226
+all series,equal size,cpm,GMEB-1,4,0.75,0.54009433962
+all series,equal size,cpm,HAM-2,1,0,0.55660377358
+all series,equal size,cpm,HBL-1,4,0.625,0.45518867925
+all series,equal size,cpm,HLH-14,2,0.5,0.47405660377
+all series,equal size,cpm,HLH-2,4,0.25,0.50235849057
+all series,equal size,cpm,HLH-3,2,1,0.55424528302
+all series,equal size,cpm,HLH-30,5,0.2,0.52358490566
+all series,equal size,cpm,HLH-8,2,0.5,0.51886792453
+all series,equal size,cpm,HND-1,1,0,0.5
+all series,equal size,cpm,IRX-1,4,1,0.49056603774
+all series,equal size,cpm,LAG-1,3,0.66666666667,0.5141509434
+all series,equal size,cpm,LET-381,1,1,0.53773584906
+all series,equal size,cpm,LIN-1,2,1,0.46698113208
+all series,equal size,cpm,LIN-22,1,0.5,0.50471698113
+all series,equal size,cpm,LIN-26,1,0,0.52358490566
+all series,equal size,cpm,LIN-32,3,0.33333333333,0.5141509434
+all series,equal size,cpm,LIN-39,3,0.66666666667,0.48427672956
+all series,equal size,cpm,MAB-9,1,0.5,0.49056603774
+all series,equal size,cpm,MBF-1,1,0,0.5141509434
+all series,equal size,cpm,MLS-2,2,1,0.58254716981
+all series,equal size,cpm,NFI-1,3,0,0.48270440252
+all series,equal size,cpm,NHR-102,1,1,0.52358490566
+all series,equal size,cpm,NHR-12,1,1,0.50471698113
+all series,equal size,cpm,NHR-23,4,0.75,0.50943396226
+all series,equal size,cpm,NHR-25,4,0.5,0.52358490566
+all series,equal size,cpm,NHR-67,4,0.75,0.51297169811
+all series,equal size,cpm,NOB-1,2,1,0.47877358491
+all series,equal size,cpm,ODD-2,1,0.5,0.5
+all series,equal size,cpm,PAG-3,1,0.5,0.41509433962
+all series,equal size,cpm,PAL-1,2,0.5,0.50235849057
+all series,equal size,cpm,PAX-1,1,0.5,0.47641509434
+all series,equal size,cpm,PHA-4,3,0.33333333333,0.5393081761
+all series,equal size,cpm,PHP-3,3,1,0.49056603774
+all series,equal size,cpm,PROS-1,1,0,0.5
+all series,equal size,cpm,REF-1,1,0.5,0.49528301887
+all series,equal size,cpm,REF-2,7,0.71428571429,0.50741239892
+all series,equal size,cpm,RNT-1,2,0.25,0.45754716981
+all series,equal size,cpm,SEM-2,5,0.8,0.51509433962
+all series,equal size,cpm,SKN-1,2,0.5,0.57311320755
+all series,equal size,cpm,SOX-2,3,1,0.53301886792
+all series,equal size,cpm,SPTF-1,3,1,0.50157232704
+all series,equal size,cpm,TAB-1,3,0.66666666667,0.48270440252
+all series,equal size,cpm,TBX-2,2,1,0.50471698113
+all series,equal size,cpm,TBX-7,1,1,0.5
+all series,equal size,cpm,TBX-8,3,0.66666666667,0.49528301887
+all series,equal size,cpm,TBX-9,2,1,0.48113207547
+all series,equal size,cpm,TLP-1,1,1,0.49528301887
+all series,equal size,cpm,TTX-1,2,1,0.5070754717
+all series,equal size,cpm,TTX-3,3,0.33333333333,0.55974842767
+all series,equal size,cpm,UNC-130,2,1,0.44575471698
+all series,equal size,cpm,UNC-3,1,0,0.49528301887
+all series,equal size,cpm,UNC-30,3,0.83333333333,0.51257861635
+all series,equal size,cpm,UNC-42,2,0.5,0.54009433962
+all series,equal size,cpm,UNC-62,5,1,0.47169811321
+all series,equal size,cpm,UNC-86,1,1,0.53773584906
+all series,equal size,cpm,VAB-15,2,0.75,0.50471698113
+all series,equal size,cpm,VAB-3,1,0,0.53773584906
+all series,equal size,cpm,Y48G1C.6,3,0.5,0.5
+all series,equal size,cpm,Y56A3A.28,3,0.66666666667,0.4858490566
+all series,equal size,cpm,Y73E7A.1,5,0.6,0.47735849057
+all series,equal size,cpm,Y75B8A.6,3,0.5,0.51257861635
+all series,equal size,cpm,ZAG-1,4,0.375,0.48938679245
+all series,equal size,cpm,ZFH-2,1,0.5,0.47641509434
+all series,equal size,cpm,ZIP-8,2,0.5,0.56132075472
+all series,equal size,cpm,ZTF-11,4,0.75,0.51650943396
+all series,equal size,rate,ALR-1,5,0.6,0.47358490566
+all series,equal size,rate,AST-1,2,0,0.4929245283
+all series,equal size,rate,ATF-7,2,1,0.53066037736
+all series,equal size,rate,BAZ-2,2,0.5,0.54952830189
+all series,equal size,rate,BED-3,2,0.5,0.46226415094
+all series,equal size,rate,BLMP-1,2,0.5,0.52830188679
+all series,equal size,rate,C16A3.4,1,1,0.46226415094
+all series,equal size,rate,CEBP-1,5,0.4,0.47169811321
+all series,equal size,rate,CEH-10,2,0.75,0.58018867925
+all series,equal size,rate,CEH-16,2,0.25,0.52358490566
+all series,equal size,rate,CEH-17,1,0.5,0.58962264151
+all series,equal size,rate,CEH-20,5,0.6,0.49245283019
+all series,equal size,rate,CEH-27,3,0.66666666667,0.48113207547
+all series,equal size,rate,CEH-30,2,1,0.45047169811
+all series,equal size,rate,CEH-31,2,0.75,0.5141509434
+all series,equal size,rate,CEH-32,2,1,0.49528301887
+all series,equal size,rate,CEH-34,1,1,0.45283018868
+all series,equal size,rate,CEH-36,1,0.5,0.52830188679
+all series,equal size,rate,CEH-40,6,0.33333333333,0.49528301887
+all series,equal size,rate,CEH-41,3,0.33333333333,0.5
+all series,equal size,rate,CEH-44,2,0,0.48113207547
+all series,equal size,rate,CEH-45,1,1,0.57075471698
+all series,equal size,rate,CEH-48,1,0,0.43396226415
+all series,equal size,rate,CEH-6,1,0,0.58490566038
+all series,equal size,rate,CEH-74,4,0.25,0.49174528302
+all series,equal size,rate,CEH-83,1,1,0.47169811321
+all series,equal size,rate,CES-2,2,0.5,0.55660377358
+all series,equal size,rate,CND-1,7,0.71428571429,0.52830188679
+all series,equal size,rate,COG-1,5,0.9,0.52358490566
+all series,equal size,rate,DAF-19,1,1,0.54716981132
+all series,equal size,rate,DMD-5,3,0.33333333333,0.44025157233
+all series,equal size,rate,DSC-1,1,0.5,0.47169811321
+all series,equal size,rate,DVE-1,4,0.375,0.51297169811
+all series,equal size,rate,EFL-3,4,0.5,0.52004716981
+all series,equal size,rate,EGL-44,4,0.5,0.47523584906
+all series,equal size,rate,EGL-5,1,0,0.54245283019
+all series,equal size,rate,ELT-1,2,0,0.49764150943
+all series,equal size,rate,ELT-3,1,1,0.5141509434
+all series,equal size,rate,EYG-1,3,0.5,0.48742138365
+all series,equal size,rate,F23B12.7,2,0.5,0.54481132075
+all series,equal size,rate,FKH-8,1,0,0.41509433962
+all series,equal size,rate,GMEB-1,4,0.75,0.54599056604
+all series,equal size,rate,HAM-2,1,0,0.56603773585
+all series,equal size,rate,HBL-1,4,0.625,0.47759433962
+all series,equal size,rate,HLH-14,2,0.5,0.43160377358
+all series,equal size,rate,HLH-2,4,0,0.48349056604
+all series,equal size,rate,HLH-3,2,1,0.55896226415
+all series,equal size,rate,HLH-30,5,0.2,0.4679245283
+all series,equal size,rate,HLH-8,2,0.5,0.46226415094
+all series,equal size,rate,HND-1,1,0,0.47169811321
+all series,equal size,rate,IRX-1,4,1,0.4858490566
+all series,equal size,rate,LAG-1,3,0.66666666667,0.49213836478
+all series,equal size,rate,LET-381,1,1,0.45283018868
+all series,equal size,rate,LIN-1,2,1,0.51179245283
+all series,equal size,rate,LIN-22,1,0.5,0.5141509434
+all series,equal size,rate,LIN-26,1,0,0.56132075472
+all series,equal size,rate,LIN-32,3,0.33333333333,0.49842767296
+all series,equal size,rate,LIN-39,3,1,0.54716981132
+all series,equal size,rate,MAB-9,1,0.5,0.58490566038
+all series,equal size,rate,MBF-1,1,0,0.45754716981
+all series,equal size,rate,MLS-2,2,1,0.54716981132
+all series,equal size,rate,NFI-1,3,0,0.52044025157
+all series,equal size,rate,NHR-102,1,1,0.56132075472
+all series,equal size,rate,NHR-12,1,1,0.5141509434
+all series,equal size,rate,NHR-23,4,0.75,0.50117924528
+all series,equal size,rate,NHR-25,4,0.5,0.5141509434
+all series,equal size,rate,NHR-67,4,0.75,0.47287735849
+all series,equal size,rate,NOB-1,2,1,0.53537735849
+all series,equal size,rate,ODD-2,1,0.5,0.47169811321
+all series,equal size,rate,PAG-3,1,0.5,0.44339622642
+all series,equal size,rate,PAL-1,2,0.5,0.4929245283
+all series,equal size,rate,PAX-1,1,0.5,0.43867924528
+all series,equal size,rate,PHA-4,3,0.33333333333,0.53773584906
+all series,equal size,rate,PHP-3,3,1,0.50943396226
+all series,equal size,rate,PROS-1,1,0,0.52830188679
+all series,equal size,rate,REF-1,1,0.5,0.4858490566
+all series,equal size,rate,REF-2,7,0.85714285714,0.48180592992
+all series,equal size,rate,RNT-1,2,0.25,0.52358490566
+all series,equal size,rate,SEM-2,5,0.8,0.44622641509
+all series,equal size,rate,SKN-1,2,0,0.49056603774
+all series,equal size,rate,SOX-2,3,1,0.52201257862
+all series,equal size,rate,SPTF-1,3,0.66666666667,0.44811320755
+all series,equal size,rate,TAB-1,3,0.33333333333,0.42610062893
+all series,equal size,rate,TBX-2,2,1,0.47169811321
+all series,equal size,rate,TBX-7,1,1,0.47169811321
+all series,equal size,rate,TBX-8,3,0.66666666667,0.54559748428
+all series,equal size,rate,TBX-9,2,1,0.53773584906
+all series,equal size,rate,TLP-1,1,1,0.4858490566
+all series,equal size,rate,TTX-1,2,1,0.44575471698
+all series,equal size,rate,TTX-3,3,0.33333333333,0.54874213836
+all series,equal size,rate,UNC-130,2,1,0.49764150943
+all series,equal size,rate,UNC-3,1,0,0.4858490566
+all series,equal size,rate,UNC-30,3,0.83333333333,0.48742138365
+all series,equal size,rate,UNC-42,2,0.5,0.51179245283
+all series,equal size,rate,UNC-62,5,1,0.50283018868
+all series,equal size,rate,UNC-86,1,1,0.41509433962
+all series,equal size,rate,VAB-15,2,0.75,0.47169811321
+all series,equal size,rate,VAB-3,1,0,0.41509433962
+all series,equal size,rate,Y48G1C.6,3,0.5,0.50628930818
+all series,equal size,rate,Y56A3A.28,3,0.66666666667,0.55503144654
+all series,equal size,rate,Y73E7A.1,5,0.6,0.44622641509
+all series,equal size,rate,Y75B8A.6,3,0.5,0.51886792453
+all series,equal size,rate,ZAG-1,4,0.625,0.45754716981
+all series,equal size,rate,ZFH-2,1,0.5,0.43867924528
+all series,equal size,rate,ZIP-8,2,0.5,0.4929245283
+all series,equal size,rate,ZTF-11,4,0.75,0.5141509434
+all series,equal size,binary,ALR-1,5,0.7,0.48773584906
+all series,equal size,binary,AST-1,2,0.25,0.5141509434
+all series,equal size,binary,ATF-7,2,0.5,0.52830188679
+all series,equal size,binary,BAZ-2,2,0.5,0.51886792453
+all series,equal size,binary,BED-3,2,0.5,0.47877358491
+all series,equal size,binary,BLMP-1,2,0.5,0.49056603774
+all series,equal size,binary,C16A3.4,1,0.5,0.46698113208
+all series,equal size,binary,CEBP-1,5,0.5,0.49622641509
+all series,equal size,binary,CEH-10,2,0.75,0.53773584906
+all series,equal size,binary,CEH-16,2,0.25,0.5
+all series,equal size,binary,CEH-17,1,0.5,0.50943396226
+all series,equal size,binary,CEH-20,5,0.5,0.49528301887
+all series,equal size,binary,CEH-27,3,0.83333333333,0.46698113208
+all series,equal size,binary,CEH-30,2,1,0.48113207547
+all series,equal size,binary,CEH-31,2,0.5,0.52594339623
+all series,equal size,binary,CEH-32,2,1,0.50943396226
+all series,equal size,binary,CEH-34,1,1,0.44811320755
+all series,equal size,binary,CEH-36,1,0.5,0.55188679245
+all series,equal size,binary,CEH-40,6,0.41666666667,0.50235849057
+all series,equal size,binary,CEH-41,3,0.16666666667,0.48427672956
+all series,equal size,binary,CEH-44,2,0.25,0.50235849057
+all series,equal size,binary,CEH-45,1,0.5,0.50943396226
+all series,equal size,binary,CEH-48,1,0.5,0.49056603774
+all series,equal size,binary,CEH-6,1,0.5,0.53773584906
+all series,equal size,binary,CEH-74,4,0.25,0.50471698113
+all series,equal size,binary,CEH-83,1,0.5,0.50943396226
+all series,equal size,binary,CES-2,2,0.75,0.54245283019
+all series,equal size,binary,CND-1,7,0.71428571429,0.51954177898
+all series,equal size,binary,COG-1,5,0.5,0.52358490566
+all series,equal size,binary,DAF-19,1,0.5,0.55188679245
+all series,equal size,binary,DMD-5,3,0.5,0.4748427673
+all series,equal size,binary,DSC-1,1,0.5,0.50943396226
+all series,equal size,binary,DVE-1,4,0.5,0.50471698113
+all series,equal size,binary,EFL-3,4,0.625,0.51768867925
+all series,equal size,binary,EGL-44,4,0.625,0.46933962264
+all series,equal size,binary,EGL-5,1,0.5,0.50471698113
+all series,equal size,binary,ELT-1,2,0.5,0.4858490566
+all series,equal size,binary,ELT-3,1,0.5,0.50471698113
+all series,equal size,binary,EYG-1,3,0.5,0.50157232704
+all series,equal size,binary,F23B12.7,2,0.5,0.53301886792
+all series,equal size,binary,FKH-8,1,0.5,0.46226415094
+all series,equal size,binary,GMEB-1,4,0.75,0.52240566038
+all series,equal size,binary,HAM-2,1,0.5,0.50943396226
+all series,equal size,binary,HBL-1,4,0.625,0.49174528302
+all series,equal size,binary,HLH-14,2,0.5,0.47641509434
+all series,equal size,binary,HLH-2,4,0.5,0.49528301887
+all series,equal size,binary,HLH-3,2,0.5,0.50943396226
+all series,equal size,binary,HLH-30,5,0.6,0.50094339623
+all series,equal size,binary,HLH-8,2,0.5,0.47877358491
+all series,equal size,binary,HND-1,1,0.5,0.50943396226
+all series,equal size,binary,IRX-1,4,0.75,0.48231132075
+all series,equal size,binary,LAG-1,3,0.66666666667,0.49685534591
+all series,equal size,binary,LET-381,1,0.5,0.44811320755
+all series,equal size,binary,LIN-1,2,0.75,0.51650943396
+all series,equal size,binary,LIN-22,1,0.5,0.50471698113
+all series,equal size,binary,LIN-26,1,0,0.51886792453
+all series,equal size,binary,LIN-32,3,0.5,0.51257861635
+all series,equal size,binary,LIN-39,3,0.83333333333,0.5141509434
+all series,equal size,binary,MAB-9,1,0.5,0.53773584906
+all series,equal size,binary,MBF-1,1,0.5,0.49528301887
+all series,equal size,binary,MLS-2,2,1,0.53066037736
+all series,equal size,binary,NFI-1,3,0.33333333333,0.52201257862
+all series,equal size,binary,NHR-102,1,0.5,0.51886792453
+all series,equal size,binary,NHR-12,1,0.5,0.50471698113
+all series,equal size,binary,NHR-23,4,0.5,0.47877358491
+all series,equal size,binary,NHR-25,4,0.5,0.5070754717
+all series,equal size,binary,NHR-67,4,0.625,0.47641509434
+all series,equal size,binary,NOB-1,2,0.75,0.5141509434
+all series,equal size,binary,ODD-2,1,0.5,0.50943396226
+all series,equal size,binary,PAG-3,1,0.5,0.5
+all series,equal size,binary,PAL-1,2,0.25,0.5070754717
+all series,equal size,binary,PAX-1,1,0.5,0.48113207547
+all series,equal size,binary,PHA-4,3,0.66666666667,0.54559748428
+all series,equal size,binary,PHP-3,3,1,0.50786163522
+all series,equal size,binary,PROS-1,1,0.5,0.49056603774
+all series,equal size,binary,REF-1,1,0.5,0.49528301887
+all series,equal size,binary,REF-2,7,0.71428571429,0.50606469003
+all series,equal size,binary,RNT-1,2,0.5,0.5
+all series,equal size,binary,SEM-2,5,0.8,0.4858490566
+all series,equal size,binary,SKN-1,2,0.25,0.5
+all series,equal size,binary,SOX-2,3,0.83333333333,0.53616352201
+all series,equal size,binary,SPTF-1,3,0.33333333333,0.4858490566
+all series,equal size,binary,TAB-1,3,0.5,0.45597484277
+all series,equal size,binary,TBX-2,2,0.5,0.48349056604
+all series,equal size,binary,TBX-7,1,1,0.50943396226
+all series,equal size,binary,TBX-8,3,0.83333333333,0.52044025157
+all series,equal size,binary,TBX-9,2,1,0.52122641509
+all series,equal size,binary,TLP-1,1,0.5,0.49528301887
+all series,equal size,binary,TTX-1,2,0.5,0.46462264151
+all series,equal size,binary,TTX-3,3,0.5,0.51572327044
+all series,equal size,binary,UNC-130,2,1,0.51179245283
+all series,equal size,binary,UNC-3,1,0.5,0.49528301887
+all series,equal size,binary,UNC-30,3,0.5,0.50628930818
+all series,equal size,binary,UNC-42,2,0.25,0.48113207547
+all series,equal size,binary,UNC-62,5,0.5,0.50283018868
+all series,equal size,binary,UNC-86,1,0.5,0.46698113208
+all series,equal size,binary,VAB-15,2,0.75,0.49528301887
+all series,equal size,binary,VAB-3,1,0.5,0.46698113208
+all series,equal size,binary,Y48G1C.6,3,0.5,0.48899371069
+all series,equal size,binary,Y56A3A.28,3,0.5,0.52830188679
+all series,equal size,binary,Y73E7A.1,5,0.4,0.47075471698
+all series,equal size,binary,Y75B8A.6,3,0.5,0.50786163522
+all series,equal size,binary,ZAG-1,4,0.5,0.4929245283
+all series,equal size,binary,ZFH-2,1,0.5,0.48113207547
+all series,equal size,binary,ZIP-8,2,0.25,0.52358490566
+all series,equal size,binary,ZTF-11,4,0.5,0.5141509434
+all series,exact names,cpm,AST-1,1,0,0.38461538462
+all series,exact names,cpm,ATF-7,1,0,0.60576923077
+all series,exact names,cpm,BAZ-2,1,1,0.38461538462
+all series,exact names,cpm,BLMP-1,1,0.5,0.38461538462
+all series,exact names,cpm,CEBP-1,1,0.5,0.38461538462
+all series,exact names,cpm,CEH-14,1,0.5,0.39423076923
+all series,exact names,cpm,CEH-20,1,0,0.38461538462
+all series,exact names,cpm,CEH-27,1,1,0.61538461538
+all series,exact names,cpm,CEH-31,1,1,0.61538461538
+all series,exact names,cpm,CEH-32,1,1,0.61538461538
+all series,exact names,cpm,CEH-36,1,0.5,0.61538461538
+all series,exact names,cpm,CEH-40,1,0,0.38461538462
+all series,exact names,cpm,CEH-44,1,0,0.61538461538
+all series,exact names,cpm,CES-2,3,0.66666666667,0.53525641026
+all series,exact names,cpm,CND-1,1,1,0.61538461538
+all series,exact names,cpm,DVE-1,1,0,0.38461538462
+all series,exact names,cpm,EFL-3,1,0,0.61538461538
+all series,exact names,cpm,EGL-44,1,1,0.38461538462
+all series,exact names,cpm,EYG-1,1,0.5,0.61538461538
+all series,exact names,cpm,F23B12.7,1,0,0.60576923077
+all series,exact names,cpm,FKH-2,1,1,0.60576923077
+all series,exact names,cpm,GMEB-1,2,0.5,0.61538461538
+all series,exact names,cpm,HBL-1,1,0,0.38461538462
+all series,exact names,cpm,HLH-14,1,1,0.60576923077
+all series,exact names,cpm,HLH-3,1,1,0.61538461538
+all series,exact names,cpm,HLH-30,1,1,0.61538461538
+all series,exact names,cpm,IRX-1,1,1,0.38461538462
+all series,exact names,cpm,LAG-1,1,1,0.60576923077
+all series,exact names,cpm,LIN-1,2,1,0.49519230769
+all series,exact names,cpm,LIN-32,2,0.5,0.49519230769
+all series,exact names,cpm,MBF-1,1,1,0.60576923077
+all series,exact names,cpm,MLS-2,1,1,0.61538461538
+all series,exact names,cpm,NHR-23,1,0,0.38461538462
+all series,exact names,cpm,NHR-25,1,0.5,0.39423076923
+all series,exact names,cpm,NHR-67,1,1,0.61538461538
+all series,exact names,cpm,PAG-3,2,0.75,0.49519230769
+all series,exact names,cpm,PHA-4,1,0,0.61538461538
+all series,exact names,cpm,REF-2,1,1,0.61538461538
+all series,exact names,cpm,SEM-2,2,0.5,0.50480769231
+all series,exact names,cpm,SKN-1,1,1,0.61538461538
+all series,exact names,cpm,SOX-2,1,1,0.61538461538
+all series,exact names,cpm,TBX-2,1,0,0.60576923077
+all series,exact names,cpm,TBX-7,1,0.5,0.60576923077
+all series,exact names,cpm,TTX-3,1,0.5,0.39423076923
+all series,exact names,cpm,UNC-39,1,1,0.38461538462
+all series,exact names,cpm,UNC-62,1,1,0.38461538462
+all series,exact names,cpm,VAB-3,1,1,0.60576923077
+all series,exact names,cpm,Y48G1C.6,1,0,0.60576923077
+all series,exact names,cpm,Y73E7A.1,1,1,0.38461538462
+all series,exact names,cpm,Y75B8A.6,2,0.5,0.49519230769
+all series,exact names,cpm,ZAG-1,1,0,0.39423076923
+all series,exact names,cpm,ZIP-8,1,1,0.61538461538
+all series,exact names,rate,AST-1,1,1,0.42307692308
+all series,exact names,rate,ATF-7,1,0,0.70192307692
+all series,exact names,rate,BAZ-2,1,1,0.42307692308
+all series,exact names,rate,BLMP-1,1,0.5,0.46153846154
+all series,exact names,rate,CEBP-1,1,0.5,0.42307692308
+all series,exact names,rate,CEH-14,1,0.5,0.29807692308
+all series,exact names,rate,CEH-20,1,0,0.46153846154
+all series,exact names,rate,CEH-27,1,1,0.57692307692
+all series,exact names,rate,CEH-31,1,1,0.53846153846
+all series,exact names,rate,CEH-32,1,1,0.53846153846
+all series,exact names,rate,CEH-36,1,0.5,0.53846153846
+all series,exact names,rate,CEH-40,1,0,0.46153846154
+all series,exact names,rate,CEH-44,1,0,0.53846153846
+all series,exact names,rate,CES-2,3,0.66666666667,0.55448717949
+all series,exact names,rate,CND-1,1,1,0.57692307692
+all series,exact names,rate,DVE-1,1,0,0.46153846154
+all series,exact names,rate,EFL-3,1,0,0.53846153846
+all series,exact names,rate,EGL-44,1,1,0.46153846154
+all series,exact names,rate,EYG-1,1,0.5,0.53846153846
+all series,exact names,rate,F23B12.7,1,1,0.70192307692
+all series,exact names,rate,FKH-2,1,1,0.70192307692
+all series,exact names,rate,GMEB-1,2,0.5,0.55769230769
+all series,exact names,rate,HBL-1,1,0,0.46153846154
+all series,exact names,rate,HLH-14,1,1,0.70192307692
+all series,exact names,rate,HLH-3,1,1,0.57692307692
+all series,exact names,rate,HLH-30,1,1,0.53846153846
+all series,exact names,rate,IRX-1,1,1,0.46153846154
+all series,exact names,rate,LAG-1,1,1,0.70192307692
+all series,exact names,rate,LIN-1,2,1,0.5625
+all series,exact names,rate,LIN-32,2,0.5,0.5625
+all series,exact names,rate,MBF-1,1,1,0.70192307692
+all series,exact names,rate,MLS-2,1,1,0.53846153846
+all series,exact names,rate,NHR-23,1,0,0.46153846154
+all series,exact names,rate,NHR-25,1,0.5,0.29807692308
+all series,exact names,rate,NHR-67,1,1,0.57692307692
+all series,exact names,rate,PAG-3,2,0.75,0.5625
+all series,exact names,rate,PHA-4,1,0,0.53846153846
+all series,exact names,rate,REF-2,1,1,0.53846153846
+all series,exact names,rate,SEM-2,2,0.5,0.41826923077
+all series,exact names,rate,SKN-1,1,0,0.53846153846
+all series,exact names,rate,SOX-2,1,1,0.53846153846
+all series,exact names,rate,TBX-2,1,1,0.70192307692
+all series,exact names,rate,TBX-7,1,0.5,0.70192307692
+all series,exact names,rate,TTX-3,1,0.5,0.29807692308
+all series,exact names,rate,UNC-39,1,1,0.42307692308
+all series,exact names,rate,UNC-62,1,1,0.46153846154
+all series,exact names,rate,VAB-3,1,1,0.70192307692
+all series,exact names,rate,Y48G1C.6,1,0,0.70192307692
+all series,exact names,rate,Y73E7A.1,1,1,0.46153846154
+all series,exact names,rate,Y75B8A.6,2,0.5,0.5625
+all series,exact names,rate,ZAG-1,1,0,0.29807692308
+all series,exact names,rate,ZIP-8,1,1,0.53846153846
+all series,exact names,binary,AST-1,1,0.5,0.49038461538
+all series,exact names,binary,ATF-7,1,0.5,0.56730769231
+all series,exact names,binary,BAZ-2,1,0.5,0.49038461538
+all series,exact names,binary,BLMP-1,1,0.5,0.42307692308
+all series,exact names,binary,CEBP-1,1,0.5,0.49038461538
+all series,exact names,binary,CEH-14,1,0.5,0.43269230769
+all series,exact names,binary,CEH-20,1,0.5,0.42307692308
+all series,exact names,binary,CEH-27,1,1,0.50961538462
+all series,exact names,binary,CEH-31,1,0.5,0.57692307692
+all series,exact names,binary,CEH-32,1,1,0.57692307692
+all series,exact names,binary,CEH-36,1,0.5,0.57692307692
+all series,exact names,binary,CEH-40,1,0,0.42307692308
+all series,exact names,binary,CEH-44,1,0,0.57692307692
+all series,exact names,binary,CES-2,3,0.83333333333,0.54487179487
+all series,exact names,binary,CND-1,1,1,0.50961538462
+all series,exact names,binary,DVE-1,1,0.5,0.42307692308
+all series,exact names,binary,EFL-3,1,0.5,0.57692307692
+all series,exact names,binary,EGL-44,1,0.5,0.42307692308
+all series,exact names,binary,EYG-1,1,0.5,0.57692307692
+all series,exact names,binary,F23B12.7,1,0.5,0.56730769231
+all series,exact names,binary,FKH-2,1,1,0.56730769231
+all series,exact names,binary,GMEB-1,2,0.5,0.54326923077
+all series,exact names,binary,HBL-1,1,0.5,0.42307692308
+all series,exact names,binary,HLH-14,1,1,0.56730769231
+all series,exact names,binary,HLH-3,1,0.5,0.50961538462
+all series,exact names,binary,HLH-30,1,1,0.57692307692
+all series,exact names,binary,IRX-1,1,1,0.42307692308
+all series,exact names,binary,LAG-1,1,1,0.56730769231
+all series,exact names,binary,LIN-1,2,1,0.52884615385
+all series,exact names,binary,LIN-32,2,0.25,0.52884615385
+all series,exact names,binary,MBF-1,1,1,0.56730769231
+all series,exact names,binary,MLS-2,1,1,0.57692307692
+all series,exact names,binary,NHR-23,1,0.5,0.42307692308
+all series,exact names,binary,NHR-25,1,0.5,0.43269230769
+all series,exact names,binary,NHR-67,1,0.5,0.50961538462
+all series,exact names,binary,PAG-3,2,0.5,0.52884615385
+all series,exact names,binary,PHA-4,1,0.5,0.57692307692
+all series,exact names,binary,REF-2,1,1,0.57692307692
+all series,exact names,binary,SEM-2,2,0.75,0.50480769231
+all series,exact names,binary,SKN-1,1,0.5,0.57692307692
+all series,exact names,binary,SOX-2,1,1,0.57692307692
+all series,exact names,binary,TBX-2,1,0.5,0.56730769231
+all series,exact names,binary,TBX-7,1,0.5,0.56730769231
+all series,exact names,binary,TTX-3,1,0.5,0.43269230769
+all series,exact names,binary,UNC-39,1,0.5,0.49038461538
+all series,exact names,binary,UNC-62,1,0.5,0.42307692308
+all series,exact names,binary,VAB-3,1,1,0.56730769231
+all series,exact names,binary,Y48G1C.6,1,0.5,0.56730769231
+all series,exact names,binary,Y73E7A.1,1,0.5,0.42307692308
+all series,exact names,binary,Y75B8A.6,2,0.5,0.52884615385
+all series,exact names,binary,ZAG-1,1,0.5,0.43269230769
+all series,exact names,binary,ZIP-8,1,0.5,0.57692307692

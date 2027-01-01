@@ -1,0 +1,7 @@
+rule,pal1_positive_founders,hlh1_positive_founders,double_positive_founders,pal1_positive_endpoints,hlh1_positive_endpoints,pal1_minimum,hlh1_minimum,separate_sum,joint_minimum,increase,linked_total,pal1_linked,hlh1_linked
+detected 10%,16,10,10,41,56,9,9,18,32,14,38,28,10
+detected 5%,21,14,10,56,70,12,16,28,37,9,56,34,22
+detected 20%,10,10,6,30,56,10,9,19,26,7,30,20,10
+at least 25 CPM,19,12,10,77,81,27,27,54,70,16,85,55,30
+at least 50 CPM,14,10,8,43,62,12,15,27,38,11,45,29,16
+at least 100 CPM,10,10,6,35,56,12,9,21,30,9,31,21,10

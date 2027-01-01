@@ -1,0 +1,21 @@
+group,genes,annotated,terms,name,k,K,fdr
+certified gains in at least 10 families,1140,735,83,nervous system development,83,239,9.600511938e-12
+certified gains in at least 10 families,1140,735,83,neuron projection development,48,120,2.234823743e-09
+certified gains in at least 10 families,1140,735,83,axon guidance,32,72,1.41794105e-07
+certified gains in at least 10 families,1140,735,83,cell adhesion,27,59,8.026412431e-07
+certified gains in at least 10 families,1140,735,83,synapse organization,20,38,2.968442071e-06
+positive proportional estimate,942,566,105,nervous system development,69,239,9.64431047e-11
+positive proportional estimate,942,566,105,cell adhesion,26,59,2.551679954e-08
+positive proportional estimate,942,566,105,neuron projection development,39,120,5.260172644e-08
+positive proportional estimate,942,566,105,axon guidance,23,72,9.760732159e-05
+positive proportional estimate,942,566,105,synapse organization,14,38,0.001031291072
+most positive endpoints,1150,865,88,cell adhesion,11,59,1
+most positive endpoints,1150,865,88,neuron projection development,20,120,1
+most positive endpoints,1150,865,88,axon guidance,9,72,1
+most positive endpoints,1150,865,88,nervous system development,34,239,1
+most positive endpoints,1150,865,88,synapse organization,2,38,1
+fewest positive founders,1311,663,51,synapse organization,12,38,0.05548539065
+fewest positive founders,1311,663,51,cell adhesion,15,59,0.1351032599
+fewest positive founders,1311,663,51,nervous system development,41,239,0.5170626942
+fewest positive founders,1311,663,51,neuron projection development,21,120,0.8115247607
+fewest positive founders,1311,663,51,axon guidance,13,72,0.9365830669

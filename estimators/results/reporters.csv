@@ -1,0 +1,961 @@
+panel,file,method,estimate,recorded,minimum,maximum
+protein,ALR-1_RW10757.csv,Family sizes,33,37,37,48
+protein,ALR-1_SYS139.csv,Family sizes,43,48,47,59
+protein,ALY-1_SYS619.csv,Family sizes,0,0,0,15
+protein,ALY-2_SYS721.csv,Family sizes,0,0,0,0
+protein,ARID-1_SYS679.csv,Family sizes,0,0,0,8
+protein,CEH-13_JIM356.csv,Family sizes,0,19,0,49
+protein,CEH-20_SYS432.csv,Family sizes,131,143,134,147
+protein,CEH-27_SYS89.csv,Family sizes,38,44,43,91
+protein,CEH-32_SYS85.csv,Family sizes,63,74,71,87
+protein,CEH-36_SYS653.csv,Family sizes,20,75,40,198
+protein,CEH-38_SYS162.csv,Family sizes,0,0,0,15
+protein,CEH-39_SYS401.csv,Family sizes,0,0,0,1
+protein,CEH-43_SYS90.csv,Family sizes,0,37,6,217
+protein,CEH-51_SYS397.csv,Family sizes,0,0,0,25
+protein,CEH-74_SYS136.csv,Family sizes,0,53,20,189
+protein,CEH-83_SYS396.csv,Family sizes,0,14,0,92
+protein,CND-1_RW10434.csv,Family sizes,9,31,25,46
+protein,CND-1_SYS393.csv,Family sizes,15,35,32,60
+protein,DPFF-1_SYS113.csv,Family sizes,0,13,7,13
+protein,DUXL-1_SYS431.csv,Family sizes,110,169,111,213
+protein,DVE-1_SYS165.csv,Family sizes,0,35,32,51
+protein,EFL-1_SYS230.csv,Family sizes,7,15,7,35
+protein,EGL-18_SYS673.csv,Family sizes,0,0,0,56
+protein,EGRH-1_SYS444.csv,Family sizes,0,31,18,67
+protein,ELT-1_SYS121.csv,Family sizes,0,15,0,87
+protein,ELT-1_SYS680.csv,Family sizes,0,12,2,112
+protein,ELT-2_RW10714.csv,Family sizes,0,1,1,17
+protein,ELT-2_SYS412.csv,Family sizes,2,13,11,17
+protein,ELT-6_SYS631.csv,Family sizes,131,174,143,261
+protein,ELT-7_SYS543.csv,Family sizes,0,0,0,16
+protein,END-1_SYS549.csv,Family sizes,0,0,0,16
+protein,END-3_SYS436.csv,Family sizes,0,0,0,0
+protein,EOR-1_RW10868.csv,Family sizes,318,343,321,390
+protein,EOR-1_SYS92.csv,Family sizes,127,184,129,221
+protein,ETS-7_SYS497.csv,Family sizes,0,4,0,123
+protein,F19F10.9_SYS423.csv,Family sizes,0,0,0,0
+protein,F23B12.7_SYS96.csv,Family sizes,250,270,258,281
+protein,FKH-2_SYS224.csv,Family sizes,16,63,32,160
+protein,HLH-14_SYS461.csv,Family sizes,12,26,24,28
+protein,HLH-2_SYS1049.csv,Family sizes,0,66,43,211
+protein,HLH-3_SYS222.csv,Family sizes,0,14,0,58
+protein,HMBX-1_SYS178.csv,Family sizes,0,2,0,93
+protein,HMG-20_SYS477.csv,Family sizes,0,4,1,7
+protein,HMG-4_SYS226.csv,Family sizes,0,0,0,0
+protein,HND-1_SYS676.csv,Family sizes,0,7,1,7
+protein,IRX-1_SYS84.csv,Family sizes,87,112,105,136
+protein,K09A11.1_SYS273.csv,Family sizes,406,410,406,414
+protein,LAG-1_SYS671.csv,Family sizes,22,149,73,214
+protein,LIM-7_SYS473.csv,Family sizes,15,38,30,52
+protein,LIN-13_RW10560.csv,Family sizes,0,0,0,15
+protein,LIN-15B_SYS147.csv,Family sizes,0,0,0,15
+protein,LIN-32_SYS398.csv,Family sizes,38,49,46,54
+protein,LSL-1_SYS419.csv,Family sizes,0,0,0,3
+protein,LSY-2_SYS105.csv,Family sizes,0,0,0,0
+protein,MED-2_RW10479.csv,Family sizes,0,0,0,0
+protein,MEP-1_SYS83.csv,Family sizes,0,0,0,16
+protein,MLS-2_SYS221.csv,Family sizes,50,56,51,66
+protein,NFI-1_SYS526.csv,Family sizes,20,158,80,203
+protein,NFYA-1_SYS166.csv,Family sizes,0,0,0,16
+protein,NFYC-1_SYS678.csv,Family sizes,0,0,0,0
+protein,NGN-1_SYS498.csv,Family sizes,7,43,29,52
+protein,NHR-102_SYS276.csv,Family sizes,4,27,19,35
+protein,NHR-10_SYS576.csv,Family sizes,0,49,8,80
+protein,NHR-12_SYS93.csv,Family sizes,0,28,19,33
+protein,NHR-232_SYS395.csv,Family sizes,0,6,6,16
+protein,NHR-49_SYS696.csv,Family sizes,0,0,0,0
+protein,PAL-1_RW10993.csv,Family sizes,0,23,15,47
+protein,PHA-4_RW10425.csv,Family sizes,0,18,13,128
+protein,POP-1_SYS88.csv,Family sizes,42,57,42,108
+protein,RCOR-1_SYS667.csv,Family sizes,0,0,0,0
+protein,REF-1_SYS499.csv,Family sizes,0,24,9,26
+protein,REF-2_SYS109.csv,Family sizes,0,51,24,72
+protein,SEA-1_SYS560.csv,Family sizes,0,0,0,12
+protein,SEL-8_SYS604.csv,Family sizes,0,74,13,114
+protein,SEM-2_SYS115.csv,Family sizes,0,40,21,52
+protein,SPR-4_SYS475.csv,Family sizes,0,4,1,14
+protein,SPTF-1_SYS112.csv,Family sizes,82,97,90,144
+protein,SWSN-7_SYS100.csv,Family sizes,11,26,12,57
+protein,T07F8.4_SYS98.csv,Family sizes,0,9,0,22
+protein,TBX-11_SYS150.csv,Family sizes,0,4,0,93
+protein,TBX-37_SYS400.csv,Family sizes,0,0,0,1
+protein,TBX-38_SYS422.csv,Family sizes,0,0,0,3
+protein,TBX-8_RW10558.csv,Family sizes,4,50,37,102
+protein,TBX-9_SYS229.csv,Family sizes,0,21,0,42
+protein,TBX-9_SYS231.csv,Family sizes,0,28,0,50
+protein,TLP-1_SYS107.csv,Family sizes,0,56,20,74
+protein,UNC-120_SYS167.csv,Family sizes,37,54,50,74
+protein,UNC-30_SYS69.csv,Family sizes,0,10,9,68
+protein,UNC-37_SYS681.csv,Family sizes,0,0,0,0
+protein,UNC-62_SYS116.csv,Family sizes,107,115,107,115
+protein,VAB-7_SYS510.csv,Family sizes,1,15,15,31
+protein,Y56A3A.28_SYS508.csv,Family sizes,46,60,54,62
+protein,ZIP-8_SYS163.csv,Family sizes,209,274,219,293
+protein,ZIP-8_SYS454.csv,Family sizes,165,248,175,274
+protein,ZTF-11_SYS99.csv,Family sizes,86,128,100,251
+protein,ZTF-6_SYS464.csv,Family sizes,424,438,424,440
+promoter,CD20060716_cnd1_3.csv,Family sizes,159,168,159,187
+promoter,CD20060914_end3_2.csv,Family sizes,0,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,Family sizes,59,63,59,71
+promoter,CD20070111_hlh1_4.csv,Family sizes,13,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,Family sizes,49,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,Family sizes,0,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,Family sizes,154,190,154,226
+promoter,CD20070403_his72_D1A.csv,Family sizes,106,132,106,220
+promoter,CD20070721_med-2_2.csv,Family sizes,0,0,0,48
+promoter,CD20070722_egl-27_b.csv,Family sizes,245,257,245,275
+promoter,CD20070727_hnd-1_6.csv,Family sizes,0,42,30,121
+promoter,CD20070801_hnd-1_6.csv,Family sizes,12,43,35,92
+promoter,CD20070803_tbx-38_9.csv,Family sizes,0,2,2,110
+promoter,CD20070804_mml-1_5.csv,Family sizes,209,221,209,225
+promoter,CD20070805_hlh-26_9.csv,Family sizes,0,5,5,170
+promoter,CD20070817_elt-6_5.csv,Family sizes,71,73,71,83
+promoter,CD20070901_end-3_2.csv,Family sizes,0,0,0,8
+promoter,CD20070904_hlh-1_4.csv,Family sizes,21,31,28,45
+promoter,CD20071011_nhr-2_1.csv,Family sizes,3,8,3,20
+promoter,CD20071015_end-1_1.csv,Family sizes,0,0,0,9
+promoter,CD20071105_tbx-11_8.csv,Family sizes,94,123,98,204
+promoter,CD20071119_tbx-11_10.csv,Family sizes,38,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,Family sizes,0,13,10,37
+promoter,CD20080216_sdz-28_6.csv,Family sizes,170,174,170,198
+promoter,CD20080219_sdz-28_4.csv,Family sizes,44,66,45,136
+promoter,CD20080221_tbx-9_8.csv,Family sizes,48,51,48,56
+promoter,CD20080224_tbx-35_6.csv,Family sizes,0,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,Family sizes,0,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,Family sizes,0,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,Family sizes,10,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,Family sizes,23,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,Family sizes,91,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,Family sizes,75,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,Family sizes,121,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,Family sizes,117,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,Family sizes,135,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,Family sizes,20,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,Family sizes,33,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,Family sizes,8,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,Family sizes,49,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,Family sizes,6,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,Family sizes,272,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,Family sizes,26,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,Family sizes,84,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,Family sizes,53,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,Family sizes,55,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,Family sizes,76,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,Family sizes,55,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,Family sizes,43,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,Family sizes,77,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,Family sizes,69,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,Family sizes,0,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,Family sizes,32,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,Family sizes,20,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,Family sizes,237,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,Family sizes,148,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,Family sizes,269,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,Family sizes,177,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,Family sizes,191,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,Family sizes,140,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,Family sizes,48,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,Family sizes,225,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,Family sizes,49,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,Family sizes,42,47,42,116
+protein,ALR-1_RW10757.csv,LineageBounds,37,37,37,48
+protein,ALR-1_SYS139.csv,LineageBounds,47,48,47,59
+protein,ALY-1_SYS619.csv,LineageBounds,0,0,0,15
+protein,ALY-2_SYS721.csv,LineageBounds,0,0,0,0
+protein,ARID-1_SYS679.csv,LineageBounds,0,0,0,8
+protein,CEH-13_JIM356.csv,LineageBounds,0,19,0,49
+protein,CEH-20_SYS432.csv,LineageBounds,134,143,134,147
+protein,CEH-27_SYS89.csv,LineageBounds,43,44,43,91
+protein,CEH-32_SYS85.csv,LineageBounds,71,74,71,87
+protein,CEH-36_SYS653.csv,LineageBounds,40,75,40,198
+protein,CEH-38_SYS162.csv,LineageBounds,0,0,0,15
+protein,CEH-39_SYS401.csv,LineageBounds,0,0,0,1
+protein,CEH-43_SYS90.csv,LineageBounds,6,37,6,217
+protein,CEH-51_SYS397.csv,LineageBounds,0,0,0,25
+protein,CEH-74_SYS136.csv,LineageBounds,20,53,20,189
+protein,CEH-83_SYS396.csv,LineageBounds,0,14,0,92
+protein,CND-1_RW10434.csv,LineageBounds,25,31,25,46
+protein,CND-1_SYS393.csv,LineageBounds,32,35,32,60
+protein,DPFF-1_SYS113.csv,LineageBounds,7,13,7,13
+protein,DUXL-1_SYS431.csv,LineageBounds,111,169,111,213
+protein,DVE-1_SYS165.csv,LineageBounds,32,35,32,51
+protein,EFL-1_SYS230.csv,LineageBounds,7,15,7,35
+protein,EGL-18_SYS673.csv,LineageBounds,0,0,0,56
+protein,EGRH-1_SYS444.csv,LineageBounds,18,31,18,67
+protein,ELT-1_SYS121.csv,LineageBounds,0,15,0,87
+protein,ELT-1_SYS680.csv,LineageBounds,2,12,2,112
+protein,ELT-2_RW10714.csv,LineageBounds,1,1,1,17
+protein,ELT-2_SYS412.csv,LineageBounds,11,13,11,17
+protein,ELT-6_SYS631.csv,LineageBounds,143,174,143,261
+protein,ELT-7_SYS543.csv,LineageBounds,0,0,0,16
+protein,END-1_SYS549.csv,LineageBounds,0,0,0,16
+protein,END-3_SYS436.csv,LineageBounds,0,0,0,0
+protein,EOR-1_RW10868.csv,LineageBounds,321,343,321,390
+protein,EOR-1_SYS92.csv,LineageBounds,129,184,129,221
+protein,ETS-7_SYS497.csv,LineageBounds,0,4,0,123
+protein,F19F10.9_SYS423.csv,LineageBounds,0,0,0,0
+protein,F23B12.7_SYS96.csv,LineageBounds,258,270,258,281
+protein,FKH-2_SYS224.csv,LineageBounds,32,63,32,160
+protein,HLH-14_SYS461.csv,LineageBounds,24,26,24,28
+protein,HLH-2_SYS1049.csv,LineageBounds,43,66,43,211
+protein,HLH-3_SYS222.csv,LineageBounds,0,14,0,58
+protein,HMBX-1_SYS178.csv,LineageBounds,0,2,0,93
+protein,HMG-20_SYS477.csv,LineageBounds,1,4,1,7
+protein,HMG-4_SYS226.csv,LineageBounds,0,0,0,0
+protein,HND-1_SYS676.csv,LineageBounds,1,7,1,7
+protein,IRX-1_SYS84.csv,LineageBounds,105,112,105,136
+protein,K09A11.1_SYS273.csv,LineageBounds,406,410,406,414
+protein,LAG-1_SYS671.csv,LineageBounds,73,149,73,214
+protein,LIM-7_SYS473.csv,LineageBounds,30,38,30,52
+protein,LIN-13_RW10560.csv,LineageBounds,0,0,0,15
+protein,LIN-15B_SYS147.csv,LineageBounds,0,0,0,15
+protein,LIN-32_SYS398.csv,LineageBounds,46,49,46,54
+protein,LSL-1_SYS419.csv,LineageBounds,0,0,0,3
+protein,LSY-2_SYS105.csv,LineageBounds,0,0,0,0
+protein,MED-2_RW10479.csv,LineageBounds,0,0,0,0
+protein,MEP-1_SYS83.csv,LineageBounds,0,0,0,16
+protein,MLS-2_SYS221.csv,LineageBounds,51,56,51,66
+protein,NFI-1_SYS526.csv,LineageBounds,80,158,80,203
+protein,NFYA-1_SYS166.csv,LineageBounds,0,0,0,16
+protein,NFYC-1_SYS678.csv,LineageBounds,0,0,0,0
+protein,NGN-1_SYS498.csv,LineageBounds,29,43,29,52
+protein,NHR-102_SYS276.csv,LineageBounds,19,27,19,35
+protein,NHR-10_SYS576.csv,LineageBounds,8,49,8,80
+protein,NHR-12_SYS93.csv,LineageBounds,19,28,19,33
+protein,NHR-232_SYS395.csv,LineageBounds,6,6,6,16
+protein,NHR-49_SYS696.csv,LineageBounds,0,0,0,0
+protein,PAL-1_RW10993.csv,LineageBounds,15,23,15,47
+protein,PHA-4_RW10425.csv,LineageBounds,13,18,13,128
+protein,POP-1_SYS88.csv,LineageBounds,42,57,42,108
+protein,RCOR-1_SYS667.csv,LineageBounds,0,0,0,0
+protein,REF-1_SYS499.csv,LineageBounds,9,24,9,26
+protein,REF-2_SYS109.csv,LineageBounds,24,51,24,72
+protein,SEA-1_SYS560.csv,LineageBounds,0,0,0,12
+protein,SEL-8_SYS604.csv,LineageBounds,13,74,13,114
+protein,SEM-2_SYS115.csv,LineageBounds,21,40,21,52
+protein,SPR-4_SYS475.csv,LineageBounds,1,4,1,14
+protein,SPTF-1_SYS112.csv,LineageBounds,90,97,90,144
+protein,SWSN-7_SYS100.csv,LineageBounds,12,26,12,57
+protein,T07F8.4_SYS98.csv,LineageBounds,0,9,0,22
+protein,TBX-11_SYS150.csv,LineageBounds,0,4,0,93
+protein,TBX-37_SYS400.csv,LineageBounds,0,0,0,1
+protein,TBX-38_SYS422.csv,LineageBounds,0,0,0,3
+protein,TBX-8_RW10558.csv,LineageBounds,37,50,37,102
+protein,TBX-9_SYS229.csv,LineageBounds,0,21,0,42
+protein,TBX-9_SYS231.csv,LineageBounds,0,28,0,50
+protein,TLP-1_SYS107.csv,LineageBounds,20,56,20,74
+protein,UNC-120_SYS167.csv,LineageBounds,50,54,50,74
+protein,UNC-30_SYS69.csv,LineageBounds,9,10,9,68
+protein,UNC-37_SYS681.csv,LineageBounds,0,0,0,0
+protein,UNC-62_SYS116.csv,LineageBounds,107,115,107,115
+protein,VAB-7_SYS510.csv,LineageBounds,15,15,15,31
+protein,Y56A3A.28_SYS508.csv,LineageBounds,54,60,54,62
+protein,ZIP-8_SYS163.csv,LineageBounds,219,274,219,293
+protein,ZIP-8_SYS454.csv,LineageBounds,175,248,175,274
+protein,ZTF-11_SYS99.csv,LineageBounds,100,128,100,251
+protein,ZTF-6_SYS464.csv,LineageBounds,424,438,424,440
+promoter,CD20060716_cnd1_3.csv,LineageBounds,159,168,159,187
+promoter,CD20060914_end3_2.csv,LineageBounds,0,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,LineageBounds,59,63,59,71
+promoter,CD20070111_hlh1_4.csv,LineageBounds,24,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,LineageBounds,49,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,LineageBounds,9,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,LineageBounds,154,190,154,226
+promoter,CD20070403_his72_D1A.csv,LineageBounds,106,132,106,220
+promoter,CD20070721_med-2_2.csv,LineageBounds,0,0,0,48
+promoter,CD20070722_egl-27_b.csv,LineageBounds,245,257,245,275
+promoter,CD20070727_hnd-1_6.csv,LineageBounds,30,42,30,121
+promoter,CD20070801_hnd-1_6.csv,LineageBounds,35,43,35,92
+promoter,CD20070803_tbx-38_9.csv,LineageBounds,2,2,2,110
+promoter,CD20070804_mml-1_5.csv,LineageBounds,209,221,209,225
+promoter,CD20070805_hlh-26_9.csv,LineageBounds,5,5,5,170
+promoter,CD20070817_elt-6_5.csv,LineageBounds,71,73,71,83
+promoter,CD20070901_end-3_2.csv,LineageBounds,0,0,0,8
+promoter,CD20070904_hlh-1_4.csv,LineageBounds,28,31,28,45
+promoter,CD20071011_nhr-2_1.csv,LineageBounds,3,8,3,20
+promoter,CD20071015_end-1_1.csv,LineageBounds,0,0,0,9
+promoter,CD20071105_tbx-11_8.csv,LineageBounds,98,123,98,204
+promoter,CD20071119_tbx-11_10.csv,LineageBounds,56,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,LineageBounds,10,13,10,37
+promoter,CD20080216_sdz-28_6.csv,LineageBounds,170,174,170,198
+promoter,CD20080219_sdz-28_4.csv,LineageBounds,45,66,45,136
+promoter,CD20080221_tbx-9_8.csv,LineageBounds,48,51,48,56
+promoter,CD20080224_tbx-35_6.csv,LineageBounds,0,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,LineageBounds,11,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,LineageBounds,9,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,LineageBounds,10,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,LineageBounds,23,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,LineageBounds,99,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,LineageBounds,75,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,LineageBounds,121,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,LineageBounds,117,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,LineageBounds,135,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,LineageBounds,31,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,LineageBounds,33,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,LineageBounds,14,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,LineageBounds,52,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,LineageBounds,6,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,LineageBounds,272,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,LineageBounds,48,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,LineageBounds,84,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,LineageBounds,63,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,LineageBounds,59,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,LineageBounds,79,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,LineageBounds,60,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,LineageBounds,43,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,LineageBounds,79,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,LineageBounds,69,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,LineageBounds,2,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,LineageBounds,32,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,LineageBounds,20,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,LineageBounds,237,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,LineageBounds,148,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,LineageBounds,269,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,LineageBounds,177,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,LineageBounds,191,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,LineageBounds,140,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,LineageBounds,48,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,LineageBounds,225,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,LineageBounds,49,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,LineageBounds,42,47,42,116
+protein,ALR-1_RW10757.csv,Frequency,38.94,37,37,48
+protein,ALR-1_SYS139.csv,Frequency,49.98,48,47,59
+protein,ALY-1_SYS619.csv,Frequency,6.970297,0,0,15
+protein,ALY-2_SYS721.csv,Frequency,0,0,0,0
+protein,ARID-1_SYS679.csv,Frequency,3.57,0,0,8
+protein,CEH-13_JIM356.csv,Frequency,0,19,0,49
+protein,CEH-20_SYS432.csv,Frequency,137.9703,143,134,147
+protein,CEH-27_SYS89.csv,Frequency,55.705882,44,43,91
+protein,CEH-32_SYS85.csv,Frequency,73.336634,74,71,87
+protein,CEH-36_SYS653.csv,Frequency,68.217822,75,40,198
+protein,CEH-38_SYS162.csv,Frequency,7.970297,0,0,15
+protein,CEH-39_SYS401.csv,Frequency,0,0,0,1
+protein,CEH-43_SYS90.csv,Frequency,7.24,37,6,217
+protein,CEH-51_SYS397.csv,Frequency,0,0,0,25
+protein,CEH-74_SYS136.csv,Frequency,0,53,20,189
+protein,CEH-83_SYS396.csv,Frequency,0,14,0,92
+protein,CND-1_RW10434.csv,Frequency,23.892157,31,25,46
+protein,CND-1_SYS393.csv,Frequency,32.76,35,32,60
+protein,DPFF-1_SYS113.csv,Frequency,0,13,7,13
+protein,DUXL-1_SYS431.csv,Frequency,153.9,169,111,213
+protein,DVE-1_SYS165.csv,Frequency,14.68,35,32,51
+protein,EFL-1_SYS230.csv,Frequency,21.55,15,7,35
+protein,EGL-18_SYS673.csv,Frequency,0,0,0,56
+protein,EGRH-1_SYS444.csv,Frequency,21.227723,31,18,67
+protein,ELT-1_SYS121.csv,Frequency,0,15,0,87
+protein,ELT-1_SYS680.csv,Frequency,0,12,2,112
+protein,ELT-2_RW10714.csv,Frequency,0,1,1,17
+protein,ELT-2_SYS412.csv,Frequency,8.029703,13,11,17
+protein,ELT-6_SYS631.csv,Frequency,170.90099,174,143,261
+protein,ELT-7_SYS543.csv,Frequency,0,0,0,16
+protein,END-1_SYS549.csv,Frequency,0,0,0,16
+protein,END-3_SYS436.csv,Frequency,0,0,0,0
+protein,EOR-1_RW10868.csv,Frequency,345.73,343,321,390
+protein,EOR-1_SYS92.csv,Frequency,169.07692,184,129,221
+protein,ETS-7_SYS497.csv,Frequency,0,4,0,123
+protein,F19F10.9_SYS423.csv,Frequency,0,0,0,0
+protein,F23B12.7_SYS96.csv,Frequency,262.88,270,258,281
+protein,FKH-2_SYS224.csv,Frequency,59.68,63,32,160
+protein,HLH-14_SYS461.csv,Frequency,18.96,26,24,28
+protein,HLH-2_SYS1049.csv,Frequency,36.4,66,43,211
+protein,HLH-3_SYS222.csv,Frequency,0,14,0,58
+protein,HMBX-1_SYS178.csv,Frequency,0,2,0,93
+protein,HMG-20_SYS477.csv,Frequency,0,4,1,7
+protein,HMG-4_SYS226.csv,Frequency,0,0,0,0
+protein,HND-1_SYS676.csv,Frequency,0,7,1,7
+protein,IRX-1_SYS84.csv,Frequency,104.5,112,105,136
+protein,K09A11.1_SYS273.csv,Frequency,409.42,410,406,414
+protein,LAG-1_SYS671.csv,Frequency,72.5,149,73,214
+protein,LIM-7_SYS473.csv,Frequency,29.4,38,30,52
+protein,LIN-13_RW10560.csv,Frequency,7.04,0,0,15
+protein,LIN-15B_SYS147.csv,Frequency,6.9306931,0,0,15
+protein,LIN-32_SYS398.csv,Frequency,44.88,49,46,54
+protein,LSL-1_SYS419.csv,Frequency,0,0,0,3
+protein,LSY-2_SYS105.csv,Frequency,0,0,0,0
+protein,MED-2_RW10479.csv,Frequency,0,0,0,0
+protein,MEP-1_SYS83.csv,Frequency,7.08,0,0,16
+protein,MLS-2_SYS221.csv,Frequency,56.930693,56,51,66
+protein,NFI-1_SYS526.csv,Frequency,68.742574,158,80,203
+protein,NFYA-1_SYS166.csv,Frequency,6.1,0,0,16
+protein,NFYC-1_SYS678.csv,Frequency,0,0,0,0
+protein,NGN-1_SYS498.csv,Frequency,20.811881,43,29,52
+protein,NHR-102_SYS276.csv,Frequency,16.96,27,19,35
+protein,NHR-10_SYS576.csv,Frequency,0,49,8,80
+protein,NHR-12_SYS93.csv,Frequency,10.574257,28,19,33
+protein,NHR-232_SYS395.csv,Frequency,0,6,6,16
+protein,NHR-49_SYS696.csv,Frequency,0,0,0,0
+protein,PAL-1_RW10993.csv,Frequency,1.4,23,15,47
+protein,PHA-4_RW10425.csv,Frequency,18.8,18,13,128
+protein,POP-1_SYS88.csv,Frequency,70.8,57,42,108
+protein,RCOR-1_SYS667.csv,Frequency,0,0,0,0
+protein,REF-1_SYS499.csv,Frequency,0,24,9,26
+protein,REF-2_SYS109.csv,Frequency,0,51,24,72
+protein,SEA-1_SYS560.csv,Frequency,0,0,0,12
+protein,SEL-8_SYS604.csv,Frequency,0,74,13,114
+protein,SEM-2_SYS115.csv,Frequency,1.95,40,21,52
+protein,SPR-4_SYS475.csv,Frequency,4.9306931,4,1,14
+protein,SPTF-1_SYS112.csv,Frequency,102.96,97,90,144
+protein,SWSN-7_SYS100.csv,Frequency,33,26,12,57
+protein,T07F8.4_SYS98.csv,Frequency,0,9,0,22
+protein,TBX-11_SYS150.csv,Frequency,0,4,0,93
+protein,TBX-37_SYS400.csv,Frequency,0,0,0,1
+protein,TBX-38_SYS422.csv,Frequency,0,0,0,3
+protein,TBX-8_RW10558.csv,Frequency,35.300971,50,37,102
+protein,TBX-9_SYS229.csv,Frequency,0,21,0,42
+protein,TBX-9_SYS231.csv,Frequency,0,28,0,50
+protein,TLP-1_SYS107.csv,Frequency,7.3823529,56,20,74
+protein,UNC-120_SYS167.csv,Frequency,51.35,54,50,74
+protein,UNC-30_SYS69.csv,Frequency,0,10,9,68
+protein,UNC-37_SYS681.csv,Frequency,0,0,0,0
+protein,UNC-62_SYS116.csv,Frequency,110.48,115,107,115
+protein,VAB-7_SYS510.csv,Frequency,13.156863,15,15,31
+protein,Y56A3A.28_SYS508.csv,Frequency,52.96,60,54,62
+protein,ZIP-8_SYS163.csv,Frequency,238.76,274,219,293
+protein,ZIP-8_SYS454.csv,Frequency,199.72816,248,175,274
+protein,ZTF-11_SYS99.csv,Frequency,128.69,128,100,251
+protein,ZTF-6_SYS464.csv,Frequency,430.9,438,424,440
+promoter,CD20060716_cnd1_3.csv,Frequency,165.93,168,159,187
+promoter,CD20060914_end3_2.csv,Frequency,0,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,Frequency,61.82,63,59,71
+promoter,CD20070111_hlh1_4.csv,Frequency,20.76,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,Frequency,55.86,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,Frequency,0,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,Frequency,171.1,190,154,226
+promoter,CD20070403_his72_D1A.csv,Frequency,152.15686,132,106,220
+promoter,CD20070721_med-2_2.csv,Frequency,0,0,0,48
+promoter,CD20070722_egl-27_b.csv,Frequency,253,257,245,275
+promoter,CD20070727_hnd-1_6.csv,Frequency,23.4,42,30,121
+promoter,CD20070801_hnd-1_6.csv,Frequency,30.2,43,35,92
+promoter,CD20070803_tbx-38_9.csv,Frequency,14.83,2,2,110
+promoter,CD20070804_mml-1_5.csv,Frequency,212.68,221,209,225
+promoter,CD20070805_hlh-26_9.csv,Frequency,26,5,5,170
+promoter,CD20070817_elt-6_5.csv,Frequency,74.089109,73,71,83
+promoter,CD20070901_end-3_2.csv,Frequency,0,0,0,8
+promoter,CD20070904_hlh-1_4.csv,Frequency,26.7,31,28,45
+promoter,CD20071011_nhr-2_1.csv,Frequency,15.1,8,3,20
+promoter,CD20071015_end-1_1.csv,Frequency,0,0,0,9
+promoter,CD20071105_tbx-11_8.csv,Frequency,122.71,123,98,204
+promoter,CD20071119_tbx-11_10.csv,Frequency,83.76,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,Frequency,3.89,13,10,37
+promoter,CD20080216_sdz-28_6.csv,Frequency,176.65347,174,170,198
+promoter,CD20080219_sdz-28_4.csv,Frequency,84,66,45,136
+promoter,CD20080221_tbx-9_8.csv,Frequency,49.98,51,48,56
+promoter,CD20080224_tbx-35_6.csv,Frequency,0,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,Frequency,2.2871287,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,Frequency,0,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,Frequency,17.6,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,Frequency,26.6,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,Frequency,139.9505,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,Frequency,122.64,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,Frequency,125.65,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,Frequency,129.35,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,Frequency,144.8,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,Frequency,57.35,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,Frequency,52.2,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,Frequency,32,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,Frequency,87.86,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,Frequency,22.22,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,Frequency,274.79,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,Frequency,72.069307,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,Frequency,98.257426,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,Frequency,95.24,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,Frequency,87,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,Frequency,123,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,Frequency,91.63,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,Frequency,76,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,Frequency,105.03738,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,Frequency,80.4,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,Frequency,0,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,Frequency,65.22,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,Frequency,45.378641,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,Frequency,252.81,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,Frequency,149.86,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,Frequency,273.9,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,Frequency,205,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,Frequency,193.05941,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,Frequency,147.44,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,Frequency,77.76,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,Frequency,226.06667,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,Frequency,49.94,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,Frequency,78.148515,47,42,116
+protein,ALR-1_RW10757.csv,Parsimony,37,37,37,48
+protein,ALR-1_SYS139.csv,Parsimony,47,48,47,59
+protein,ALY-1_SYS619.csv,Parsimony,0,0,0,15
+protein,ALY-2_SYS721.csv,Parsimony,0,0,0,0
+protein,ARID-1_SYS679.csv,Parsimony,0,0,0,8
+protein,CEH-13_JIM356.csv,Parsimony,2,19,0,49
+protein,CEH-20_SYS432.csv,Parsimony,134,143,134,147
+protein,CEH-27_SYS89.csv,Parsimony,43,44,43,91
+protein,CEH-32_SYS85.csv,Parsimony,71,74,71,87
+protein,CEH-36_SYS653.csv,Parsimony,40,75,40,198
+protein,CEH-38_SYS162.csv,Parsimony,0,0,0,15
+protein,CEH-39_SYS401.csv,Parsimony,0,0,0,1
+protein,CEH-43_SYS90.csv,Parsimony,6,37,6,217
+protein,CEH-51_SYS397.csv,Parsimony,0,0,0,25
+protein,CEH-74_SYS136.csv,Parsimony,20,53,20,189
+protein,CEH-83_SYS396.csv,Parsimony,2,14,0,92
+protein,CND-1_RW10434.csv,Parsimony,25,31,25,46
+protein,CND-1_SYS393.csv,Parsimony,32,35,32,60
+protein,DPFF-1_SYS113.csv,Parsimony,8,13,7,13
+protein,DUXL-1_SYS431.csv,Parsimony,111,169,111,213
+protein,DVE-1_SYS165.csv,Parsimony,32,35,32,51
+protein,EFL-1_SYS230.csv,Parsimony,7,15,7,35
+protein,EGL-18_SYS673.csv,Parsimony,0,0,0,56
+protein,EGRH-1_SYS444.csv,Parsimony,18,31,18,67
+protein,ELT-1_SYS121.csv,Parsimony,1,15,0,87
+protein,ELT-1_SYS680.csv,Parsimony,4,12,2,112
+protein,ELT-2_RW10714.csv,Parsimony,1,1,1,17
+protein,ELT-2_SYS412.csv,Parsimony,11,13,11,17
+protein,ELT-6_SYS631.csv,Parsimony,144,174,143,261
+protein,ELT-7_SYS543.csv,Parsimony,0,0,0,16
+protein,END-1_SYS549.csv,Parsimony,0,0,0,16
+protein,END-3_SYS436.csv,Parsimony,0,0,0,0
+protein,EOR-1_RW10868.csv,Parsimony,321,343,321,390
+protein,EOR-1_SYS92.csv,Parsimony,129,184,129,221
+protein,ETS-7_SYS497.csv,Parsimony,3,4,0,123
+protein,F19F10.9_SYS423.csv,Parsimony,0,0,0,0
+protein,F23B12.7_SYS96.csv,Parsimony,258,270,258,281
+protein,FKH-2_SYS224.csv,Parsimony,32,63,32,160
+protein,HLH-14_SYS461.csv,Parsimony,24,26,24,28
+protein,HLH-2_SYS1049.csv,Parsimony,43,66,43,211
+protein,HLH-3_SYS222.csv,Parsimony,3,14,0,58
+protein,HMBX-1_SYS178.csv,Parsimony,0,2,0,93
+protein,HMG-20_SYS477.csv,Parsimony,2,4,1,7
+protein,HMG-4_SYS226.csv,Parsimony,0,0,0,0
+protein,HND-1_SYS676.csv,Parsimony,3,7,1,7
+protein,IRX-1_SYS84.csv,Parsimony,105,112,105,136
+protein,K09A11.1_SYS273.csv,Parsimony,406,410,406,414
+protein,LAG-1_SYS671.csv,Parsimony,74,149,73,214
+protein,LIM-7_SYS473.csv,Parsimony,30,38,30,52
+protein,LIN-13_RW10560.csv,Parsimony,0,0,0,15
+protein,LIN-15B_SYS147.csv,Parsimony,0,0,0,15
+protein,LIN-32_SYS398.csv,Parsimony,47,49,46,54
+protein,LSL-1_SYS419.csv,Parsimony,1,0,0,3
+protein,LSY-2_SYS105.csv,Parsimony,0,0,0,0
+protein,MED-2_RW10479.csv,Parsimony,0,0,0,0
+protein,MEP-1_SYS83.csv,Parsimony,0,0,0,16
+protein,MLS-2_SYS221.csv,Parsimony,51,56,51,66
+protein,NFI-1_SYS526.csv,Parsimony,80,158,80,203
+protein,NFYA-1_SYS166.csv,Parsimony,0,0,0,16
+protein,NFYC-1_SYS678.csv,Parsimony,0,0,0,0
+protein,NGN-1_SYS498.csv,Parsimony,29,43,29,52
+protein,NHR-102_SYS276.csv,Parsimony,19,27,19,35
+protein,NHR-10_SYS576.csv,Parsimony,10,49,8,80
+protein,NHR-12_SYS93.csv,Parsimony,19,28,19,33
+protein,NHR-232_SYS395.csv,Parsimony,6,6,6,16
+protein,NHR-49_SYS696.csv,Parsimony,0,0,0,0
+protein,PAL-1_RW10993.csv,Parsimony,15,23,15,47
+protein,PHA-4_RW10425.csv,Parsimony,13,18,13,128
+protein,POP-1_SYS88.csv,Parsimony,42,57,42,108
+protein,RCOR-1_SYS667.csv,Parsimony,0,0,0,0
+protein,REF-1_SYS499.csv,Parsimony,10,24,9,26
+protein,REF-2_SYS109.csv,Parsimony,24,51,24,72
+protein,SEA-1_SYS560.csv,Parsimony,1,0,0,12
+protein,SEL-8_SYS604.csv,Parsimony,17,74,13,114
+protein,SEM-2_SYS115.csv,Parsimony,21,40,21,52
+protein,SPR-4_SYS475.csv,Parsimony,2,4,1,14
+protein,SPTF-1_SYS112.csv,Parsimony,90,97,90,144
+protein,SWSN-7_SYS100.csv,Parsimony,12,26,12,57
+protein,T07F8.4_SYS98.csv,Parsimony,2,9,0,22
+protein,TBX-11_SYS150.csv,Parsimony,3,4,0,93
+protein,TBX-37_SYS400.csv,Parsimony,0,0,0,1
+protein,TBX-38_SYS422.csv,Parsimony,0,0,0,3
+protein,TBX-8_RW10558.csv,Parsimony,37,50,37,102
+protein,TBX-9_SYS229.csv,Parsimony,0,21,0,42
+protein,TBX-9_SYS231.csv,Parsimony,0,28,0,50
+protein,TLP-1_SYS107.csv,Parsimony,20,56,20,74
+protein,UNC-120_SYS167.csv,Parsimony,50,54,50,74
+protein,UNC-30_SYS69.csv,Parsimony,9,10,9,68
+protein,UNC-37_SYS681.csv,Parsimony,0,0,0,0
+protein,UNC-62_SYS116.csv,Parsimony,107,115,107,115
+protein,VAB-7_SYS510.csv,Parsimony,15,15,15,31
+protein,Y56A3A.28_SYS508.csv,Parsimony,54,60,54,62
+protein,ZIP-8_SYS163.csv,Parsimony,219,274,219,293
+protein,ZIP-8_SYS454.csv,Parsimony,176,248,175,274
+protein,ZTF-11_SYS99.csv,Parsimony,100,128,100,251
+protein,ZTF-6_SYS464.csv,Parsimony,424,438,424,440
+promoter,CD20060716_cnd1_3.csv,Parsimony,159,168,159,187
+promoter,CD20060914_end3_2.csv,Parsimony,0,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,Parsimony,59,63,59,71
+promoter,CD20070111_hlh1_4.csv,Parsimony,24,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,Parsimony,49,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,Parsimony,9,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,Parsimony,154,190,154,226
+promoter,CD20070403_his72_D1A.csv,Parsimony,106,132,106,220
+promoter,CD20070721_med-2_2.csv,Parsimony,0,0,0,48
+promoter,CD20070722_egl-27_b.csv,Parsimony,245,257,245,275
+promoter,CD20070727_hnd-1_6.csv,Parsimony,30,42,30,121
+promoter,CD20070801_hnd-1_6.csv,Parsimony,35,43,35,92
+promoter,CD20070803_tbx-38_9.csv,Parsimony,2,2,2,110
+promoter,CD20070804_mml-1_5.csv,Parsimony,209,221,209,225
+promoter,CD20070805_hlh-26_9.csv,Parsimony,5,5,5,170
+promoter,CD20070817_elt-6_5.csv,Parsimony,71,73,71,83
+promoter,CD20070901_end-3_2.csv,Parsimony,0,0,0,8
+promoter,CD20070904_hlh-1_4.csv,Parsimony,28,31,28,45
+promoter,CD20071011_nhr-2_1.csv,Parsimony,3,8,3,20
+promoter,CD20071015_end-1_1.csv,Parsimony,0,0,0,9
+promoter,CD20071105_tbx-11_8.csv,Parsimony,98,123,98,204
+promoter,CD20071119_tbx-11_10.csv,Parsimony,56,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,Parsimony,10,13,10,37
+promoter,CD20080216_sdz-28_6.csv,Parsimony,170,174,170,198
+promoter,CD20080219_sdz-28_4.csv,Parsimony,45,66,45,136
+promoter,CD20080221_tbx-9_8.csv,Parsimony,48,51,48,56
+promoter,CD20080224_tbx-35_6.csv,Parsimony,0,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,Parsimony,11,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,Parsimony,9,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,Parsimony,10,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,Parsimony,23,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,Parsimony,99,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,Parsimony,75,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,Parsimony,121,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,Parsimony,117,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,Parsimony,135,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,Parsimony,31,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,Parsimony,33,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,Parsimony,14,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,Parsimony,52,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,Parsimony,6,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,Parsimony,272,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,Parsimony,48,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,Parsimony,84,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,Parsimony,63,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,Parsimony,59,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,Parsimony,79,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,Parsimony,60,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,Parsimony,43,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,Parsimony,79,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,Parsimony,69,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,Parsimony,2,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,Parsimony,32,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,Parsimony,20,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,Parsimony,237,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,Parsimony,148,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,Parsimony,269,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,Parsimony,177,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,Parsimony,191,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,Parsimony,140,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,Parsimony,48,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,Parsimony,225,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,Parsimony,49,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,Parsimony,42,47,42,116
+protein,ALR-1_RW10757.csv,Two-state model,1.0920441,37,37,48
+protein,ALR-1_SYS139.csv,Two-state model,22.292253,48,47,59
+protein,ALY-1_SYS619.csv,Two-state model,-1.6392733e-08,0,0,15
+protein,ALY-2_SYS721.csv,Two-state model,-9.8225428e-09,0,0,0
+protein,ARID-1_SYS679.csv,Two-state model,5.9895683e-08,0,0,8
+protein,CEH-13_JIM356.csv,Two-state model,0.0013369672,19,0,49
+protein,CEH-20_SYS432.csv,Two-state model,61.899908,143,134,147
+protein,CEH-27_SYS89.csv,Two-state model,6.7036983,44,43,91
+protein,CEH-32_SYS85.csv,Two-state model,33.348533,74,71,87
+protein,CEH-36_SYS653.csv,Two-state model,3.3608727,75,40,198
+protein,CEH-38_SYS162.csv,Two-state model,-9.3205017e-09,0,0,15
+protein,CEH-39_SYS401.csv,Two-state model,0.18754457,0,0,1
+protein,CEH-43_SYS90.csv,Two-state model,9.4303464,37,6,217
+protein,CEH-51_SYS397.csv,Two-state model,0.00079516087,0,0,25
+protein,CEH-74_SYS136.csv,Two-state model,24.730893,53,20,189
+protein,CEH-83_SYS396.csv,Two-state model,1.4996233,14,0,92
+protein,CND-1_RW10434.csv,Two-state model,16.780745,31,25,46
+protein,CND-1_SYS393.csv,Two-state model,23.842361,35,32,60
+protein,DPFF-1_SYS113.csv,Two-state model,7.685617,13,7,13
+protein,DUXL-1_SYS431.csv,Two-state model,157.15,169,111,213
+protein,DVE-1_SYS165.csv,Two-state model,35.856749,35,32,51
+protein,EFL-1_SYS230.csv,Two-state model,17.383608,15,7,35
+protein,EGL-18_SYS673.csv,Two-state model,4.8088002,0,0,56
+protein,EGRH-1_SYS444.csv,Two-state model,35.272475,31,18,67
+protein,ELT-1_SYS121.csv,Two-state model,1.8654248,15,0,87
+protein,ELT-1_SYS680.csv,Two-state model,4.0326753,12,2,112
+protein,ELT-2_RW10714.csv,Two-state model,1.0009718,1,1,17
+protein,ELT-2_SYS412.csv,Two-state model,1.0031418,13,11,17
+protein,ELT-6_SYS631.csv,Two-state model,68.789702,174,143,261
+protein,ELT-7_SYS543.csv,Two-state model,6.8584995e-09,0,0,16
+protein,END-1_SYS549.csv,Two-state model,6.0058483e-09,0,0,16
+protein,END-3_SYS436.csv,Two-state model,0,0,0,0
+protein,EOR-1_RW10868.csv,Two-state model,323.07959,343,321,390
+protein,EOR-1_SYS92.csv,Two-state model,171.44856,184,129,221
+protein,ETS-7_SYS497.csv,Two-state model,3.6911903,4,0,123
+protein,F19F10.9_SYS423.csv,Two-state model,-7.7998266e-09,0,0,0
+protein,F23B12.7_SYS96.csv,Two-state model,241.53445,270,258,281
+protein,FKH-2_SYS224.csv,Two-state model,12.50681,63,32,160
+protein,HLH-14_SYS461.csv,Two-state model,23.985954,26,24,28
+protein,HLH-2_SYS1049.csv,Two-state model,40.986209,66,43,211
+protein,HLH-3_SYS222.csv,Two-state model,3.9574277,14,0,58
+protein,HMBX-1_SYS178.csv,Two-state model,5.0003351,2,0,93
+protein,HMG-20_SYS477.csv,Two-state model,3.3353293,4,1,7
+protein,HMG-4_SYS226.csv,Two-state model,-5.7771103e-09,0,0,0
+protein,HND-1_SYS676.csv,Two-state model,4.0000516,7,1,7
+protein,IRX-1_SYS84.csv,Two-state model,48.819553,112,105,136
+protein,K09A11.1_SYS273.csv,Two-state model,408.03088,410,406,414
+protein,LAG-1_SYS671.csv,Two-state model,62.929301,149,73,214
+protein,LIM-7_SYS473.csv,Two-state model,20.152365,38,30,52
+protein,LIN-13_RW10560.csv,Two-state model,-7.2759576e-10,0,0,15
+protein,LIN-15B_SYS147.csv,Two-state model,-1.6894774e-08,0,0,15
+protein,LIN-32_SYS398.csv,Two-state model,41.969943,49,46,54
+protein,LSL-1_SYS419.csv,Two-state model,1.1108569,0,0,3
+protein,LSY-2_SYS105.csv,Two-state model,2.8012437e-09,0,0,0
+protein,MED-2_RW10479.csv,Two-state model,0,0,0,0
+protein,MEP-1_SYS83.csv,Two-state model,-2.2555469e-10,0,0,16
+protein,MLS-2_SYS221.csv,Two-state model,9.0000979,56,51,66
+protein,NFI-1_SYS526.csv,Two-state model,60.091393,158,80,203
+protein,NFYA-1_SYS166.csv,Two-state model,8.8693923e-09,0,0,16
+protein,NFYC-1_SYS678.csv,Two-state model,7.3487172e-09,0,0,0
+protein,NGN-1_SYS498.csv,Two-state model,27.765067,43,29,52
+protein,NHR-102_SYS276.csv,Two-state model,2.0856263,27,19,35
+protein,NHR-10_SYS576.csv,Two-state model,34.982808,49,8,80
+protein,NHR-12_SYS93.csv,Two-state model,9.8235145,28,19,33
+protein,NHR-232_SYS395.csv,Two-state model,1.1832299e-08,6,6,16
+protein,NHR-49_SYS696.csv,Two-state model,-5.2750693e-09,0,0,0
+protein,PAL-1_RW10993.csv,Two-state model,1.6407994,23,15,47
+protein,PHA-4_RW10425.csv,Two-state model,6.4812407,18,13,128
+protein,POP-1_SYS88.csv,Two-state model,63.616208,57,42,108
+protein,RCOR-1_SYS667.csv,Two-state model,7.7852746e-10,0,0,0
+protein,REF-1_SYS499.csv,Two-state model,7.7667774,24,9,26
+protein,REF-2_SYS109.csv,Two-state model,23.061346,51,24,72
+protein,SEA-1_SYS560.csv,Two-state model,0.61659294,0,0,12
+protein,SEL-8_SYS604.csv,Two-state model,18.841043,74,13,114
+protein,SEM-2_SYS115.csv,Two-state model,20.329366,40,21,52
+protein,SPR-4_SYS475.csv,Two-state model,4.2556062,4,1,14
+protein,SPTF-1_SYS112.csv,Two-state model,38.049367,97,90,144
+protein,SWSN-7_SYS100.csv,Two-state model,35.752948,26,12,57
+protein,T07F8.4_SYS98.csv,Two-state model,0.0014287721,9,0,22
+protein,TBX-11_SYS150.csv,Two-state model,3.2419902,4,0,93
+protein,TBX-37_SYS400.csv,Two-state model,0.73059765,0,0,1
+protein,TBX-38_SYS422.csv,Two-state model,0.00069375528,0,0,3
+protein,TBX-8_RW10558.csv,Two-state model,7.0206317,50,37,102
+protein,TBX-9_SYS229.csv,Two-state model,7.3757019e-07,21,0,42
+protein,TBX-9_SYS231.csv,Two-state model,0.0015390765,28,0,50
+protein,TLP-1_SYS107.csv,Two-state model,8.0702547,56,20,74
+protein,UNC-120_SYS167.csv,Two-state model,7.7857423,54,50,74
+protein,UNC-30_SYS69.csv,Two-state model,2.6611867,10,9,68
+protein,UNC-37_SYS681.csv,Two-state model,-7.3123374e-09,0,0,0
+protein,UNC-62_SYS116.csv,Two-state model,19.934514,115,107,115
+protein,VAB-7_SYS510.csv,Two-state model,1.1657985,15,15,31
+protein,Y56A3A.28_SYS508.csv,Two-state model,40.291974,60,54,62
+protein,ZIP-8_SYS163.csv,Two-state model,109.99284,274,219,293
+protein,ZIP-8_SYS454.csv,Two-state model,44.80408,248,175,274
+protein,ZTF-11_SYS99.csv,Two-state model,20.796752,128,100,251
+protein,ZTF-6_SYS464.csv,Two-state model,429.70435,438,424,440
+promoter,CD20060716_cnd1_3.csv,Two-state model,122.44773,168,159,187
+promoter,CD20060914_end3_2.csv,Two-state model,0.00056522767,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,Two-state model,4.4197965,63,59,71
+promoter,CD20070111_hlh1_4.csv,Two-state model,1.3569661e-08,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,Two-state model,2.9088394,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,Two-state model,0.0015227751,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,Two-state model,98.555733,190,154,226
+promoter,CD20070403_his72_D1A.csv,Two-state model,127.81872,132,106,220
+promoter,CD20070721_med-2_2.csv,Two-state model,0.00013619638,0,0,48
+promoter,CD20070722_egl-27_b.csv,Two-state model,249.10951,257,245,275
+promoter,CD20070727_hnd-1_6.csv,Two-state model,10.646426,42,30,121
+promoter,CD20070801_hnd-1_6.csv,Two-state model,3.9884001,43,35,92
+promoter,CD20070803_tbx-38_9.csv,Two-state model,2.6011548e-09,2,2,110
+promoter,CD20070804_mml-1_5.csv,Two-state model,202.4481,221,209,225
+promoter,CD20070805_hlh-26_9.csv,Two-state model,1.0006586,5,5,170
+promoter,CD20070817_elt-6_5.csv,Two-state model,31.389371,73,71,83
+promoter,CD20070901_end-3_2.csv,Two-state model,0.00056522767,0,0,8
+promoter,CD20070904_hlh-1_4.csv,Two-state model,1.8117134e-08,31,28,45
+promoter,CD20071011_nhr-2_1.csv,Two-state model,15.1,8,3,20
+promoter,CD20071015_end-1_1.csv,Two-state model,0.0004945751,0,0,9
+promoter,CD20071105_tbx-11_8.csv,Two-state model,27.09578,123,98,204
+promoter,CD20071119_tbx-11_10.csv,Two-state model,36.71992,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,Two-state model,6.445589e-09,13,10,37
+promoter,CD20080216_sdz-28_6.csv,Two-state model,134.6797,174,170,198
+promoter,CD20080219_sdz-28_4.csv,Two-state model,3.1767122e-06,66,45,136
+promoter,CD20080221_tbx-9_8.csv,Two-state model,1.2107908,51,48,56
+promoter,CD20080224_tbx-35_6.csv,Two-state model,4.4560693e-09,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,Two-state model,1.0028256,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,Two-state model,2.678046,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,Two-state model,1.4479156e-09,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,Two-state model,7.0659942,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,Two-state model,130.52614,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,Two-state model,119.7191,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,Two-state model,33.383335,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,Two-state model,9.6301634,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,Two-state model,53.0088,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,Two-state model,26.415208,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,Two-state model,1.0804797e-09,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,Two-state model,2.0991138e-09,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,Two-state model,92.68669,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,Two-state model,7.1086106e-09,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,Two-state model,273.55179,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,Two-state model,14.638868,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,Two-state model,27.543809,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,Two-state model,9.6963205,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,Two-state model,15.065401,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,Two-state model,105.33551,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,Two-state model,11.519826,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,Two-state model,72.137488,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,Two-state model,14.14571,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,Two-state model,14.645817,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,Two-state model,0.00077000054,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,Two-state model,63.293014,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,Two-state model,41.07036,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,Two-state model,251.98099,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,Two-state model,120.40541,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,Two-state model,272.30498,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,Two-state model,196.75163,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,Two-state model,183.75004,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,Two-state model,30.49634,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,Two-state model,3.0116838,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,Two-state model,223.03247,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,Two-state model,4.0631237,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,Two-state model,55.505519,47,42,116
+protein,ALR-1_RW10757.csv,Constrained two-state model,37.167484,37,37,48
+protein,ALR-1_SYS139.csv,Constrained two-state model,47.346133,48,47,59
+protein,ALY-1_SYS619.csv,Constrained two-state model,-2.750312e-09,0,0,15
+protein,ALY-2_SYS721.csv,Constrained two-state model,1.2914825e-08,0,0,0
+protein,ARID-1_SYS679.csv,Constrained two-state model,-3.768946e-09,0,0,8
+protein,CEH-13_JIM356.csv,Constrained two-state model,0.00031761467,19,0,49
+protein,CEH-20_SYS432.csv,Constrained two-state model,135.06619,143,134,147
+protein,CEH-27_SYS89.csv,Constrained two-state model,43.960066,44,43,91
+protein,CEH-32_SYS85.csv,Constrained two-state model,71.672902,74,71,87
+protein,CEH-36_SYS653.csv,Constrained two-state model,41.999214,75,40,198
+protein,CEH-38_SYS162.csv,Constrained two-state model,4.1108959,0,0,15
+protein,CEH-39_SYS401.csv,Constrained two-state model,0.17531202,0,0,1
+protein,CEH-43_SYS90.csv,Constrained two-state model,7.6653714,37,6,217
+protein,CEH-51_SYS397.csv,Constrained two-state model,0.00031126691,0,0,25
+protein,CEH-74_SYS136.csv,Constrained two-state model,21.276409,53,20,189
+protein,CEH-83_SYS396.csv,Constrained two-state model,0.0004841002,14,0,92
+protein,CND-1_RW10434.csv,Constrained two-state model,25.033567,31,25,46
+protein,CND-1_SYS393.csv,Constrained two-state model,32.410496,35,32,60
+protein,DPFF-1_SYS113.csv,Constrained two-state model,8.0629821,13,7,13
+protein,DUXL-1_SYS431.csv,Constrained two-state model,149.8617,169,111,213
+protein,DVE-1_SYS165.csv,Constrained two-state model,32.761152,35,32,51
+protein,EFL-1_SYS230.csv,Constrained two-state model,17.878352,15,7,35
+protein,EGL-18_SYS673.csv,Constrained two-state model,0.00013090695,0,0,56
+protein,EGRH-1_SYS444.csv,Constrained two-state model,31.96567,31,18,67
+protein,ELT-1_SYS121.csv,Constrained two-state model,0.00095372367,15,0,87
+protein,ELT-1_SYS680.csv,Constrained two-state model,3.2090632,12,2,112
+protein,ELT-2_RW10714.csv,Constrained two-state model,1,1,1,17
+protein,ELT-2_SYS412.csv,Constrained two-state model,11.003037,13,11,17
+protein,ELT-6_SYS631.csv,Constrained two-state model,153.9023,174,143,261
+protein,ELT-7_SYS543.csv,Constrained two-state model,3.7289283e-11,0,0,16
+protein,END-1_SYS549.csv,Constrained two-state model,1.7939783e-10,0,0,16
+protein,END-3_SYS436.csv,Constrained two-state model,0,0,0,0
+protein,EOR-1_RW10868.csv,Constrained two-state model,341.61403,343,321,390
+protein,EOR-1_SYS92.csv,Constrained two-state model,164.80615,184,129,221
+protein,ETS-7_SYS497.csv,Constrained two-state model,0.75383517,4,0,123
+protein,F19F10.9_SYS423.csv,Constrained two-state model,1.2951205e-09,0,0,0
+protein,F23B12.7_SYS96.csv,Constrained two-state model,264.8894,270,258,281
+protein,FKH-2_SYS224.csv,Constrained two-state model,32.430606,63,32,160
+protein,HLH-14_SYS461.csv,Constrained two-state model,24.585439,26,24,28
+protein,HLH-2_SYS1049.csv,Constrained two-state model,45.558786,66,43,211
+protein,HLH-3_SYS222.csv,Constrained two-state model,2.289777,14,0,58
+protein,HMBX-1_SYS178.csv,Constrained two-state model,6.9144942e-05,2,0,93
+protein,HMG-20_SYS477.csv,Constrained two-state model,2.0269897,4,1,7
+protein,HMG-4_SYS226.csv,Constrained two-state model,-1.2296368e-09,0,0,0
+protein,HND-1_SYS676.csv,Constrained two-state model,2.0225888,7,1,7
+protein,IRX-1_SYS84.csv,Constrained two-state model,106.31668,112,105,136
+protein,K09A11.1_SYS273.csv,Constrained two-state model,409.23953,410,406,414
+protein,LAG-1_SYS671.csv,Constrained two-state model,80.765282,149,73,214
+protein,LIM-7_SYS473.csv,Constrained two-state model,30.317556,38,30,52
+protein,LIN-13_RW10560.csv,Constrained two-state model,8.3673513e-09,0,0,15
+protein,LIN-15B_SYS147.csv,Constrained two-state model,1.2951205e-09,0,0,15
+protein,LIN-32_SYS398.csv,Constrained two-state model,47.507166,49,46,54
+protein,LSL-1_SYS419.csv,Constrained two-state model,0.55050972,0,0,3
+protein,LSY-2_SYS105.csv,Constrained two-state model,1.1896191e-08,0,0,0
+protein,MED-2_RW10479.csv,Constrained two-state model,0,0,0,0
+protein,MEP-1_SYS83.csv,Constrained two-state model,4.3219188e-09,0,0,16
+protein,MLS-2_SYS221.csv,Constrained two-state model,51.435449,56,51,66
+protein,NFI-1_SYS526.csv,Constrained two-state model,85.54152,158,80,203
+protein,NFYA-1_SYS166.csv,Constrained two-state model,-4.7730282e-09,0,0,16
+protein,NFYC-1_SYS678.csv,Constrained two-state model,1.1896191e-08,0,0,0
+protein,NGN-1_SYS498.csv,Constrained two-state model,29.837348,43,29,52
+protein,NHR-102_SYS276.csv,Constrained two-state model,19.030308,27,19,35
+protein,NHR-10_SYS576.csv,Constrained two-state model,12.018182,49,8,80
+protein,NHR-12_SYS93.csv,Constrained two-state model,19.354663,28,19,33
+protein,NHR-232_SYS395.csv,Constrained two-state model,6,6,6,16
+protein,NHR-49_SYS696.csv,Constrained two-state model,8.3673513e-09,0,0,0
+protein,PAL-1_RW10993.csv,Constrained two-state model,15.123496,23,15,47
+protein,PHA-4_RW10425.csv,Constrained two-state model,16.011435,18,13,128
+protein,POP-1_SYS88.csv,Constrained two-state model,64.102767,57,42,108
+protein,RCOR-1_SYS667.csv,Constrained two-state model,9.8734745e-09,0,0,0
+protein,REF-1_SYS499.csv,Constrained two-state model,9.8760103,24,9,26
+protein,REF-2_SYS109.csv,Constrained two-state model,24.955157,51,24,72
+protein,SEA-1_SYS560.csv,Constrained two-state model,2.7782338e-05,0,0,12
+protein,SEL-8_SYS604.csv,Constrained two-state model,18.997975,74,13,114
+protein,SEM-2_SYS115.csv,Constrained two-state model,21.912948,40,21,52
+protein,SPR-4_SYS475.csv,Constrained two-state model,2.268922,4,1,14
+protein,SPTF-1_SYS112.csv,Constrained two-state model,92.094822,97,90,144
+protein,SWSN-7_SYS100.csv,Constrained two-state model,29.089594,26,12,57
+protein,T07F8.4_SYS98.csv,Constrained two-state model,0.0012193206,9,0,22
+protein,TBX-11_SYS150.csv,Constrained two-state model,0.00014705174,4,0,93
+protein,TBX-37_SYS400.csv,Constrained two-state model,0.0020085043,0,0,1
+protein,TBX-38_SYS422.csv,Constrained two-state model,0.00066289705,0,0,3
+protein,TBX-8_RW10558.csv,Constrained two-state model,37.504547,50,37,102
+protein,TBX-9_SYS229.csv,Constrained two-state model,1.1111297e-08,21,0,42
+protein,TBX-9_SYS231.csv,Constrained two-state model,7.9848564e-05,28,0,50
+protein,TLP-1_SYS107.csv,Constrained two-state model,20.115882,56,20,74
+protein,UNC-120_SYS167.csv,Constrained two-state model,50.001331,54,50,74
+protein,UNC-30_SYS69.csv,Constrained two-state model,9.1534461,10,9,68
+protein,UNC-37_SYS681.csv,Constrained two-state model,1.7826096e-09,0,0,0
+protein,UNC-62_SYS116.csv,Constrained two-state model,107.10541,115,107,115
+protein,VAB-7_SYS510.csv,Constrained two-state model,15.064209,15,15,31
+protein,Y56A3A.28_SYS508.csv,Constrained two-state model,54.021511,60,54,62
+protein,ZIP-8_SYS163.csv,Constrained two-state model,231.34928,274,219,293
+protein,ZIP-8_SYS454.csv,Constrained two-state model,189.07016,248,175,274
+protein,ZTF-11_SYS99.csv,Constrained two-state model,114.15558,128,100,251
+protein,ZTF-6_SYS464.csv,Constrained two-state model,430.36849,438,424,440
+promoter,CD20060716_cnd1_3.csv,Constrained two-state model,162.64429,168,159,187
+promoter,CD20060914_end3_2.csv,Constrained two-state model,1.6075319e-10,0,0,8
+promoter,CD20061215_pha4I2L_11.csv,Constrained two-state model,59.691419,63,59,71
+promoter,CD20070111_hlh1_4.csv,Constrained two-state model,24.513817,27,24,45
+promoter,CD20070306_pha4_I2L_3.csv,Constrained two-state model,50.972761,58,49,77
+promoter,CD20070313_rw10026_hlh1_8.csv,Constrained two-state model,9.0601506,9,9,46
+promoter,CD20070314_hsp3_a1a.csv,Constrained two-state model,169.58207,190,154,226
+promoter,CD20070403_his72_D1A.csv,Constrained two-state model,139.45537,132,106,220
+promoter,CD20070721_med-2_2.csv,Constrained two-state model,2.9540388e-09,0,0,48
+promoter,CD20070722_egl-27_b.csv,Constrained two-state model,252.83966,257,245,275
+promoter,CD20070727_hnd-1_6.csv,Constrained two-state model,33.100605,42,30,121
+promoter,CD20070801_hnd-1_6.csv,Constrained two-state model,38.425558,43,35,92
+promoter,CD20070803_tbx-38_9.csv,Constrained two-state model,2.0106695,2,2,110
+promoter,CD20070804_mml-1_5.csv,Constrained two-state model,211.59353,221,209,225
+promoter,CD20070805_hlh-26_9.csv,Constrained two-state model,5.0810648,5,5,170
+promoter,CD20070817_elt-6_5.csv,Constrained two-state model,71.853526,73,71,83
+promoter,CD20070901_end-3_2.csv,Constrained two-state model,9.8299769e-05,0,0,8
+promoter,CD20070904_hlh-1_4.csv,Constrained two-state model,29.502141,31,28,45
+promoter,CD20071011_nhr-2_1.csv,Constrained two-state model,15.1,8,3,20
+promoter,CD20071015_end-1_1.csv,Constrained two-state model,8.6013315e-05,0,0,9
+promoter,CD20071105_tbx-11_8.csv,Constrained two-state model,118.55557,123,98,204
+promoter,CD20071119_tbx-11_10.csv,Constrained two-state model,79.634361,77,56,167
+promoter,CD20080116_tbx-35_2x6.csv,Constrained two-state model,10.130741,13,10,37
+promoter,CD20080216_sdz-28_6.csv,Constrained two-state model,171.84061,174,170,198
+promoter,CD20080219_sdz-28_4.csv,Constrained two-state model,69.629317,66,45,136
+promoter,CD20080221_tbx-9_8.csv,Constrained two-state model,48.298461,51,48,56
+promoter,CD20080224_tbx-35_6.csv,Constrained two-state model,-3.7562131e-10,0,0,37
+promoter,CD20080524_hnd-1_6_L1.csv,Constrained two-state model,11.002787,13,11,39
+promoter,CD20080524_hnd-1_6_L2.csv,Constrained two-state model,9.0002977,9,9,41
+promoter,CD20080731_ceh-32_4_L1.csv,Constrained two-state model,10.452033,13,10,42
+promoter,CD20080731_ceh-32_4_L2.csv,Constrained two-state model,23.755195,27,23,39
+promoter,CD20080805_sea-1_5_L1.csv,Constrained two-state model,138.54761,133,99,199
+promoter,CD20080821_skr-8_1_L1.csv,Constrained two-state model,119.78856,115,75,164
+promoter,CD20080829_T23G4_1_1_L1.csv,Constrained two-state model,122.60975,126,121,141
+promoter,CD20080829_T23G4_1_1_L2.csv,Constrained two-state model,120.93602,130,117,169
+promoter,CD20080905_B0310_2_13_L1.csv,Constrained two-state model,141.00534,147,135,175
+promoter,CD20080911_B0310_2_2_L1.csv,Constrained two-state model,52.078122,47,31,108
+promoter,CD20080912_tbx-37_b12_L1.csv,Constrained two-state model,35.688863,43,33,113
+promoter,CD20080912_tbx-37_b12_L2.csv,Constrained two-state model,15.091758,22,14,108
+promoter,CD20080925_ZK185_1_3_L1.csv,Constrained two-state model,92.663206,72,52,124
+promoter,CD20081002_F28C6_1_2_L1.csv,Constrained two-state model,7.4546267,8,6,44
+promoter,CD20081002_moe-3_8_L1.csv,Constrained two-state model,274.3928,278,272,284
+promoter,CD20081007_F47H4_1_14_L1.csv,Constrained two-state model,58.712554,70,48,180
+promoter,CD20081007_F47H4_1_14_L2.csv,Constrained two-state model,90.08547,92,84,144
+promoter,CD20081014_ref-1_2_L1.csv,Constrained two-state model,86.242089,96,63,190
+promoter,CD20081014_ref-1_2_L2.csv,Constrained two-state model,69.511076,90,59,183
+promoter,CD20081016_F28C6_1_10_L2.csv,Constrained two-state model,112.83061,116,79,182
+promoter,CD20081027_sdz-38_1_L1.csv,Constrained two-state model,72.354327,77,60,201
+promoter,CD20081029_sdc-2_3_L1.csv,Constrained two-state model,72.295698,74,43,100
+promoter,CD20081031_pes-1_7_L1.csv,Constrained two-state model,90.892065,98,79,177
+promoter,CD20081031_pes-1_7_L2.csv,Constrained two-state model,71.61858,73,69,117
+promoter,CD20081106_nhr-57_5_L1.csv,Constrained two-state model,2.0000002,2,2,8
+promoter,CD20081111_B0310_2_8_L1.csv,Constrained two-state model,63.336124,43,32,88
+promoter,CD20081111_B0310_2_8_L2.csv,Constrained two-state model,41.362302,31,20,64
+promoter,CD20090331_F16B12_6_1_L1.csv,Constrained two-state model,251.9902,257,237,277
+promoter,CD20090409_tlp-1_RW10609_L1.csv,Constrained two-state model,148.65685,149,148,156
+promoter,CD20090514_F16B12_6_2_L1.csv,Constrained two-state model,273.49019,274,269,289
+promoter,CD20090519_F09G2_9_6_L1.csv,Constrained two-state model,202.58925,198,177,251
+promoter,CD20090701_tbx-11_RW10249_L1.csv,Constrained two-state model,192.53026,193,191,199
+promoter,CD20090701_tbx-11_RW10249_L2.csv,Constrained two-state model,144.03866,145,140,172
+promoter,CD20090723_hlh26_1_L2.csv,Constrained two-state model,54.653413,60,48,172
+promoter,CD20090803_dpl-1_8_L2.csv,Constrained two-state model,225.44536,225,225,229
+promoter,CD20090806_ceh-43_RW10154_L1.csv,Constrained two-state model,49.080986,49,49,53
+promoter,CD20090810_hmg-11_7_L1.csv,Constrained two-state model,71.787231,47,42,116
