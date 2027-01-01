@@ -143,7 +143,11 @@ def demo_cross_modality():
 
 
 def demo_concentration_and_experimental_design():
-    print("=== 5. Concentration Test & Labeling Budget Design (HLH-2) ===")
+    print("=== 5. Concentration Test & Labeling Budget Design (ALR-1 & HLH-2) ===")
+    alr1 = json.loads((ROOT / "examples" / "ALR-1.json").read_text(encoding="utf-8"))
+    alr_e, alr_s = concentration(alr1["N"], alr1["R"], alr1["families"], branch=alr1["branch"], weight=2)
+    print(f"  ALR-1 (RW10757) hidden-founder concentration: min e-value = {alr_e:,.1f} (>> 3,200 FWER cutoff), min shortfall = {alr_s:.1f} mixed families")
+
     hlh2 = json.loads((ROOT / "examples" / "HLH-2.json").read_text(encoding="utf-8"))
     N, R, families, branch = hlh2["N"], hlh2["R"], hlh2["families"], hlh2["branch"]
 
@@ -153,7 +157,7 @@ def demo_concentration_and_experimental_design():
 
     # Hidden-founder concentration test
     e_val, shortfall = concentration(N, R, families, branch=branch, weight=2)
-    print(f"  Concentration within families: min e-value = {e_val:.4g}, min shortfall = {shortfall:.1f} mixed families")
+    print(f"  HLH-2 concentration within families: min e-value = {e_val:.4g}, min shortfall = {shortfall:.1f} mixed families")
 
     # Experimental design: 48 mixed families already grouped, 90 positive cells ungrouped
     grouped = [p for _, p, q in families if p and q]

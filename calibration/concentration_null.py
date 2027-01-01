@@ -1,11 +1,10 @@
-"""Operating characteristics of the hidden-founder concentration test.
+"""Null calibration of the hidden-founder concentration test.
 
 For each of the 160 reporter profiles the recorded founder states, family sizes, resolved
-counts and block margins are kept. Positive calls are redistributed within matched blocks,
-either uniformly (null) or with a fraction of the gained cells placed as entirely positive
-families (coherence). The founder states are then hidden and the minimum evidence over all
+counts and block margins are kept. Positive calls are redistributed uniformly within matched
+blocks (null). The founder states are then hidden and the minimum evidence over all
 admissible histories is computed at weight two, as in organization/robust.py.
-Run with --write to repeat the simulation (about four minutes on two cores). The default checks the floating-point
+Run with --write to repeat the simulation. The default checks the floating-point
 recursion against the exact values of the recorded data and the stored summary.
 """
 from collections import defaultdict
@@ -21,8 +20,7 @@ sys.path.insert(0, str(HERE.parent/'organization'))
 from organize import inputs
 
 SEED = 71023
-NULL, ALTERNATIVE = 200, 40
-LEVELS = (.5, .6, .7, .8, .9, 1.)
+NULL = 200
 
 
 @lru_cache(None)
@@ -96,21 +94,15 @@ def prepare(d):
     return x, y, known, {k: np.array(v) for k, v in hidden.items()}, {k: np.array(v) for k, v in matched.items()}
 
 
-def redistribute(y, matched, rng, coherence):
+def redistribute(y, matched, rng):
     out = y.copy()
     for (b, s, k, c), ix in matched.items():
         p = int(y[ix].sum())
         if len(ix) < 2 or not 0 < p < k*len(ix):
             continue
-        full = 0
-        if c == 0 and coherence:
-            full = int(coherence*p)//k
         order = rng.permutation(ix)
         out[ix] = 0
-        out[order[:full]] = k
-        rest = order[full:]
-        if len(rest) and p-full*k:
-            out[rest] = rng.multivariate_hypergeometric([k]*len(rest), p-full*k, method='marginals')
+        out[order] = rng.multivariate_hypergeometric([k]*len(order), p, method='marginals')
     return out
 
 
@@ -119,12 +111,11 @@ def run(job):
     x, y, known, hidden, matched = prepare(d)
     n = int((x == 0).sum())
     rows = [dict(panel=panel, file=f, coherence=-1., draw=0, evidence=evidence(hidden, y, n))]
-    for coherence, draws in [(0., NULL)]+[(c, ALTERNATIVE) for c in LEVELS]:
-        rng = np.random.default_rng([SEED, i, int(100*coherence)])
-        for j in range(draws):
-            z = redistribute(y, matched, rng, coherence)
-            assert z.sum() == y.sum() and (z <= known).all()
-            rows.append(dict(panel=panel, file=f, coherence=coherence, draw=j, evidence=evidence(hidden, z, n)))
+    rng = np.random.default_rng([SEED, i, 0])
+    for j in range(NULL):
+        z = redistribute(y, matched, rng)
+        assert z.sum() == y.sum() and (z <= known).all()
+        rows.append(dict(panel=panel, file=f, coherence=0., draw=j, evidence=evidence(hidden, z, n)))
     return rows
 
 

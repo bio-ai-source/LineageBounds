@@ -26,8 +26,8 @@ def percent(x):
 
 
 def save(name, table, rows):
-    table.to_csv(OUT/f'{name}.csv', index=False)
-    (OUT/f'{name}.tex').write_text('\n'.join(' & '.join(r)+r'\\' for r in rows)+'\n')
+    table.to_csv(OUT/f'{name}.csv', index=False, lineterminator='\n')
+    (OUT/f'{name}.tex').write_text('\n'.join(' & '.join(r)+r'\\' for r in rows)+'\n', encoding='utf-8', newline='\n')
 
 
 def ladder():
@@ -75,17 +75,16 @@ def allowances():
 
 def concentration():
     c = read('organization/concentration.csv').query('weight == 2 and information == "anonymous" and passes == 1')
-    s = read('organization/sensitivity.csv').groupby('file').passes.agg(['sum', 'size'])
     natural = lambda g: g.map(lambda x: re.sub(r'\d+', lambda m: m[0].zfill(6), x)) if g.name == 'gene' else g
-    c = c.join(s, on='file').sort_values(['panel', 'gene', 'file'], ascending=[False, True, True], key=natural)
-    c = c[['panel', 'gene', 'strain', 'file', 'deficit', 'evidence', 'sum', 'size']]
-    c.columns = ['panel', 'gene', 'strain', 'file', 'shortfall', 'e_value', 'definitions_above', 'definitions']
+    c = c.sort_values(['panel', 'gene', 'file'], ascending=[False, True, True], key=natural)
+    c = c[['panel', 'gene', 'strain', 'file', 'deficit', 'evidence']]
+    c.columns = ['panel', 'gene', 'strain', 'file', 'shortfall', 'e_value']
     seen, rows = set(), []
     for r in c.itertuples():
         series = r.strain if r.panel == 'protein' else r.strain+', '+r.file[2:10]+(', '+r.file[:-4].split('_')[-1] if r.file[:-4].split('_')[-1] in ('L1', 'L2') else '')
         rows.append(['' if r.panel in seen else {'protein': 'Protein', 'promoter': 'Promoter'}[r.panel],
                      r.gene if r.panel == 'protein' else r'\gene{'+r.gene.lower().replace('b0310.2', 'B0310.2')+'}',
-                     series, f'{r.shortfall:.1f}', count(r.e_value), f'{r.definitions_above}/{r.definitions}'])
+                     series, f'{r.shortfall:.1f}', count(r.e_value)])
         seen.add(r.panel)
     save('Supplemental_Table_S6', c, rows)
 
@@ -128,14 +127,13 @@ def estimators():
     names = {'Frequency': 'Proportional extrapolation', 'Constrained two-state model': 'Two-state model, founder constraint'}
     rows, used = [], []
     for panel, title, methods in keep:
-        rows.append([r'\multicolumn{5}{@{}l}{\textit{'+title+'}}'])
+        rows.append([r'\multicolumn{4}{@{}l}{\textit{'+title+'}}'])
         for m in methods:
             r = d[(d.panel == panel) & (d.method == m)].iloc[0]
             share = lambda x, n: f'{percent(x)} ({count(n)})' if n else '0'
-            mae = f'{r.mean_error:.1f}'
-            rows.append([names.get(m, m), share(r.below, r.below_units), share(r.exceed, r.exceed_units), f'{r.largest_excess:.1f}' if r.exceed_units else '--', mae])
+            rows.append([names.get(m, m), share(r.below, r.below_units), share(r.exceed, r.exceed_units), f'{r.largest_excess:.1f}' if r.exceed_units else '--'])
             used.append(r)
-    save('Supplemental_Table_S5', pd.DataFrame(used), rows)
+    save('Supplemental_Table_S5', pd.DataFrame(used)[['panel', 'method', 'units', 'total', 'recorded', 'below', 'below_units', 'exceed', 'exceed_units', 'largest_excess']], rows)
 
 
 def systems():

@@ -32,7 +32,7 @@ def fixed(N,R,w,t,J,K,k=15,den=20):
 def pairmin(n,B,r,K):
     return pairs(light(n,B,r,K))
 def table():
-    tests=[];overview=[];foc=[];demo=[]
+    tests=[];overview=[];foc=[]
     for panel,name,d,o in inputs():
         N=int(o.n);R=int(o.R);G=int(o.G);j0=int(o.mixed);jg=int(o.at_min_gain)
         z=(d.positive>0)&(d.negative>0)
@@ -42,18 +42,10 @@ def table():
         assert w and B and n>=1
         key=dict(panel=panel,file=name,gene=o.gene,N=N,R=R,a=len(w),B=B,G=G,j0=j0,jG=jg)
         if name=='HLH-2_SYS1049.csv':
-            kw=dict(N=N,R=R,w=w,t=t,J=N//10,K=int(o.m)//10)
-            demo=pd.DataFrame(curves(**kw,denoms=[20,11600]))
-            hrows=project(classes(N,R,w,B,kw['J']),B,kw['K'])
-            vals=exact_tails(t,hrows,B)
-            demo['hypergeom']=[vals[k][min(len(vals[k])-1,hg_cut(B,k,hrows,kw['K'],den))]/comb(B,k) for k,den in zip(demo.k,demo.den)]
-            assert (demo.joint_power>=demo.hypergeom).all()
-            assert abs(demo.query('k==15 and den==20').joint_power.iloc[0]-fixed(**kw)['joint'])<1e-12
             for J in range(j0,jg+1):
                 K=int(o.m)//10
                 r=partial(N,R,w,t,J,K)
                 foc.append(dict(J=J,K=K,q=r['q'],minimum_pairs=r['minimum_pairs'],pairs=r['pairs'],spec=r['spec'],cap8=r['cap8'],spec1=r['spec1']))
-            print('Targeted example',partial(**kw))
         for J in range(j0,jg):
             rows=classes(N,R,w,B,J);q=qbound(t,rows)
             assert q==dual(t,rows) and q>G
@@ -70,7 +62,7 @@ def table():
                        pair=int(pc is None or pc>C),pairs=C,pair_limit=pc,budget=bud,cap8=budget(t,r,K,h=8) if n*8>=B else None))
         overview.append(key)
     return {'profiles':pd.DataFrame(overview),'limits':pd.DataFrame(tests),
-            'hlh2_power':demo,'hlh2_limits':pd.DataFrame(foc)}
+            'hlh2_limits':pd.DataFrame(foc)}
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--write',action='store_true')
     args=p.parse_args()

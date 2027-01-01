@@ -139,7 +139,6 @@ def sister_pairs(m):
     z = v[v.positive > 0].merge(v[v.positive == 0], on=keys, suffixes=('_gain', '_other'))
     z = z[z.ix_gain != z.ix_other].sort_values(['gene', 'file', 'parent']).reset_index(drop=True)
     z['same_size'] = z.size_gain == z.size_other
-    z['literal'] = (z.founder_gain == z.annotation_gain) & (z.founder_other == z.annotation_other)
     z['pair'] = [' | '.join(sorted((l, r))) for l, r in zip(z.annotation_gain, z.annotation_other)]
     save(z.drop(columns=['ig','ix_gain','ix_other','positive_other','positive_names_other']), 'sisters')
     return z
@@ -154,7 +153,7 @@ def sister_stats(z, a):
     """
     summary, individual = [], []
     for panel, selected in [('positive founders', z.R > 0), ('all series', z.R >= 0)]:
-        for subset, keep in [('all', z.R >= 0), ('equal size', z.same_size), ('exact names', z.literal)]:
+        for subset, keep in [('all', z.R >= 0), ('equal size', z.same_size)]:
             v = z[selected & keep].copy()
             gs = v[['gene','ig']].drop_duplicates().sort_values('gene')
             ix = gs.ig.to_numpy()

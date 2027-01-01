@@ -27,7 +27,6 @@ LOOSE = {'estimators/results/': dict(rtol=1e-5, atol=1e-6)}
 STEPS = [
     ('atlas/profiles.py', 'atlas/results/{profiles,definitions,branches,family_map}.csv'),
     ('atlas/rna.py', 'atlas/results/rna_{genes,labels,mapping,profiles,summary}.csv'),
-    ('atlas/supported.py', 'atlas/results/rna_supported.csv'),
     ('atlas/tissue.py', 'atlas/results/{intestinal_screen,tissue_bins,tissue_genes,tissue_matches}.csv'),
     ('atlas/design.py', 'atlas/results/design_{budgets,case_curves,cases,profiles50}.csv'),
     ('epic/epic.py --write', 'epic/{epic_bounds,epic_domains,epic_families,epic_roster,epic_summary,HLH1_cells,HLH1_series}.csv*'),
@@ -36,7 +35,7 @@ STEPS = [
     ('molecular1/cascade.py', 'molecular1/{cascade_cells,cascade_summary}.csv'),
     ('molecular/analysis.py', 'molecular/{summary,profiles,branches,sisters,sister_summary,sister_genes}.csv'),
     ('molecular/common.py', 'molecular/{common,common_cells}.csv'),
-    ('shared/analysis.py', 'shared/{summary,panels,unique,literal}.csv'),
+    ('shared/analysis.py', 'shared/{summary,panels,unique}.csv'),
     ('shared/relaxation.py', 'shared/relaxation.csv'),
     ('shared/pal_hlh.py', 'shared/{pal_hlh,pal_hlh_families}.csv'),
     ('shared/genes.py', 'shared/{genes,gene_summary}.csv'),
@@ -45,16 +44,15 @@ STEPS = [
     ('comparison/check.py', ''),
     ('organization/organize.py --write', 'organization/{profiles,totals}.csv'),
     ('organization/robust.py --write', 'organization/{concentration,concentration_summary}.csv'),
-    ('organization/sensitivity.py --write', 'organization/sensitivity.csv'),
     ('organization/alleles.py --write', 'organization/alr1_families.csv'),
     ('organization/alr1_rna.py', 'organization/{alr1_rna,alr1_rna_summary}.csv'),
     ('organization/recurrence.py', 'organization/recurrence.csv'),
     ('organization/unlabeled.py --write', 'organization/unlabeled.csv'),
     ('calibration/concentration_null.py --write' if '--simulate' in sys.argv else 'calibration/concentration_null.py', 'calibration/results/concentration_null.csv' if '--simulate' in sys.argv else ''),
-    ('partial/study.py --write', 'partial/{profiles,limits,hlh2_limits,hlh2_power}.csv'),
+    ('partial/study.py --write', 'partial/{profiles,limits,hlh2_limits}.csv'),
     ('partial/contrast.py --write', 'partial/{joint_designs,pair_design}.csv'),
     ('partial/check.py', ''),
-    ('transcriptome/transcriptome.py --write', 'transcriptome/results/{activation,capture,genes,ladder,landmarks,processes,range,rankings,reporters,summary}.csv'),
+    ('transcriptome/transcriptome.py --write', 'transcriptome/results/{activation,capture,genes,ladder,landmarks,processes,rankings,reporters,summary}.csv'),
     ('transcriptome/ephrin.py', 'transcriptome/results/ephrin.csv'),
     ('atlas/origins.py', 'atlas/results/{onsets,founder_rna,founder_genes}.csv'),
     ('molecular/timing.py', 'molecular/{timing,timing_genes,timing_families}.csv'),
@@ -83,7 +81,7 @@ def main():
         temp_root = ROOT.parent
     with TemporaryDirectory(dir=temp_root) as scratch:
         copy = Path(scratch)/'package'
-        shutil.copytree(ROOT, copy, ignore=lambda d, names: [x for x in names if x in ('__pycache__', 'Source_Data.xlsx') or Path(d).name == 'figures' and x == 'output'])
+        shutil.copytree(ROOT, copy, ignore=lambda d, names: [x for x in names if x in ('__pycache__', '.git', '.pytest_cache', 'build', 'dist', 'Source_Data.xlsx') or x.endswith('.egg-info') or Path(d).name == 'figures' and x == 'output'])
         compared = 0
         for command, pattern in STEPS:
             if QUICK and 'organize' in command:

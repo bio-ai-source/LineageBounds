@@ -1,7 +1,7 @@
 """Figure 4. Joint limits, concentration within families and the recurrence of ALR-1 gains.
 
 Panel F combines the two reporter recordings with the canonical daughter
-identities (Sulston et al. 1983, Cao et al. 2017, Fig. 4G).
+identities (Sulston et al. 1983; Melkman and Sengupta 2005).
 """
 import sys
 from pathlib import Path

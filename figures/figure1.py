@@ -1,7 +1,7 @@
 """Figure 1. From the regulation of hlh-1 to branch-resolved gains across molecular layers.
 
 A summarizes published regulation (Lei et al. 2009) and the RW10112
-transgene (Murray et al. 2008). It is a schematic, not a binding assay.
+transgene (Murray et al. 2008).
 B renders the tracked nuclei of the RW10112 embryo at its two landmarks.
 C is a two-family illustration. D is the anonymous calculation for this embryo.
 E shows the recorded reporter intensity in the C and D lineages of the same embryo.

@@ -150,8 +150,7 @@ def score(name, panel, v, b):
     more = lambda x: np.round(x, 6) > .5
     return dict(panel=panel, method=name, units=len(v), total=v.sum(), recorded=T.sum(),
                 exceed=more(v-T).mean(), exceed_units=int(more(v-T).sum()), excess=over.sum(), largest_excess=over.max(),
-                below=more(G-v).mean(), below_units=int(more(G-v).sum()), above=more(v-U).mean(),
-                mean_error=np.abs(v-T).mean(), bias=(v-T).mean())
+                below=more(G-v).mean(), below_units=int(more(G-v).sum()), above=more(v-U).mean())
 
 
 def main():
@@ -198,7 +197,7 @@ def main():
     accuracy = pd.DataFrame([dict(method='LineageOT', mass_on_founder=k_ot[link, np.arange(m)].mean(), top_ranked=(k_ot.argmax(0) == link).mean())])
     print(accuracy.round(3).to_string(index=False))
     out = pd.DataFrame(rows)
-    print(out[['panel', 'method', 'units', 'total', 'recorded', 'exceed', 'largest_excess', 'below', 'mean_error']].round(3).to_string(index=False))
+    print(out[['panel', 'method', 'units', 'total', 'recorded', 'exceed', 'largest_excess', 'below']].round(3).to_string(index=False))
     genes = pd.DataFrame(dict(gene=a.gene[use], recorded=d['T'], minimum=d.G, maximum=d.U, **{k: est[k] for k in ['Frequency', *MODELS, 'LineageOT']}))
     return {'scores': out, 'reporters': pd.concat(each, ignore_index=True), 'genes': genes, 'ancestor_accuracy': accuracy}
 

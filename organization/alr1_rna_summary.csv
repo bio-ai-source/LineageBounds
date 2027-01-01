@@ -1,13 +1,13 @@
-rule,families,founders,in_group,group_rna,other_rna,p,annotations,group_annotations,group_annotations_rna,other_annotations_rna,annotation_p,endpoints,group_endpoints,group_endpoints_rna,other_endpoints_rna,endpoint_p
-detected 10%,majority,87,6,5,7,0.000119458,50,4,3,4,0.00668693,338,27,9,4,1.92012e-08
-detected 10%,any,87,11,7,5,3.55889e-05,50,8,4,3,0.00853987,338,45,9,4,2.93374e-06
-detected 5%,majority,87,6,5,10,0.000438078,50,4,3,6,0.0155015,338,27,9,12,5.23366e-06
-detected 5%,any,87,11,8,7,1.41685e-05,50,8,5,4,0.00263286,338,45,9,12,0.000520884
-detected 20%,majority,87,6,5,3,8.81617e-06,50,4,3,2,0.00197568,338,27,3,4,0.0128747
-detected 20%,any,87,11,6,2,2.29653e-05,50,8,3,2,0.0241707,338,45,3,4,0.0526087
-at least 25 CPM,majority,87,6,5,10,0.000438078,50,4,3,6,0.0155015,338,27,9,26,0.000601561
-at least 25 CPM,any,87,11,8,7,1.41685e-05,50,8,5,4,0.00263286,338,45,9,26,0.0281859
-at least 50 CPM,majority,87,6,5,7,0.000119458,50,4,3,4,0.00668693,338,27,9,12,5.23366e-06
-at least 50 CPM,any,87,11,7,5,3.55889e-05,50,8,4,3,0.00853987,338,45,9,12,0.000520884
-at least 100 CPM,majority,87,6,5,2,3.34072e-06,50,4,3,1,0.0008033,338,27,9,6,1.21371e-07
-at least 100 CPM,any,87,11,6,1,6.06535e-06,50,8,3,1,0.0105167,338,45,9,6,1.66643e-05
+rule,families,founders,in_group,group_rna,other_rna,p,annotations,group_annotations,group_annotations_rna,other_annotations_rna,annotation_p
+detected 10%,majority,87,6,5,7,0.000119458,50,4,3,4,0.00668693
+detected 10%,any,87,11,7,5,3.55889e-05,50,8,4,3,0.00853987
+detected 5%,majority,87,6,5,10,0.000438078,50,4,3,6,0.0155015
+detected 5%,any,87,11,8,7,1.41685e-05,50,8,5,4,0.00263286
+detected 20%,majority,87,6,5,3,8.81617e-06,50,4,3,2,0.00197568
+detected 20%,any,87,11,6,2,2.29653e-05,50,8,3,2,0.0241707
+at least 25 CPM,majority,87,6,5,10,0.000438078,50,4,3,6,0.0155015
+at least 25 CPM,any,87,11,8,7,1.41685e-05,50,8,5,4,0.00263286
+at least 50 CPM,majority,87,6,5,7,0.000119458,50,4,3,4,0.00668693
+at least 50 CPM,any,87,11,7,5,3.55889e-05,50,8,4,3,0.00853987
+at least 100 CPM,majority,87,6,5,2,3.34072e-06,50,4,3,1,0.0008033
+at least 100 CPM,any,87,11,6,1,6.06535e-06,50,8,3,1,0.0105167

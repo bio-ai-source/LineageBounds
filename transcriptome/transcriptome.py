@@ -168,21 +168,6 @@ def ladder(d, rep):
     return pd.DataFrame(rows)
 
 
-def ranges(d, n, rep):
-    """Share of recorded gains certified, by the fraction of founders already positive."""
-    q = d[(d.R > 0) & (d.P > 0)].assign(panel='transcriptome', fraction=lambda v: v.R/n)
-    r = rep.assign(fraction=rep.R/rep.N)
-    rows = []
-    for panel, v in pd.concat([q, r]).groupby('panel'):
-        edges = EDGES if panel == 'transcriptome' else [0, .05, .1, .2, .3, .5, 1]
-        for iv, w in v.groupby(pd.cut(v.fraction, edges), observed=True):
-            rows.append(dict(panel=panel, low=iv.left, high=iv.right, units=len(w), mean_fraction=w.fraction.mean(),
-                             **{k: int(w[k].sum()) for k in ['H', 'HA', 'G', 'T']}))
-    out = pd.DataFrame(rows)
-    out['sizes'], out['families'] = out.H/out['T'], out.G/out['T']
-    return out
-
-
 def capture(a, X, Y, rep_draws=20, seed=8126):
     """Recompute the bounds after sampling a fraction of the terminal cells of every family."""
     rng = np.random.default_rng(seed)
@@ -302,7 +287,6 @@ def main():
     out['reporters'] = rep
     out['ladder'] = ladder(primary, rep)
     assert rep.groupby('panel')[['branches_H', 'branches_G']].sum().loc['protein'].tolist() == [4181, 4521]
-    out['range'] = ranges(primary, len(a.x), rep)
     out['capture'] = capture(a, Xp, Yp)
     assert rep.groupby('panel')[['H', 'G', 'T']].sum().loc['protein'].tolist() == [3188, 3918, 5120]
     assert rep.groupby('panel')[['H', 'G', 'T']].sum().loc['promoter'].tolist() == [4571, 4787, 5475]

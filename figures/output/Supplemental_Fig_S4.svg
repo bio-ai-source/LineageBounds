@@ -49,7 +49,7 @@ L 0 2.4
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="74.52" y="151.872812" transform="rotate(-0 74.52 151.872812)">0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="74.52" y="151.810469" transform="rotate(-0 74.52 151.810469)">0</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -59,7 +59,7 @@ L 0 2.4
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="104.862857" y="151.872812" transform="rotate(-0 104.862857 151.872812)">1,000</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="104.862857" y="151.810469" transform="rotate(-0 104.862857 151.810469)">1,000</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -69,12 +69,12 @@ L 0 2.4
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="135.205714" y="151.872812" transform="rotate(-0 135.205714 151.872812)">2,000</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="135.205714" y="151.810469" transform="rotate(-0 135.205714 151.810469)">2,000</text>
      </g>
     </g>
     <g id="text_4">
-     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(82.550625 161.622812)">Mixed families from</text>
-     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(85.201875 169.080312)">negative founders</text>
+     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(82.550625 161.427969)">Mixed families from</text>
+     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(85.201875 168.841719)">negative founders</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -90,7 +90,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="35.094301" transform="rotate(-0 69.92 35.094301)">Whole profile</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="35.105785" transform="rotate(-0 69.92 35.105785)">Whole profile</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -100,7 +100,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="52.778512" transform="rotate(-0 69.92 52.778512)">Branch</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="52.74734" transform="rotate(-0 69.92 52.74734)">Branch</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -110,7 +110,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="70.462722" transform="rotate(-0 69.92 70.462722)">Matched blocks</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="70.43155" transform="rotate(-0 69.92 70.43155)">Matched blocks</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -120,7 +120,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="98.757459" transform="rotate(-0 69.92 98.757459)">Whole profile</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="98.768943" transform="rotate(-0 69.92 98.768943)">Whole profile</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -130,7 +130,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="116.441669" transform="rotate(-0 69.92 116.441669)">Branch</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="116.410498" transform="rotate(-0 69.92 116.410498)">Branch</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -140,7 +140,7 @@ L -2.4 0
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="134.12588" transform="rotate(-0 69.92 134.12588)">Matched blocks</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="69.92" y="134.094708" transform="rotate(-0 69.92 134.094708)">Matched blocks</text>
      </g>
     </g>
    </g>
@@ -231,7 +231,7 @@ L 253.8396 24.334737
 L 253.8396 40.781053 
 L 229.8204 40.781053 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.117778"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.188889"/>
    </g>
    <g id="patch_7">
     <path d="M 254.8404 24.334737 
@@ -239,7 +239,7 @@ L 278.8596 24.334737
 L 278.8596 40.781053 
 L 254.8404 40.781053 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.117778"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.224444"/>
    </g>
    <g id="patch_8">
     <path d="M 279.8604 24.334737 
@@ -247,7 +247,7 @@ L 303.8796 24.334737
 L 303.8796 40.781053 
 L 279.8604 40.781053 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.135556"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.277778"/>
    </g>
    <g id="patch_9">
     <path d="M 304.8804 24.334737 
@@ -255,7 +255,7 @@ L 328.8996 24.334737
 L 328.8996 40.781053 
 L 304.8804 40.781053 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.171111"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.331111"/>
    </g>
    <g id="patch_10">
     <path d="M 229.8204 42.018947 
@@ -263,7 +263,7 @@ L 253.8396 42.018947
 L 253.8396 58.465263 
 L 229.8204 58.465263 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.188889"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.206667"/>
    </g>
    <g id="patch_11">
     <path d="M 254.8404 42.018947 
@@ -271,7 +271,7 @@ L 278.8596 42.018947
 L 278.8596 58.465263 
 L 254.8404 58.465263 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.224444"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.313333"/>
    </g>
    <g id="patch_12">
     <path d="M 279.8604 42.018947 
@@ -279,7 +279,7 @@ L 303.8796 42.018947
 L 303.8796 58.465263 
 L 279.8604 58.465263 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.277778"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.313333"/>
    </g>
    <g id="patch_13">
     <path d="M 304.8804 42.018947 
@@ -287,7 +287,7 @@ L 328.8996 42.018947
 L 328.8996 58.465263 
 L 304.8804 58.465263 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.331111"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #00857a; opacity: 0.366667"/>
    </g>
    <g id="patch_14">
     <path d="M 229.8204 59.703158 
@@ -327,7 +327,7 @@ L 253.8396 87.997895
 L 253.8396 104.444211 
 L 229.8204 104.444211 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.188889"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.277778"/>
    </g>
    <g id="patch_19">
     <path d="M 254.8404 87.997895 
@@ -335,7 +335,7 @@ L 278.8596 87.997895
 L 278.8596 104.444211 
 L 254.8404 104.444211 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.242222"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.402222"/>
    </g>
    <g id="patch_20">
     <path d="M 279.8604 87.997895 
@@ -343,7 +343,7 @@ L 303.8796 87.997895
 L 303.8796 104.444211 
 L 279.8604 104.444211 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.277778"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.455556"/>
    </g>
    <g id="patch_21">
     <path d="M 304.8804 87.997895 
@@ -351,7 +351,7 @@ L 328.8996 87.997895
 L 328.8996 104.444211 
 L 304.8804 104.444211 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.384444"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.508889"/>
    </g>
    <g id="patch_22">
     <path d="M 229.8204 105.682105 
@@ -359,7 +359,7 @@ L 253.8396 105.682105
 L 253.8396 122.128421 
 L 229.8204 122.128421 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.277778"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.295556"/>
    </g>
    <g id="patch_23">
     <path d="M 254.8404 105.682105 
@@ -367,7 +367,7 @@ L 278.8596 105.682105
 L 278.8596 122.128421 
 L 254.8404 122.128421 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.402222"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.42"/>
    </g>
    <g id="patch_24">
     <path d="M 279.8604 105.682105 
@@ -375,7 +375,7 @@ L 303.8796 105.682105
 L 303.8796 122.128421 
 L 279.8604 122.128421 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.455556"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.491111"/>
    </g>
    <g id="patch_25">
     <path d="M 304.8804 105.682105 
@@ -383,7 +383,7 @@ L 328.8996 105.682105
 L 328.8996 122.128421 
 L 304.8804 122.128421 
 z
-" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.508889"/>
+" clip-path="url(#p2f859e6f8d)" style="fill: #7a5ba6; opacity: 0.562222"/>
    </g>
    <g id="patch_26">
     <path d="M 229.8204 123.366316 
@@ -421,142 +421,142 @@ z
     <g id="xtick_4">
      <g id="line2d_12"/>
      <g id="text_11">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="149.472812" transform="rotate(-0 241.83 149.472812)">Total</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="149.410469" transform="rotate(-0 241.83 149.410469)">Total</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_13"/>
      <g id="text_12">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(262.765391 149.472812)">By</text>
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(256.149297 155.998125)">branch</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(262.765391 149.410469)">By</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(256.149297 155.894219)">branch</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_14"/>
      <g id="text_13">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(287.785391 149.472812)">By</text>
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(283.699687 155.998125)">block</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(287.785391 149.410469)">By</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(283.699687 155.894219)">block</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_15"/>
      <g id="text_14">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="149.472812" transform="rotate(-0 316.89 149.472812)">Links</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="149.410469" transform="rotate(-0 316.89 149.410469)">Links</text>
      </g>
     </g>
     <g id="text_15">
-     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="279.36" y="165.748125" transform="rotate(-0 279.36 165.748125)">Founder information</text>
+     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="279.36" y="165.511719" transform="rotate(-0 279.36 165.511719)">Founder information</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
     <g id="ytick_7">
      <g id="line2d_16"/>
      <g id="text_16">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="35.094301" transform="rotate(-0 227.12 35.094301)">Protein   1.5</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="35.063129" transform="rotate(-0 227.12 35.063129)">Protein   2.0</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_17"/>
      <g id="text_17">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="52.778512" transform="rotate(-0 227.12 52.778512)">Protein   2.0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="52.74734" transform="rotate(-0 227.12 52.74734)">Protein   2.5</text>
      </g>
     </g>
     <g id="ytick_9">
      <g id="line2d_18"/>
      <g id="text_18">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="70.462722" transform="rotate(-0 227.12 70.462722)">Protein   3.0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="70.43155" transform="rotate(-0 227.12 70.43155)">Protein   3.0</text>
      </g>
     </g>
     <g id="ytick_10">
      <g id="line2d_19"/>
      <g id="text_19">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="98.757459" transform="rotate(-0 227.12 98.757459)">Promoter   1.5</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="98.726287" transform="rotate(-0 227.12 98.726287)">Promoter   2.0</text>
      </g>
     </g>
     <g id="ytick_11">
      <g id="line2d_20"/>
      <g id="text_20">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="116.441669" transform="rotate(-0 227.12 116.441669)">Promoter   2.0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="116.410498" transform="rotate(-0 227.12 116.410498)">Promoter   2.5</text>
      </g>
     </g>
     <g id="ytick_12">
      <g id="line2d_21"/>
      <g id="text_21">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="134.12588" transform="rotate(-0 227.12 134.12588)">Promoter   3.0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="227.12" y="134.094708" transform="rotate(-0 227.12 134.094708)">Promoter   3.0</text>
      </g>
     </g>
    </g>
    <g id="text_22">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="34.626645" transform="rotate(-0 241.83 34.626645)">1</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="34.62602" transform="rotate(-0 241.83 34.62602)">5</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="34.626645" transform="rotate(-0 266.85 34.626645)">1</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="34.62602" transform="rotate(-0 266.85 34.62602)">7</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="34.626645" transform="rotate(-0 291.87 34.626645)">2</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="34.62602" transform="rotate(-0 291.87 34.62602)">10</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="34.626645" transform="rotate(-0 316.89 34.626645)">4</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="34.62602" transform="rotate(-0 316.89 34.62602)">13</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="52.310855" transform="rotate(-0 241.83 52.310855)">5</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="52.31023" transform="rotate(-0 241.83 52.31023)">6</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="52.310855" transform="rotate(-0 266.85 52.310855)">7</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="52.31023" transform="rotate(-0 266.85 52.31023)">12</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="52.310855" transform="rotate(-0 291.87 52.310855)">10</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="52.31023" transform="rotate(-0 291.87 52.31023)">12</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="52.310855" transform="rotate(-0 316.89 52.310855)">13</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="52.31023" transform="rotate(-0 316.89 52.31023)">15</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="69.995066" transform="rotate(-0 241.83 69.995066)">8</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="69.994441" transform="rotate(-0 241.83 69.994441)">8</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="69.995066" transform="rotate(-0 266.85 69.995066)">13</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="69.994441" transform="rotate(-0 266.85 69.994441)">13</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="69.995066" transform="rotate(-0 291.87 69.995066)">14</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="69.994441" transform="rotate(-0 291.87 69.994441)">14</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="69.995066" transform="rotate(-0 316.89 69.995066)">20</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="69.994441" transform="rotate(-0 316.89 69.994441)">20</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="98.289803" transform="rotate(-0 241.83 98.289803)">5</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="98.289178" transform="rotate(-0 241.83 98.289178)">10</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="98.289803" transform="rotate(-0 266.85 98.289803)">8</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="98.289178" transform="rotate(-0 266.85 98.289178)">17</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="98.289803" transform="rotate(-0 291.87 98.289803)">10</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="98.289178" transform="rotate(-0 291.87 98.289178)">20</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="98.289803" transform="rotate(-0 316.89 98.289803)">16</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="98.289178" transform="rotate(-0 316.89 98.289178)">23</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="115.974013" transform="rotate(-0 241.83 115.974013)">10</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="115.973388" transform="rotate(-0 241.83 115.973388)">11</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="115.974013" transform="rotate(-0 266.85 115.974013)">17</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="115.973388" transform="rotate(-0 266.85 115.973388)">18</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="115.974013" transform="rotate(-0 291.87 115.974013)">20</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="115.973388" transform="rotate(-0 291.87 115.973388)">22</text>
    </g>
    <g id="text_41">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="115.974013" transform="rotate(-0 316.89 115.974013)">23</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="115.973388" transform="rotate(-0 316.89 115.973388)">26</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="133.658224" transform="rotate(-0 241.83 133.658224)">12</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="241.83" y="133.657599" transform="rotate(-0 241.83 133.657599)">12</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="133.658224" transform="rotate(-0 266.85 133.658224)">21</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.85" y="133.657599" transform="rotate(-0 266.85 133.657599)">21</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="133.658224" transform="rotate(-0 291.87 133.658224)">22</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.87" y="133.657599" transform="rotate(-0 291.87 133.657599)">22</text>
    </g>
    <g id="text_45">
-    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="133.658224" transform="rotate(-0 316.89 133.658224)">27</text>
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="316.89" y="133.657599" transform="rotate(-0 316.89 133.657599)">27</text>
    </g>
    <g id="text_46">
     <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="279.36" y="18.24" transform="rotate(-0 279.36 18.24)">Profiles detected</text>
@@ -579,7 +579,7 @@ z
       </g>
      </g>
      <g id="text_47">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="411.63874" y="151.872812" transform="rotate(-0 411.63874 151.872812)">0</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="411.63874" y="151.810469" transform="rotate(-0 411.63874 151.810469)">0</text>
      </g>
     </g>
     <g id="xtick_9">
@@ -589,7 +589,7 @@ z
       </g>
      </g>
      <g id="text_48">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="448.772598" y="151.872812" transform="rotate(-0 448.772598 151.872812)">100</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="448.772598" y="151.810469" transform="rotate(-0 448.772598 151.810469)">100</text>
      </g>
     </g>
     <g id="xtick_10">
@@ -599,34 +599,34 @@ z
       </g>
      </g>
      <g id="text_49">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="485.906457" y="151.872812" transform="rotate(-0 485.906457 151.872812)">200</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="485.906457" y="151.810469" transform="rotate(-0 485.906457 151.810469)">200</text>
      </g>
     </g>
     <g id="text_50">
      <!-- log$_{10}$ minimum e-value -->
-     <g transform="translate(413.44 161.665312)">
+     <g transform="translate(413.28 161.461719)">
       <text>
-       <tspan x="0" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">l</tspan>
-       <tspan x="1.777344" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">o</tspan>
-       <tspan x="6.226562" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">g</tspan>
-       <tspan x="17.190508" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'"> </tspan>
-       <tspan x="19.413164" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">m</tspan>
-       <tspan x="26.077227" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">i</tspan>
-       <tspan x="27.85457" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">n</tspan>
-       <tspan x="32.303789" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">i</tspan>
-       <tspan x="34.081133" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">m</tspan>
-       <tspan x="40.745195" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">u</tspan>
-       <tspan x="45.194414" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">m</tspan>
-       <tspan x="51.858477" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'"> </tspan>
-       <tspan x="54.081133" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">e</tspan>
-       <tspan x="58.530352" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">-</tspan>
-       <tspan x="61.194414" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">v</tspan>
-       <tspan x="65.194414" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">a</tspan>
-       <tspan x="69.643633" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">l</tspan>
-       <tspan x="71.420977" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">u</tspan>
-       <tspan x="75.870195" y="-0.203125" style="font-size: 8px; font-family: 'Liberation Sans'">e</tspan>
-       <tspan x="10.749883" y="1.067188" style="font-size: 5.6px; font-family: 'Liberation Sans'">1</tspan>
-       <tspan x="13.864336" y="1.067188" style="font-size: 5.6px; font-family: 'Liberation Sans'">0</tspan>
+       <tspan x="0" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">l</tspan>
+       <tspan x="1.777344" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">o</tspan>
+       <tspan x="6.226562" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">g</tspan>
+       <tspan x="17.442325" y="-0.265625" style="font-size: 8px; font-family: 'Arial'"> </tspan>
+       <tspan x="19.664981" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">m</tspan>
+       <tspan x="26.329044" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">i</tspan>
+       <tspan x="28.106388" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">n</tspan>
+       <tspan x="32.555606" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">i</tspan>
+       <tspan x="34.33295" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">m</tspan>
+       <tspan x="40.997012" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">u</tspan>
+       <tspan x="45.446231" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">m</tspan>
+       <tspan x="52.110294" y="-0.265625" style="font-size: 8px; font-family: 'Arial'"> </tspan>
+       <tspan x="54.33295" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">e</tspan>
+       <tspan x="58.782169" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">-</tspan>
+       <tspan x="61.446231" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">v</tspan>
+       <tspan x="65.446231" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">a</tspan>
+       <tspan x="69.89545" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">l</tspan>
+       <tspan x="71.672794" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">u</tspan>
+       <tspan x="76.122012" y="-0.265625" style="font-size: 8px; font-family: 'Arial'">e</tspan>
+       <tspan x="10.815169" y="2.123875" style="font-size: 5.6px; font-family: 'Arial'">1</tspan>
+       <tspan x="13.929622" y="2.123875" style="font-size: 5.6px; font-family: 'Arial'">0</tspan>
       </text>
      </g>
     </g>
@@ -639,7 +639,7 @@ z
       </g>
      </g>
      <g id="text_51">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="35.482213" transform="rotate(-0 401.84 35.482213)">Neutrophil</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="35.451041" transform="rotate(-0 401.84 35.451041)">Neutrophil</text>
      </g>
     </g>
     <g id="ytick_14">
@@ -649,7 +649,7 @@ z
       </g>
      </g>
      <g id="text_52">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="54.99189" transform="rotate(-0 401.84 54.99189)">Monocyte</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="54.960718" transform="rotate(-0 401.84 54.960718)">Monocyte</text>
      </g>
     </g>
     <g id="ytick_15">
@@ -659,7 +659,7 @@ z
       </g>
      </g>
      <g id="text_53">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="74.501568" transform="rotate(-0 401.84 74.501568)">Basophil</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="74.470396" transform="rotate(-0 401.84 74.470396)">Basophil</text>
      </g>
     </g>
     <g id="ytick_16">
@@ -669,7 +669,7 @@ z
       </g>
      </g>
      <g id="text_54">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="94.011245" transform="rotate(-0 401.84 94.011245)">Mast cell</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="93.980073" transform="rotate(-0 401.84 93.980073)">Mast cell</text>
      </g>
     </g>
     <g id="ytick_17">
@@ -679,7 +679,7 @@ z
       </g>
      </g>
      <g id="text_55">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="113.520922" transform="rotate(-0 401.84 113.520922)">Megakaryocyte</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="113.489751" transform="rotate(-0 401.84 113.489751)">Megakaryocyte</text>
      </g>
     </g>
     <g id="ytick_18">
@@ -689,7 +689,7 @@ z
       </g>
      </g>
      <g id="text_56">
-      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="133.0306" transform="rotate(-0 401.84 133.0306)">Erythroid cell</text>
+      <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="401.84" y="132.999428" transform="rotate(-0 401.84 132.999428)">Erythroid cell</text>
      </g>
     </g>
    </g>
@@ -737,22 +737,22 @@ z
     </g>
    </g>
    <g id="text_57">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="454.290539" y="34.755963" transform="rotate(-0 454.290539 34.755963)">102.9</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="454.290539" y="34.755416" transform="rotate(-0 454.290539 34.755416)">102.9</text>
    </g>
    <g id="text_58">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="448.763517" y="54.26564" transform="rotate(-0 448.763517 54.26564)">88.0</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="448.763517" y="54.265093" transform="rotate(-0 448.763517 54.265093)">88.0</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="479.375924" y="73.775318" transform="rotate(-0 479.375924 73.775318)">170.4</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="479.375924" y="73.774771" transform="rotate(-0 479.375924 73.774771)">170.4</text>
    </g>
    <g id="text_60">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="431.799773" y="93.284995" transform="rotate(-0 431.799773 93.284995)">42.3</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="431.799773" y="93.284448" transform="rotate(-0 431.799773 93.284448)">42.3</text>
    </g>
    <g id="text_61">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="428.406972" y="112.794672" transform="rotate(-0 428.406972 112.794672)">33.2</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="428.406972" y="112.794126" transform="rotate(-0 428.406972 112.794126)">33.2</text>
    </g>
    <g id="text_62">
-    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="416.347648" y="132.30435" transform="rotate(-0 416.347648 132.30435)">0.68</text>
+    <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="416.347648" y="132.303803" transform="rotate(-0 416.347648 132.303803)">0.68</text>
    </g>
   </g>
   <g id="line2d_31">
@@ -828,31 +828,31 @@ z
    </g>
   </g>
   <g id="text_63">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="3.24" y="11.211562" transform="rotate(-0 3.24 11.211562)">A</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="3.24" y="11.113594" transform="rotate(-0 3.24 11.113594)">A</text>
   </g>
   <g id="text_64">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="24.84" y="185.050156" transform="rotate(-0 24.84 185.050156)">Protein</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="24.84" y="185.049609" transform="rotate(-0 24.84 185.049609)">Protein</text>
   </g>
   <g id="text_65">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="68.76" y="185.050156" transform="rotate(-0 68.76 185.050156)">Promoter</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="68.76" y="185.049609" transform="rotate(-0 68.76 185.049609)">Promoter</text>
   </g>
   <g id="text_66">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="127.8" y="185.050156" transform="rotate(-0 127.8 185.050156)">Linked</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="127.8" y="185.049609" transform="rotate(-0 127.8 185.049609)">Linked</text>
   </g>
   <g id="text_67">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="171.72" y="11.211562" transform="rotate(-0 171.72 11.211562)">B</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="171.72" y="11.113594" transform="rotate(-0 171.72 11.113594)">B</text>
   </g>
   <g id="text_68">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="206.28" y="17.290156" transform="rotate(-0 206.28 17.290156)">Weight</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="206.28" y="17.248594" transform="rotate(-0 206.28 17.248594)">Weight</text>
   </g>
   <g id="text_69">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="339.48" y="11.211562" transform="rotate(-0 339.48 11.211562)">C</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="339.48" y="11.113594" transform="rotate(-0 339.48 11.113594)">C</text>
   </g>
   <g id="text_70">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="403.56" y="185.050156" transform="rotate(-0 403.56 185.050156)">Above 2.08</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="403.56" y="185.049609" transform="rotate(-0 403.56 185.049609)">Above 2.08</text>
   </g>
   <g id="text_71">
-   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="457.56" y="185.050156" transform="rotate(-0 457.56 185.050156)">Below 2.08</text>
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="457.56" y="185.049609" transform="rotate(-0 457.56 185.049609)">Below 2.08</text>
   </g>
  </g>
  <defs>

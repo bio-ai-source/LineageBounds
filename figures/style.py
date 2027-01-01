@@ -29,10 +29,14 @@ TINT_PROTEIN, TINT_PROMOTER, TINT_RNA = '#CFEAE6', '#E4DAF0', '#F3E3BF'
 WIDTH = 7.0
 BASE, SMALL, TAG = 8.0, 7.0, 11
 
+from matplotlib.font_manager import fontManager as _fm
+_SANS = next((f for f in ('Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans')
+              if any(x.name == f for x in _fm.ttflist)), 'DejaVu Sans')
+
 plt.rcParams.update({
     'font.family': 'sans-serif', 'font.sans-serif': ['Liberation Sans', 'Arial', 'Helvetica', 'DejaVu Sans'],
-    'mathtext.fontset': 'custom', 'mathtext.rm': 'Liberation Sans', 'mathtext.it': 'Liberation Sans:italic',
-    'mathtext.bf': 'Liberation Sans:bold', 'mathtext.cal': 'Liberation Sans:italic',
+    'mathtext.fontset': 'custom', 'mathtext.rm': _SANS, 'mathtext.it': f'{_SANS}:italic',
+    'mathtext.bf': f'{_SANS}:bold', 'mathtext.cal': f'{_SANS}:italic',
     'font.size': BASE, 'axes.labelsize': BASE, 'axes.titlesize': BASE, 'legend.fontsize': SMALL, 'xtick.labelsize': SMALL, 'ytick.labelsize': SMALL,
     'axes.spines.top': False, 'axes.spines.right': False, 'axes.linewidth': .6, 'axes.edgecolor': INK, 'axes.grid': False,
     'xtick.major.size': 2.4, 'ytick.major.size': 2.4, 'xtick.major.width': .6, 'ytick.major.width': .6,

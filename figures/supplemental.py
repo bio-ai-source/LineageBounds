@@ -122,7 +122,7 @@ def s2():
 
 def s3():
     """Point estimates against the certified minimum of the same gene."""
-    fig = plt.figure(figsize=(WIDTH, 4.08))
+    fig = plt.figure(figsize=(WIDTH, 4.38))
     g = pd.read_csv(ROOT/'estimators/results/genes.csv')
     hi = 300
     assert len(g) == 7220 and g.drop(columns=['gene']).max().max() <= hi
@@ -161,18 +161,28 @@ def s3():
             ax.set_xlabel('Certified minimum')
     names = {'Frequency': 'Proportional extrapolation', 'Two-state model': 'Two-state model',
              'Constrained two-state model': 'Two-state model, founder constraint', 'Parsimony': 'Parsimony', 'LineageOT': 'LineageOT'}
-    for k, (panel, title, x) in enumerate([('reporters', '160 reporter profiles', 2.02), ('transcriptome', '7,220 genes', 5.55)]):
-        tag(fig, 'EF'[k], x-2.00 if k == 0 else x-1.98, 2.28)
+    for k, (panel, title, x) in enumerate([('reporters', '160 reporter profiles', 2.02), ('transcriptome', '7,220 genes', 5.48)]):
+        tag(fig, 'EF'[k], x-2.00 if k == 0 else x-1.92, 2.24)
         q = s[s.panel == panel].set_index('method')
         order = [m for m in names if m in q.index]
-        ax = axes(fig, x, 2.53, 1.32, .24*len(order))
+        ax = axes(fig, x, 2.48, 1.38, .31*len(order))
         ax.set_title(title, fontsize=SMALL, pad=4)
-        ax.barh(range(len(order)), 100*q.below[order], color=[WRONG if q.below[m] > 0 else LIGHT for m in order], height=.62)
+        yy = np.arange(len(order))
+        from decimal import Decimal, ROUND_HALF_UP
+        fmt = lambda x: str(Decimal(repr(float(100*x))).quantize(Decimal('0.1'), ROUND_HALF_UP))
         for i, m in enumerate(order):
-            ax.text(100*q.below[m]+1.5, i, f'{100*q.below[m]:.1f}', va='center', fontsize=SMALL)
-        ax.set(ylim=(len(order)-.4, -.6), xlim=(0, 62), xticks=[0, 20, 40, 60], yticks=range(len(order)))
+            vb, ve = 100*q.below[m], 100*q.exceed[m]
+            ax.barh(i-.18, vb, color=WRONG if vb > 0 else LIGHT, height=.33)
+            ax.barh(i+.18, ve, color=NAVY if ve > 0 else LIGHT, height=.33)
+            ax.text(vb+1.5, i-.18, fmt(q.below[m]), va='center', fontsize=SMALL)
+            ax.text(ve+1.5, i+.18, fmt(q.exceed[m]), va='center', fontsize=SMALL)
+        ax.set(ylim=(len(order)-.45, -.55), xlim=(0, 64), xticks=[0, 20, 40, 60], yticks=yy)
         ax.set_yticklabels([names[m] for m in order])
-        ax.set_xlabel('Below the certified minimum (%)')
+        ax.set_xlabel('Profiles or genes (%)')
+    W, H = fig.get_size_inches()
+    for x0, col, lab in [(1.98, WRONG, 'Below certified minimum'), (3.85, NAVY, 'Above linked gains')]:
+        fig.add_artist(plt.Rectangle((x0/W, 1-(4.24+.05)/H), .12/W, .10/H, fc=col, ec='none'))
+        fig.text((x0+.17)/W, 1-4.24/H, lab, fontsize=SMALL, va='center')
     # Preserve the resolution of the four high-density point layers in vector exports.
     with plt.rc_context({'savefig.dpi': 600}):
         return save(fig, 'Supplemental_Fig_S3', OUT)
@@ -210,7 +220,7 @@ def s4():
     ax = axes(fig, 3.16, .27, 1.39, 1.68)
     rows, levels = [], ['anonymous', 'branch', 'counts', 'linked']
     for k, (panel, col) in enumerate([('protein', PROTEIN), ('promoter', PROMOTER)]):
-        for i, w in enumerate([1.5, 2, 3]):
+        for i, w in enumerate([2, 2.5, 3]):
             y = 3.6*k + i
             q = e[(e.panel == panel) & (e.weight == w)].set_index('information').loc[levels]
             rows.append((y, f'{panel.capitalize()}   {w:.1f}'))

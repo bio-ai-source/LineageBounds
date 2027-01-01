@@ -48,26 +48,19 @@ def main():
     f['rate'] = a.detected[i, j]/a.cells[j]
     f['cpm'] = 1e6*a.umi[i, j]/a.depth[j]
     column = {c: k for k, c in enumerate(a.x.cell)}
-    link = a.link[a.read]
     rows = []
     for rule in RULES:
-        X, Y = a.calls(rule)
+        X, _ = a.calls(rule)
         f[rule] = [bool(X[i, column[c]]) for c in f.founder]
-        # Endpoints of the shared families with an RNA annotation.
-        end = pd.DataFrame(dict(founder=a.x.cell.to_numpy()[link], rna=Y[i]))
-        end = end[end.founder.isin(f.founder)]
         for group in ('majority', 'any'):
             t = table(f[group], f[rule])
             # One vote per annotation. An annotation belongs to the group if one of its founders does.
             g = f.groupby('annotation').agg(group=(group, 'max'), rna=(rule, 'max'))
             u = table(g.group, g.rna)
-            e = table(end.founder.isin(f.founder[f[group]]), end.rna)
             rows.append(dict(rule=rule, families=group, founders=len(f), in_group=t[0][0]+t[0][1], group_rna=t[0][0], other_rna=t[1][0],
                              p=fisher_exact(t, alternative='greater').pvalue,
                              annotations=len(g), group_annotations=u[0][0]+u[0][1], group_annotations_rna=u[0][0], other_annotations_rna=u[1][0],
-                             annotation_p=fisher_exact(u, alternative='greater').pvalue,
-                             endpoints=len(end), group_endpoints=e[0][0]+e[0][1], group_endpoints_rna=e[0][0], other_endpoints_rna=e[1][0],
-                             endpoint_p=fisher_exact(e, alternative='greater').pvalue))
+                             annotation_p=fisher_exact(u, alternative='greater').pvalue))
     s = pd.DataFrame(rows)
     keep = ['branch', 'founder', 'fraction_RW10757', 'fraction_SYS139', 'any', 'majority', 'annotation', 'cells', 'detected', 'rate', 'cpm', *RULES]
     out = f[keep].copy()

@@ -3,7 +3,7 @@
 Run from Analysis after atlas/rna.py: python -B shared/analysis.py
 Only RNA annotations and terminal family counts enter the assignment objective.
 The identity matching is used for the linked comparison after optimization.
-All reported optima in summary.csv, unique.csv and literal.csv have integer dual
+All reported optima in summary.csv and unique.csv have integer dual
 certificates checked by this script, including the branch-restricted optima.
 """
 from pathlib import Path
@@ -179,10 +179,7 @@ def reduced(a, X, Y, branch):
         y = np.sort(p[select_one_per_group(ylab[p])])
         rows.append(dict(draw=draw, **prune(x, y)))
     unique = save(rows, "unique")
-    x = np.flatnonzero(xlab == xname)
-    y = np.flatnonzero((ylab == yname) & np.isin(link, x))
-    literal = save([prune(x, y)], "literal")
-    return unique, literal
+    return unique
 
 
 def main():
@@ -206,9 +203,8 @@ def main():
     x, y, t, row = base
     p = panels(x, t, row)
     print(p.groupby("panel_size").share.agg(["min", "mean", "max"]), flush=True)
-    u, l = reduced(a, x, y, branch)
+    u = reduced(a, x, y, branch)
     print(u.quantile([.025, .5, .975]).T, flush=True)
-    print(l.to_string(index=False), flush=True)
 
 
 if __name__ == "__main__":

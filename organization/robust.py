@@ -86,7 +86,7 @@ def profile(d,w=F(2)):
     for values in zip(*rec.values()):assert list(values)==sorted(values)
     return rec
 
-WEIGHTS=(F(3,2),F(2),F(3))
+WEIGHTS=(F(2),F(5,2),F(3))
 def brute():
     totals=cases=merged=0
     for w in WEIGHTS:
